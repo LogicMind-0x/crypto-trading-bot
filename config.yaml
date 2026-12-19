@@ -31,5 +31,5 @@ risk:
   max_position_pct: 30.0       # max size of any single position
   max_open_positions: 3
   daily_loss_limit_pct: 5.0    # pause new entries for the day after this loss
-  max_drawdown_pct: 15.0       # stop all trading, wait for human review
+  max_drawdown_pct: 20.0       # stop all trading, wait for human review (20% for paper; revisit before live)
   fee_pct: 0.1                 # Bitget spot taker fee assumption

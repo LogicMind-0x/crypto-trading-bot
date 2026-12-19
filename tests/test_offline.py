@@ -35,8 +35,9 @@ def test_safety_rails():
     rm.update_equity(1000)
     assert rm.can_open_new(1000)[0]
     assert not rm.can_open_new(940)[0]      # 6% down today -> daily limit
-    rm.update_equity(840)                    # 16% drawdown -> halt
-    assert rm.state.halted and not rm.can_open_new(840)[0]
+    low = 1000 * (1 - cfg["risk"]["max_drawdown_pct"] / 100) - 1   # just past the halt level
+    rm.update_equity(low)
+    assert rm.state.halted and not rm.can_open_new(low)[0]
 
 
 

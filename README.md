@@ -9,7 +9,7 @@ Exits on an ATR stop-loss that trails once the trade is in profit.
 ## Safety rails (config.yaml > risk)
 - Max 2% of equity at risk per trade, max 30% of equity in one coin, max 3 positions
 - Pause new entries for the day after a 5% daily loss
-- Close everything and halt after a 15% drawdown from peak (needs human review)
+- Close everything and halt after a 20% drawdown from peak (needs human review)
 - No leverage: 1x isolated margin on futures (spot long-only if `allow_short: false`)
 - After a halt, review then run `python -m tools.reset_halt`
 - Live mode refuses to start without `I_APPROVE_REAL_MONEY=yes`
