@@ -58,5 +58,47 @@ def test_short_exits_and_paper_accounting(tmp_path=None):
     assert abs(b.cash() - 1010) < 1e-9
 
 
+def test_news_filter():
+    from bot.news import allows
+    assert allows({"bias": 0, "event_risk": "normal"}, "long")[0]
+    assert not allows({"bias": -1, "event_risk": "normal"}, "long")[0]
+    assert allows({"bias": -1, "event_risk": "normal"}, "short")[0]
+    assert not allows({"bias": 2, "event_risk": "normal"}, "short")[0]
+    assert not allows({"bias": 0, "event_risk": "high"}, "long")[0]
+
+
+def test_missed_candles_still_hit_stop():
+    """A position opened 5 candles ago whose stop was crossed 3 candles ago must close at the stop."""
+    import os, tempfile, importlib
+    os.environ["BOT_DATA_DIR"] = tempfile.mkdtemp()
+    import bot.main as bm
+    importlib.reload(bm)
+    bm.STATE_DIR.mkdir(parents=True); bm.LOG_DIR.mkdir(parents=True)
+    df = synthetic(400)
+    df["ts"] = pd.date_range("2026-01-01", periods=400, freq="h", tz="UTC")
+    entry = float(df["close"].iloc[-6])
+    df.loc[df.index[-3], "low"] = entry * 0.5  # crash through the stop 3 candles ago
+
+    class FakeEx:
+        def fetch_ohlcv(self, sym, timeframe, limit):
+            rows = df.copy(); rows["ts"] = [int(x.timestamp() * 1000) for x in rows["ts"]]
+            return rows[["ts", "open", "high", "low", "close", "volume"]].values.tolist() + [[0, 1, 1, 1, 1, 1]]
+
+    from bot.exchange import Broker
+    c = dict(cfg, symbols=["ETH/USDT"], allow_short=False)
+    broker = Broker(FakeEx(), "paper", 1000, 0.0, bm.STATE_DIR)
+    rm = RiskManager(c["risk"], c["strategy"], RiskState(peak_equity=1000))
+    pos = rm.new_position("ETH/USDT", 0.001, entry, entry * 0.02, "test", side="long")
+    pos.last_bar = df["ts"].iloc[-6].isoformat()
+    broker.open("ETH/USDT", "long", 0.001, entry)
+    rm.state.positions["ETH/USDT"] = pos.__dict__
+    bm.run_once(c, FakeEx(), broker, rm)
+    assert "ETH/USDT" not in rm.state.positions
+    log = (bm.LOG_DIR / "trades.csv").read_text()
+    assert "stop-loss" in log
+    os.environ.pop("BOT_DATA_DIR")
+
+
 if __name__ == "__main__":
-    test_signals_and_sizing(); test_safety_rails(); test_short_exits_and_paper_accounting(); print("all offline tests passed")
+    test_signals_and_sizing(); test_safety_rails(); test_short_exits_and_paper_accounting()
+    test_news_filter(); test_missed_candles_still_hit_stop(); print("all offline tests passed")

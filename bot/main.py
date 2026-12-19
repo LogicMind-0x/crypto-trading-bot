@@ -8,15 +8,18 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pandas as pd
 import yaml
 from dotenv import load_dotenv
 
 from .exchange import Broker, fetch_ohlcv, make_client
 from .risk import Position, RiskManager, RiskState
-from .strategy import generate_signal
+from .news import allows as news_allows, load_news
+from .strategy import add_indicators, generate_signal
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE_DIR, LOG_DIR = ROOT / "state", ROOT / "logs"
+DATA = Path(os.getenv("BOT_DATA_DIR", ROOT))  # hourly runs keep state on a separate git branch
+STATE_DIR, LOG_DIR = DATA / "state", DATA / "logs"
 log = logging.getLogger("bot")
 
 
@@ -55,18 +58,30 @@ def run_once(cfg, ex, broker, risk) -> None:
     equity = broker.equity(prices, st.positions)
     risk.update_equity(equity)
 
-    # 1) manage open positions
+    # 1) manage open positions: replay every closed candle since the last check, so a late or
+    #    missed hourly run still honours stop-losses and trailing stops in order
     for sym, pdict in list(st.positions.items()):
         pos = Position(**pdict)
         df, htf = data[sym]
-        last = df.iloc[-1]
-        sig = generate_signal(df, htf, s_cfg, True, pos.side, allow_short)
-        reason, px = risk.check_exit(pos, last["high"], last["low"], last["close"], sig.atr)
-        if reason is None and (sig.action in ("sell", "cover") or st.halted):
-            reason = sig.reason if sig.action in ("sell", "cover") else "halt"
-            px = float(last["close"])
+        d = add_indicators(df, s_cfg)
+        since = pd.Timestamp(pos.last_bar or pos.opened_at)
+        new_bars = d[d["ts"] > since]
+        reason = px = None
+        for _, bar in new_bars.iterrows():
+            reason, px = risk.check_exit(pos, bar["high"], bar["low"], bar["close"], bar["atr"])
+            pos.last_bar = bar["ts"].isoformat()
+            if reason:
+                break
+        if reason is None:
+            sig = generate_signal(df, htf, s_cfg, True, pos.side, allow_short)
+            if sig.action in ("sell", "cover") or st.halted:
+                reason = sig.reason if sig.action in ("sell", "cover") else "halt"
+                px = float(df["close"].iloc[-1])
+        if reason and broker.mode != "paper" and not broker.has_position(sym):
+            reason = f"{reason} (already closed on exchange)"
         if reason:
-            broker.close(sym, pos.side, pos.qty, px, pos.entry)
+            if "already closed" not in reason:
+                broker.close(sym, pos.side, pos.qty, px, pos.entry)
             sgn = 1 if pos.side == "long" else -1
             pnl = sgn * (px - pos.entry) * pos.qty - (px + pos.entry) * pos.qty * r_cfg["fee_pct"] / 100
             log.info("EXIT %s %s %s qty=%.6f @ %.4f pnl=%.2f", pos.side, sym, reason, pos.qty, px, pnl)
@@ -75,9 +90,14 @@ def run_once(cfg, ex, broker, risk) -> None:
                           "reason": reason, "pnl_usdt": round(pnl, 4), "mode": broker.mode})
             del st.positions[sym]
         else:
+            if broker.mode != "paper":
+                broker.update_stop(sym, pos.side, pos.qty, pos.stop)
             st.positions[sym] = pos.__dict__
 
-    # 2) look for new entries
+    # 2) look for new entries (technical signal first, then the news filter)
+    news = load_news(STATE_DIR, cfg.get("news_max_age_hours", 2.0))
+    log.info("news: bias=%s event_risk=%s | %s", news["bias"], news["event_risk"],
+             news.get("summary", "")[:160])
     for sym in cfg["symbols"]:
         if sym in st.positions:
             continue
@@ -90,16 +110,23 @@ def run_once(cfg, ex, broker, risk) -> None:
         if sig.action not in ("buy", "short"):
             continue
         side = "long" if sig.action == "buy" else "short"
+        ok, why = news_allows(news, side)
+        if not ok:
+            log.info("SKIP %s %s %s: %s", side, sym, sig.reason, why)
+            continue
         qty = risk.size_position(equity, broker.cash(), sig.price, sig.atr)
         if qty * sig.price < 10:  # below Bitget minimum notional
             continue
         filled = broker.open(sym, side, qty, sig.price)
         pos = risk.new_position(sym, filled, sig.price, sig.atr, sig.reason, side=side)
+        pos.last_bar = df["ts"].iloc[-1].isoformat()
+        if broker.mode != "paper":
+            broker.update_stop(sym, side, filled, pos.stop)
         st.positions[sym] = pos.__dict__
         log.info("ENTRY %s %s %s qty=%.6f @ %.4f stop=%.4f", side, sym, sig.reason, filled,
                  sig.price, pos.stop)
         record_trade({"time": pos.opened_at, "symbol": sym, "side": side, "action": "open",
-                      "qty": filled, "price": sig.price, "reason": sig.reason, "pnl_usdt": 0,
+                      "qty": filled, "price": sig.price, "reason": f"{sig.reason}; news bias {news['bias']}", "pnl_usdt": 0,
                       "mode": broker.mode})
 
     save_state(st)
@@ -114,8 +141,8 @@ def main() -> None:
     args = ap.parse_args()
 
     load_dotenv(ROOT / ".env")
-    STATE_DIR.mkdir(exist_ok=True)
-    LOG_DIR.mkdir(exist_ok=True)
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
                         handlers=[logging.StreamHandler(), logging.FileHandler(LOG_DIR / "bot.log")])
 

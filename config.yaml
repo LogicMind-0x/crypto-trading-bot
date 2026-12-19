@@ -9,7 +9,8 @@ allow_short: true
 funding_pct_per_8h: 0.01   # backtest assumption for perpetual funding cost
 timeframe: "1h"          # candle size the strategy reads
 trend_timeframe: "4h"    # higher timeframe used as a trend filter
-loop_seconds: 300        # how often the bot wakes up
+loop_seconds: 300        # how often the bot wakes up (server mode; hourly runs use --once)
+news_max_age_hours: 2.0  # news assessment older than this counts as neutral
 
 strategy:
   entry_mode: "breakout"   # "breakout" (tested best) or "pullback"

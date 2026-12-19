@@ -131,3 +131,41 @@ class Broker:
         qty = float(self.ex.amount_to_precision(m, qty))
         params = {"reduceOnly": True} if self.futures else {}
         self.ex.create_order(m, "market", "sell" if side == "long" else "buy", qty, None, params)
+
+    # ---- exchange-side protection (demo/live futures) -------------------
+    def has_position(self, symbol: str) -> bool:
+        """True if the exchange still shows an open position (or coin balance) for symbol."""
+        if self.mode == "paper":
+            return True
+        m = self.market(symbol)
+        try:
+            if self.futures:
+                return any(abs(float(p.get("contracts") or 0)) > 0
+                           for p in self.ex.fetch_positions([m]))
+            base = symbol.split("/")[0]
+            return float(self.ex.fetch_balance()["total"].get(base, 0.0)) > 0
+        except ccxt.BaseError:
+            return True  # unsure: assume still open rather than forget a position
+
+    def update_stop(self, symbol: str, side: str, qty: float, stop: float) -> None:
+        """Keep one reduce-only stop-loss order on the exchange at the bot's current stop, so
+        the position is protected between hourly runs. Futures only; failures are logged."""
+        if self.mode == "paper" or not self.futures:
+            return
+        import logging
+        log = logging.getLogger("bot")
+        m = self.market(symbol)
+        try:
+            stop = float(self.ex.price_to_precision(m, stop))
+            existing = self.ex.fetch_open_orders(m, params={"trigger": True})
+            for o in existing:
+                if abs(float(o.get("triggerPrice") or o.get("stopPrice") or 0) - stop) < 1e-12:
+                    return  # already in place
+            for o in existing:
+                self.ex.cancel_order(o["id"], m, params={"trigger": True})
+            qty = float(self.ex.amount_to_precision(m, qty))
+            self.ex.create_order(m, "market", "sell" if side == "long" else "buy", qty, None,
+                                 {"stopLossPrice": stop, "reduceOnly": True})
+            log.info("exchange stop for %s set at %s", symbol, stop)
+        except ccxt.BaseError as e:
+            log.warning("could not set exchange stop for %s: %s", symbol, e)

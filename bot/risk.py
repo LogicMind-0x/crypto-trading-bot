@@ -14,6 +14,7 @@ class Position:
     opened_at: str
     reason: str
     side: str = "long"
+    last_bar: str = ""   # timestamp of the last candle already checked for exits
 
 
 @dataclass
