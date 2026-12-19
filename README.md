@@ -22,6 +22,9 @@ ATR stop-loss, ATR take-profit, trailing stop, or trend-break signal.
 
 See `SETUP_GUIDE.md` to get running.
 
+## Backtest
+See `BACKTEST_RESULTS.md`. Long-only version: -5.6% over a year where buy-and-hold lost 48%.
+
 ## Plan
 1. Set up base (repo, Bitget demo key, server) <- current
 2. Backtest on 1 to 2 years of Bitget data and tune

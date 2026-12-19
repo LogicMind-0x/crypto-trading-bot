@@ -42,13 +42,8 @@ def higher_tf_uptrend(htf: pd.DataFrame, cfg: dict) -> bool:
     return bool(e_fast > e_slow and htf["close"].iloc[-1] > e_slow)
 
 
-def generate_signal(df: pd.DataFrame, htf: pd.DataFrame | None, cfg: dict, in_position: bool) -> Signal:
-    """Evaluate the last *closed* candle and return a Signal."""
-    d = add_indicators(df, cfg)
-    if len(d) < cfg["ema_trend"] + 5:
-        return Signal("hold", "not enough data", float(d["close"].iloc[-1]), 0.0)
-
-    last, prev = d.iloc[-1], d.iloc[-2]
+def signal_from_rows(last, prev, htf_up: bool, in_position: bool) -> Signal:
+    """Core rules on two consecutive candles that already carry indicator columns."""
     price, a = float(last["close"]), float(last["atr"])
     uptrend = last["ema_fast"] > last["ema_slow"] > last["ema_trend"]
     long_term_up = last["close"] > last["ema_trend"]
@@ -59,8 +54,6 @@ def generate_signal(df: pd.DataFrame, htf: pd.DataFrame | None, cfg: dict, in_po
             return Signal("sell", "trend broke", price, a)
         return Signal("hold", "in position", price, a)
 
-    htf_up = True if htf is None else higher_tf_uptrend(htf, cfg)
-
     if uptrend and htf_up and prev["rsi"] < 45 <= last["rsi"]:
         return Signal("buy", "trend pullback", price, a)
 
@@ -68,3 +61,12 @@ def generate_signal(df: pd.DataFrame, htf: pd.DataFrame | None, cfg: dict, in_po
         return Signal("buy", "mean reversion dip", price, a)
 
     return Signal("hold", "no setup", price, a)
+
+
+def generate_signal(df: pd.DataFrame, htf: pd.DataFrame | None, cfg: dict, in_position: bool) -> Signal:
+    """Evaluate the last *closed* candle and return a Signal."""
+    d = add_indicators(df, cfg)
+    if len(d) < cfg["ema_trend"] + 5:
+        return Signal("hold", "not enough data", float(d["close"].iloc[-1]), 0.0)
+    htf_up = True if htf is None else higher_tf_uptrend(htf, cfg)
+    return signal_from_rows(d.iloc[-1], d.iloc[-2], htf_up, in_position)

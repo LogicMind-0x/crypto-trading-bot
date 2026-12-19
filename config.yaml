@@ -2,9 +2,9 @@
 starting_capital_usdt: 1150
 
 symbols: ["BTC/USDT", "ETH/USDT", "SOL/USDT"]
-timeframe: "1h"          # candle size the strategy reads
-trend_timeframe: "4h"    # higher timeframe used as a trend filter
-loop_seconds: 300        # how often the bot wakes up
+timeframe: "4h"          # candle size the strategy reads (4h tested best, 2026-12 backtest)
+trend_timeframe: "1d"    # higher timeframe used as a trend filter
+loop_seconds: 900        # how often the bot wakes up
 
 strategy:
   ema_fast: 20
@@ -14,7 +14,7 @@ strategy:
   bb_period: 20
   bb_std: 2.0
   atr_period: 14
-  stop_atr_mult: 2.0       # stop-loss distance = 2 x ATR
+  stop_atr_mult: 3.0       # stop-loss distance = 3 x ATR
   take_profit_atr_mult: 3.0
   trail_atr_mult: 2.5      # trailing stop once in profit
 

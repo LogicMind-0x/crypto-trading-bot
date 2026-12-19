@@ -33,8 +33,8 @@ class RiskManager:
         self.cfg, self.s, self.state = cfg, strat_cfg, state
 
     # ---- account level -------------------------------------------------
-    def update_equity(self, equity: float) -> None:
-        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    def update_equity(self, equity: float, now: datetime | None = None) -> None:
+        today = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
         if self.state.day != today:
             self.state.day, self.state.day_start_equity = today, equity
         self.state.peak_equity = max(self.state.peak_equity, equity)
@@ -64,13 +64,13 @@ class RiskManager:
         max_notional = min(equity * self.cfg["max_position_pct"] / 100, cash * 0.98)
         return max(0.0, min(qty, max_notional / price))
 
-    def new_position(self, symbol, qty, price, atr, reason) -> Position:
+    def new_position(self, symbol, qty, price, atr, reason, now: datetime | None = None) -> Position:
         return Position(
             symbol=symbol, qty=qty, entry=price,
             stop=price - atr * self.s["stop_atr_mult"],
             take_profit=price + atr * self.s["take_profit_atr_mult"],
             highest=price,
-            opened_at=datetime.now(timezone.utc).isoformat(),
+            opened_at=(now or datetime.now(timezone.utc)).isoformat(),
             reason=reason,
         )
 
