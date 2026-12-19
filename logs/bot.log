@@ -13,3 +13,6 @@
 2026-12-19 11:25:55,445 INFO Starting bot in PAPER mode
 2026-12-19 11:26:00,010 INFO news: bias=0 event_risk=normal | No clear crypto-moving shock in the last ~6 hours (Saturday). Central bank week (Fed hike to 4.00-4.25% earlier in Dec, BoJ) is past and FX reaction muted; no F
 2026-12-19 11:26:00,030 INFO equity=1150.00 USDT cash=1150.00 open={}
+2026-12-19 12:26:48,573 INFO Starting bot in PAPER mode
+2026-12-19 12:26:53,347 INFO news: bias=0 event_risk=normal | Weekend session with no high-impact events scheduled in the next 2 hours. BTC recently reclaimed 50k as forced selling eased, but it is still down about 50% for
+2026-12-19 12:26:53,373 INFO equity=1150.00 USDT cash=1150.00 open={}
