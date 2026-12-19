@@ -31,3 +31,15 @@ See `BACKTEST_RESULTS.md`. Long + short: +16.3% over a year where buy-and-hold l
 2. Backtest on 1 year of Bitget data and tune <- done
 3. Paper/demo trade for 2 to 4 weeks with daily reports
 4. Go live small (INR 10k to 20k) after approval, then scale
+
+## Hourly runs by Claude (no server)
+A Claude scheduled task runs every hour:
+1. `eval "$(tools/hourly_prepare.sh)"` installs deps and restores saved state from the `bot-state` branch.
+2. Claude reads the important global news and writes `python -m tools.write_news --bias N --event-risk normal|high --summary ...`.
+   Bias <= -1 blocks new longs, >= +1 blocks new shorts, high event risk blocks all new entries.
+3. `tools/hourly_run.sh` runs one bot pass, writes `latest_report.md`, and pushes state back to `bot-state`.
+
+Mode is `demo` when `BITGET_API_KEY` is set in the environment, otherwise `paper`. The hourly script refuses `live`.
+Because the bot only wakes hourly, it replays every candle since the last run for exits, and in demo/live it
+keeps a reduce-only stop-loss order on Bitget so positions are protected between runs.
+The news factor is a judgement filter and is not part of the backtest.
