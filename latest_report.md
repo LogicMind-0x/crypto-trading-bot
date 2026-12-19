@@ -1,9 +1,9 @@
-# Bot report 2026-12-19 09:26 UTC
+# Bot report 2026-12-19 10:26 UTC
 
 - Status: equity=1150.00 USDT cash=1150.00 open={}
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
-- News: bias 0, event risk normal: Saturday with no high-impact data due. Bitcoin is recovering toward 50k after a roughly 50% 2026 rout as forced selling eases, but ETF outflows and a hawkish Fed (hiked to 4.00-4.25% on Dec 9) keep the picture mixed.
+- News: bias 0, event risk normal: Saturday with no scheduled high-impact events in the next 2 hours. Recent headlines are mixed: BTC reported reclaiming 50k as forced selling eases, against a backdrop of a ~50% 2026 rout and central banks signalling the end of easing. No fresh shock in the last few hours.
 
 ## Open positions
 - none

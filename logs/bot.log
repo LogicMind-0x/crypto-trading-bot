@@ -7,3 +7,6 @@
 2026-12-19 09:26:08,409 INFO Starting bot in PAPER mode
 2026-12-19 09:26:14,631 INFO news: bias=0 event_risk=normal | Saturday with no high-impact data due. Bitcoin is recovering toward 50k after a roughly 50% 2026 rout as forced selling eases, but ETF outflows and a hawkish Fe
 2026-12-19 09:26:14,654 INFO equity=1150.00 USDT cash=1150.00 open={}
+2026-12-19 10:26:06,133 INFO Starting bot in PAPER mode
+2026-12-19 10:26:10,801 INFO news: bias=0 event_risk=normal | Saturday with no scheduled high-impact events in the next 2 hours. Recent headlines are mixed: BTC reported reclaiming 50k as forced selling eases, against a ba
+2026-12-19 10:26:10,830 INFO equity=1150.00 USDT cash=1150.00 open={}
