@@ -13,6 +13,7 @@ class Position:
     highest: float
     opened_at: str
     reason: str
+    side: str = "long"
 
 
 @dataclass
@@ -64,23 +65,35 @@ class RiskManager:
         max_notional = min(equity * self.cfg["max_position_pct"] / 100, cash * 0.98)
         return max(0.0, min(qty, max_notional / price))
 
-    def new_position(self, symbol, qty, price, atr, reason, now: datetime | None = None) -> Position:
+    def new_position(self, symbol, qty, price, atr, reason, now: datetime | None = None,
+                     side: str = "long") -> Position:
+        sgn = 1 if side == "long" else -1
         return Position(
             symbol=symbol, qty=qty, entry=price,
-            stop=price - atr * self.s["stop_atr_mult"],
-            take_profit=price + atr * self.s["take_profit_atr_mult"],
-            highest=price,
+            stop=price - sgn * atr * self.s["stop_atr_mult"],
+            take_profit=price + sgn * atr * self.s["take_profit_atr_mult"],
+            highest=price,  # best price seen in our favour (lowest for shorts)
             opened_at=(now or datetime.now(timezone.utc)).isoformat(),
-            reason=reason,
+            reason=reason, side=side,
         )
 
     def check_exit(self, pos: Position, high: float, low: float, close: float, atr: float):
         """Return (exit_reason, exit_price) or (None, None). Updates trailing stop."""
+        trail = atr * self.s["trail_atr_mult"]
+        if pos.side == "short":
+            if high >= pos.stop:
+                return "stop-loss", pos.stop
+            if low <= pos.take_profit:
+                return "take-profit", pos.take_profit
+            pos.highest = min(pos.highest, low)
+            if pos.highest < pos.entry - atr:
+                pos.stop = min(pos.stop, pos.highest + trail, pos.entry)
+            return None, None
         if low <= pos.stop:
             return "stop-loss", pos.stop
         if high >= pos.take_profit:
             return "take-profit", pos.take_profit
         pos.highest = max(pos.highest, high)
         if pos.highest > pos.entry + atr:  # in profit by 1 ATR: start trailing
-            pos.stop = max(pos.stop, pos.highest - atr * self.s["trail_atr_mult"], pos.entry)
+            pos.stop = max(pos.stop, pos.highest - trail, pos.entry)
         return None, None

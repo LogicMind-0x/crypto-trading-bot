@@ -3,6 +3,9 @@
 - paper: local simulation with live Bitget prices (no keys, no orders sent)
 - demo:  Bitget demo trading via API (virtual funds, header paptrading=1)
 - live:  real money on Bitget
+
+With allow_short, demo/live trade USDT-M perpetual futures at 1x isolated margin
+(longs and shorts from one wallet). Without it, demo/live trade spot, long only.
 """
 import json
 import os
@@ -12,8 +15,8 @@ import ccxt
 import pandas as pd
 
 
-def make_client(mode: str) -> ccxt.bitget:
-    params = {"enableRateLimit": True, "options": {"defaultType": "spot"}}
+def make_client(mode: str, futures: bool = False) -> ccxt.bitget:
+    params = {"enableRateLimit": True, "options": {"defaultType": "swap" if futures else "spot"}}
     if mode in ("demo", "live"):
         params.update(
             apiKey=os.environ["BITGET_API_KEY"],
@@ -41,57 +44,90 @@ def fetch_ohlcv(ex, symbol: str, timeframe: str, limit: int = 300) -> pd.DataFra
 
 
 class Broker:
-    """Uniform buy/sell/balance interface over paper or real Bitget accounts."""
+    """Uniform open/close/equity interface over paper or real Bitget accounts.
+    Positions themselves (entry, stop, side) are tracked by the risk state in main.py."""
 
-    def __init__(self, ex, mode: str, starting_cash: float, fee_pct: float, state_dir: Path):
-        self.ex, self.mode, self.fee = ex, mode, fee_pct / 100
+    def __init__(self, ex, mode: str, starting_cash: float, fee_pct: float, state_dir: Path,
+                 futures: bool = False):
+        self.ex, self.mode, self.fee, self.futures = ex, mode, fee_pct / 100, futures
         self.paper_file = state_dir / "paper_account.json"
+        self._prepared: set[str] = set()
         if mode == "paper":
-            if self.paper_file.exists():
-                self.acct = json.loads(self.paper_file.read_text())
-            else:
-                self.acct = {"USDT": starting_cash}
+            self.acct = (json.loads(self.paper_file.read_text()) if self.paper_file.exists()
+                         else {"USDT": starting_cash})
+
+    # ---- helpers -------------------------------------------------------
+    def market(self, symbol: str) -> str:
+        return f"{symbol}:USDT" if self.futures and ":" not in symbol else symbol
 
     def _save(self):
         if self.mode == "paper":
             self.paper_file.write_text(json.dumps(self.acct, indent=2))
 
+    def _prepare(self, sym: str):
+        """1x leverage, isolated margin, one-way mode. Done once per symbol."""
+        if not self.futures or sym in self._prepared:
+            return
+        for call in (lambda: self.ex.set_position_mode(False, sym),
+                     lambda: self.ex.set_margin_mode("isolated", sym),
+                     lambda: self.ex.set_leverage(1, sym)):
+            try:
+                call()
+            except ccxt.BaseError:
+                pass  # already set, or not allowed while a position is open
+        self._prepared.add(sym)
+
+    # ---- account -------------------------------------------------------
     def cash(self) -> float:
         if self.mode == "paper":
             return self.acct.get("USDT", 0.0)
-        return float(self.ex.fetch_balance()["free"].get("USDT", 0.0))
+        bal = self.ex.fetch_balance({"type": "swap"} if self.futures else {})
+        return float(bal["free"].get("USDT", 0.0))
 
-    def equity(self, prices: dict) -> float:
+    def equity(self, prices: dict, positions: dict) -> float:
+        """positions: symbol -> dict(side, qty, entry) from the risk state."""
         if self.mode == "paper":
             total = self.acct.get("USDT", 0.0)
-            for sym, p in prices.items():
-                total += self.acct.get(sym.split("/")[0], 0.0) * p
+            for sym, p in positions.items():
+                px = prices[sym]
+                total += p["qty"] * px if p["side"] == "long" else p["qty"] * (2 * p["entry"] - px)
             return total
+        if self.futures:
+            return float(self.ex.fetch_balance({"type": "swap"})["total"].get("USDT", 0.0))
         bal = self.ex.fetch_balance()["total"]
         total = float(bal.get("USDT", 0.0))
-        for sym, p in prices.items():
-            total += float(bal.get(sym.split("/")[0], 0.0)) * p
+        for sym, px in prices.items():
+            total += float(bal.get(sym.split("/")[0], 0.0)) * px
         return total
 
-    def buy(self, symbol: str, qty: float, price: float) -> float:
+    # ---- orders --------------------------------------------------------
+    def open(self, symbol: str, side: str, qty: float, price: float) -> float:
+        """Open a long or short. Returns filled quantity."""
         if self.mode == "paper":
-            base = symbol.split("/")[0]
-            self.acct["USDT"] -= qty * price * (1 + self.fee)
-            self.acct[base] = self.acct.get(base, 0.0) + qty
+            notional = qty * price
+            self.acct["USDT"] -= notional * (1 + self.fee) if side == "long" else notional * (1 + self.fee)
             self._save()
             return qty
-        qty = float(self.ex.amount_to_precision(symbol, qty))
-        order = self.ex.create_order(symbol, "market", "buy", qty, price,
-                                     params={"createMarketBuyOrderRequiresPrice": False,
-                                             "cost": qty * price})
+        m = self.market(symbol)
+        if side == "short" and not self.futures:
+            raise RuntimeError("shorts need futures (allow_short: true)")
+        self._prepare(m)
+        qty = float(self.ex.amount_to_precision(m, qty))
+        params = {} if self.futures else {"createMarketBuyOrderRequiresPrice": False}
+        if not self.futures:
+            params["cost"] = qty * price
+        order = self.ex.create_order(m, "market", "buy" if side == "long" else "sell", qty, price, params)
         return float(order.get("filled") or qty)
 
-    def sell(self, symbol: str, qty: float, price: float) -> None:
+    def close(self, symbol: str, side: str, qty: float, price: float, entry: float) -> None:
         if self.mode == "paper":
-            base = symbol.split("/")[0]
-            self.acct[base] = max(0.0, self.acct.get(base, 0.0) - qty)
-            self.acct["USDT"] += qty * price * (1 - self.fee)
+            if side == "long":
+                self.acct["USDT"] += qty * price * (1 - self.fee)
+            else:  # return margin plus profit/loss of the short
+                self.acct["USDT"] += qty * entry + qty * (entry - price) - qty * price * self.fee
             self._save()
             return
-        qty = float(self.ex.amount_to_precision(symbol, qty))
-        self.ex.create_order(symbol, "market", "sell", qty)
+        m = self.market(symbol)
+        qty = float(self.ex.amount_to_precision(m, qty))
+        params = {"reduceOnly": True} if self.futures else {}
+        self.ex.create_order(m, "market", "sell" if side == "long" else "buy", qty, None, params)

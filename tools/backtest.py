@@ -26,20 +26,24 @@ def prepare(sym, cfg):
     s = cfg["strategy"]
     df = add_indicators(load(sym, cfg["timeframe"]), s)
     htf = load(sym, cfg["trend_timeframe"])
-    htf["htf_up"] = (ind.ema(htf["close"], s["ema_fast"]) > ind.ema(htf["close"], s["ema_slow"])) & (
-        htf["close"] > ind.ema(htf["close"], s["ema_slow"]))
+    ef, es = ind.ema(htf["close"], s["ema_fast"]), ind.ema(htf["close"], s["ema_slow"])
+    htf["htf_up"] = (ef > es) & (htf["close"] > es)
+    htf["htf_down"] = (ef < es) & (htf["close"] < es)
     tf_h = pd.Timedelta(cfg["timeframe"]); htf_h = pd.Timedelta(cfg["trend_timeframe"])
     df["close_time"] = df["ts"] + tf_h
     htf["close_time"] = htf["ts"] + htf_h  # only use 4h candles that have closed
-    df = pd.merge_asof(df.sort_values("close_time"), htf[["close_time", "htf_up"]].sort_values("close_time"),
+    df = pd.merge_asof(df.sort_values("close_time"), htf[["close_time", "htf_up", "htf_down"]].sort_values("close_time"),
                        on="close_time", direction="backward")
     df["htf_up"] = df["htf_up"].fillna(False).astype(bool)
+    df["htf_down"] = df["htf_down"].fillna(False).astype(bool)
     return df.set_index("ts")
 
 
 def run(cfg, days, end_offset_days=0):
     s_cfg, r_cfg = cfg["strategy"], cfg["risk"]
     fee = r_cfg["fee_pct"] / 100
+    allow_short = bool(cfg.get("allow_short", False))
+    funding = cfg.get("funding_pct_per_8h", 0.01) / 100  # cost of holding a perp short
     data = {sym: prepare(sym, cfg) for sym in cfg["symbols"]}
     end = min(d.index[-1] for d in data.values()) - pd.Timedelta(days=end_offset_days)
     start = end - pd.Timedelta(days=days)
@@ -50,8 +54,12 @@ def run(cfg, days, end_offset_days=0):
     positions: dict[str, Position] = {}
     trades, curve = [], []
 
+    def value(sym, p, t):
+        c = data[sym].at[t, "close"]
+        return p.qty * c if p.side == "long" else p.qty * p.entry + p.qty * (p.entry - c)
+
     def equity_at(t):
-        return cash + sum(p.qty * data[s].at[t, "close"] for s, p in positions.items())
+        return cash + sum(value(s, p, t) for s, p in positions.items())
 
     for i, t in enumerate(times):
         if i == 0:
@@ -62,16 +70,24 @@ def run(cfg, days, end_offset_days=0):
             bar, prevbar = data[sym].loc[t], data[sym].loc[prev_t]
             reason, px = risk.check_exit(pos, bar.high, bar.low, bar.close, bar.atr)
             if reason is None:
-                sig = signal_from_rows(bar, prevbar, bool(bar.htf_up), True)
-                if sig.action == "sell" or risk.state.halted:
-                    reason, px = (sig.reason if sig.action == "sell" else "halt"), bar.close
+                sig = signal_from_rows(bar, prevbar, bool(bar.htf_up), True, pos.side,
+                                       trend_exit=s_cfg.get("trend_exit", True))
+                if sig.action in ("sell", "cover") or risk.state.halted:
+                    reason, px = (sig.reason if sig.action in ("sell", "cover") else "halt"), bar.close
             if reason:
-                px *= (1 - SLIPPAGE)
-                cash += pos.qty * px * (1 - fee)
-                pnl = pos.qty * (px * (1 - fee) - pos.entry * (1 + fee))
+                if pos.side == "long":
+                    px *= (1 - SLIPPAGE)
+                    cash += pos.qty * px * (1 - fee)
+                    pnl = pos.qty * (px * (1 - fee) - pos.entry * (1 + fee))
+                else:
+                    px *= (1 + SLIPPAGE)
+                    hours = (t - pd.Timestamp(pos.opened_at)).total_seconds() / 3600
+                    pnl = pos.qty * (pos.entry - px) - pos.qty * (pos.entry + px) * fee \
+                        - pos.qty * pos.entry * funding * hours / 8
+                    cash += pos.qty * pos.entry + pnl
                 trades.append({"symbol": sym, "entry_time": pos.opened_at, "exit_time": t.isoformat(),
                                "entry": pos.entry, "exit": px, "qty": pos.qty, "setup": pos.reason,
-                               "exit_reason": reason, "pnl": pnl,
+                               "side": pos.side, "exit_reason": reason, "pnl": pnl,
                                "ret_pct": (px / pos.entry - 1) * 100})
                 del positions[sym]
 
@@ -88,26 +104,33 @@ def run(cfg, days, end_offset_days=0):
             bar, prevbar = data[sym].loc[t], data[sym].loc[prev_t]
             if np.isnan(bar.ema_trend) or np.isnan(bar.bb_low):
                 continue
-            sig = signal_from_rows(bar, prevbar, bool(bar.htf_up), False)
-            if sig.action != "buy":
+            sig = signal_from_rows(bar, prevbar, bool(bar.htf_up), False, "long",
+                                   bool(bar.htf_down), allow_short,
+                                   s_cfg.get("entry_mode", "pullback"), s_cfg.get("trend_exit", True))
+            if sig.action not in ("buy", "short"):
                 continue
-            px = bar.close * (1 + SLIPPAGE)
+            side = "long" if sig.action == "buy" else "short"
+            px = bar.close * (1 + SLIPPAGE if side == "long" else 1 - SLIPPAGE)
             qty = risk.size_position(eq, cash, px, bar.atr)
             if qty * px < 10:
                 continue
-            cash -= qty * px * (1 + fee)
-            positions[sym] = risk.new_position(sym, qty, px, bar.atr, sig.reason, t.to_pydatetime())
+            cash -= qty * px * (1 + fee) if side == "long" else qty * px
+            positions[sym] = risk.new_position(sym, qty, px, bar.atr, sig.reason, t.to_pydatetime(), side)
             risk.state.positions[sym] = 1
         curve.append({"ts": t, "equity": equity_at(t)})
 
     # close anything still open at the end, at market
     for sym, pos in positions.items():
         px = data[sym].at[times[-1], "close"]
-        pnl = pos.qty * (px * (1 - fee) - pos.entry * (1 + fee))
-        cash += pos.qty * px * (1 - fee)
+        if pos.side == "long":
+            pnl = pos.qty * (px * (1 - fee) - pos.entry * (1 + fee))
+            cash += pos.qty * px * (1 - fee)
+        else:
+            pnl = pos.qty * (pos.entry - px) - pos.qty * (pos.entry + px) * fee
+            cash += pos.qty * pos.entry + pnl
         trades.append({"symbol": sym, "entry_time": pos.opened_at, "exit_time": times[-1].isoformat(),
                        "entry": pos.entry, "exit": px, "qty": pos.qty, "setup": pos.reason,
-                       "exit_reason": "end of test", "pnl": pnl, "ret_pct": (px / pos.entry - 1) * 100})
+                       "side": pos.side, "exit_reason": "end of test", "pnl": pnl, "ret_pct": (px / pos.entry - 1) * 100})
 
     curve = pd.DataFrame(curve).set_index("ts")["equity"]
     bh = sum((data[s].loc[start:end, "close"] / data[s].loc[start:end, "close"].iloc[0]) for s in cfg["symbols"]) \
@@ -144,8 +167,11 @@ if __name__ == "__main__":
     ap.add_argument("--days", type=int, default=365)
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("--out", default="backtest_results")
+    ap.add_argument("--short", action="store_true", help="allow 1x futures shorts")
     a = ap.parse_args()
     cfg = yaml.safe_load((ROOT / a.config).read_text())
+    if a.short:
+        cfg["allow_short"] = True
     trades, curve, bh, state = run(cfg, a.days)
     summary = summarize(trades, curve, bh, cfg["starting_capital_usdt"], state)
     out = ROOT / a.out; out.mkdir(exist_ok=True)
@@ -154,6 +180,6 @@ if __name__ == "__main__":
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
     if len(trades):
-        print(trades.groupby(["setup"]).pnl.agg(["count", "sum", "mean"]).round(2))
+        print(trades.groupby(["side", "setup"]).pnl.agg(["count", "sum", "mean"]).round(2))
         print(trades.groupby(["exit_reason"]).pnl.agg(["count", "sum"]).round(2))
         print(trades.groupby(["symbol"]).pnl.agg(["count", "sum"]).round(2))

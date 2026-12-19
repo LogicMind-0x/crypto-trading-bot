@@ -4,9 +4,12 @@
 1. Log in to bitget.com (KYC must be complete).
 2. Switch the account to **Demo** mode (toggle near your profile / "Demo Trading").
 3. Go to **Personal Center > API Key Management > Create Demo API Key**.
-4. Permissions: **Read + Trade only**. Do **not** enable Withdraw or Transfer.
+4. Permissions: **Read + Trade only** (include Futures trading, the bot shorts via USDT-M futures at 1x). Do **not** enable Withdraw or Transfer.
 5. Set a passphrase and write down the API key, secret and passphrase.
 6. Never paste these keys into chat. They go only into the `.env` file on your server.
+
+After creating it, make sure the demo **USDT-M Futures** account holds the demo USDT
+(transfer from spot to futures inside the demo account if needed).
 
 ## B. Get a small server that runs 24/7
 Any Linux VPS with 1 vCPU / 1 GB RAM is enough (roughly INR 400 to 800 per month):

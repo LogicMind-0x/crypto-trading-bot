@@ -39,5 +39,23 @@ def test_safety_rails():
     assert rm.state.halted and not rm.can_open_new(840)[0]
 
 
+
+
+def test_short_exits_and_paper_accounting(tmp_path=None):
+    import tempfile
+    from bot.exchange import Broker
+    rm = RiskManager(cfg["risk"], cfg["strategy"], RiskState(peak_equity=1000))
+    pos = rm.new_position("ETH/USDT", 1.0, 100.0, 2.0, "breakdown", side="short")
+    assert pos.stop > 100 and pos.take_profit < 100
+    assert rm.check_exit(pos, 107, 99, 100, 2.0)[0] == "stop-loss"
+    d = Path(tempfile.mkdtemp())
+    b = Broker(None, "paper", 1000, 0.0, d)
+    b.open("ETH/USDT", "short", 1.0, 100.0)
+    p = {"ETH/USDT": {"side": "short", "qty": 1.0, "entry": 100.0}}
+    assert abs(b.equity({"ETH/USDT": 90.0}, p) - 1010) < 1e-9   # price fell 10 -> +10
+    b.close("ETH/USDT", "short", 1.0, 90.0, 100.0)
+    assert abs(b.cash() - 1010) < 1e-9
+
+
 if __name__ == "__main__":
-    test_signals_and_sizing(); test_safety_rails(); print("all offline tests passed")
+    test_signals_and_sizing(); test_safety_rails(); test_short_exits_and_paper_accounting(); print("all offline tests passed")
