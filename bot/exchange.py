@@ -21,6 +21,13 @@ def make_client(mode: str) -> ccxt.bitget:
             password=os.environ["BITGET_API_PASSPHRASE"],
         )
     ex = ccxt.bitget(params)
+    # ccxt ignores the standard proxy env vars, so pass them through if set
+    proxy = os.getenv("HTTPS_PROXY") or os.getenv("https_proxy")
+    if proxy:
+        ex.https_proxy = proxy
+    ca = os.getenv("REQUESTS_CA_BUNDLE") or os.getenv("SSL_CERT_FILE")
+    if ca and hasattr(ex, "session"):
+        ex.session.verify = ca
     if mode == "demo":
         ex.set_sandbox_mode(True)  # sends paptrading: 1
     return ex
