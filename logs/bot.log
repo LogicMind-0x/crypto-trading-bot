@@ -1,3 +1,6 @@
 2026-12-19 07:18:05,667 INFO Starting bot in PAPER mode
 2026-12-19 07:18:09,399 INFO news: bias=0 event_risk=normal | Weekend (Saturday) with no fresh market-moving crypto news found in the last few hours and no FOMC/CPI/NFP due within 2 hours. Background stays weak: Bitcoin is
 2026-12-19 07:18:09,418 INFO equity=1150.00 USDT cash=1150.00 open={}
+2026-12-19 08:26:30,218 INFO Starting bot in PAPER mode
+2026-12-19 08:26:35,018 INFO news: bias=0 event_risk=normal | Saturday with no high-impact data due. Bitcoin is recovering toward 50k after a roughly 50% 2026 rout as forced selling eases, but ETF outflows and a hawkish Fe
+2026-12-19 08:26:35,052 INFO equity=1150.00 USDT cash=1150.00 open={}

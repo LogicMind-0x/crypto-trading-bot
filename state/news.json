@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T07:18:03.841008+00:00",
+  "generated_at": "2026-12-19T08:26:27.469000+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Weekend (Saturday) with no fresh market-moving crypto news found in the last few hours and no FOMC/CPI/NFP due within 2 hours. Background stays weak: Bitcoin is down about 50% this year, the Fed hiked to 4.00-4.25% on Dec 9, and spot ETFs saw heavy outflows earlier this month, but nothing new and clear to tilt the next few hours.",
+  "summary": "Saturday with no high-impact data due. Bitcoin is recovering toward 50k after a roughly 50% 2026 rout as forced selling eases, but ETF outflows and a hawkish Fed (hiked to 4.00-4.25% on Dec 9) keep the picture mixed.",
   "headlines": [
-    "Bitcoin reclaims $50,000 as forced selling and tech fears ease (Bloomberg Government)",
-    "Bitcoin's 50% rout stands out even in a year of global turmoil (Bloomberg Government)",
-    "Fed raises rates to 4.00-4.25% (TMGM, Dec 10)",
-    "Spot bitcoin ETFs shed $1.8B in second-largest weekly outflow (The Block, Dec 7)",
-    "US crypto funds shed $952M as Clarity Act delay sparks panic (Decrypt)"
+    "Bitcoin reclaims 50,000 as forced selling and tech fears ease (Bloomberg Government)",
+    "Bitcoin's 50% rout stands out in a year of global turmoil (Bloomberg Tax)",
+    "Major central bank decisions failing to move FX market (FXStreet, Dec 17)",
+    "Fed raises rates to 4.00-4.25% while China signals easing (TMGM, Dec 10)",
+    "Bitcoin ETFs bleed record 6.2B in November (The Block)"
   ]
 }
