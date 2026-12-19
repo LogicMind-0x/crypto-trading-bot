@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-19T10:26:03.095440+00:00",
+  "generated_at": "2026-12-19T11:25:53.217069+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Saturday with no scheduled high-impact events in the next 2 hours. Recent headlines are mixed: BTC reported reclaiming 50k as forced selling eases, against a backdrop of a ~50% 2026 rout and central banks signalling the end of easing. No fresh shock in the last few hours.",
+  "summary": "No clear crypto-moving shock in the last ~6 hours (Saturday). Central bank week (Fed hike to 4.00-4.25% earlier in Dec, BoJ) is past and FX reaction muted; no FOMC/CPI/NFP due in the next 2 hours.",
   "headlines": [
-    "Bitcoin reclaims 50,000 as forced selling and tech fears ease (Bloomberg Gov)",
-    "Bitcoin's 50% rout stands out in a year of global turmoil (Bloomberg Tax)",
     "Major central bank decisions failing to move FX market (FXStreet, Dec 17)",
-    "Big central banks signal rate-cut cycle is ending (Tribune)"
+    "Fed raises rates to 4.00-4.25% (TMGM, Dec 10)",
+    "Market Outlook Dec 17, 2026 (MQL5)"
   ]
 }
