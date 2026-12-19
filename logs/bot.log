@@ -16,3 +16,6 @@
 2026-12-19 12:26:48,573 INFO Starting bot in PAPER mode
 2026-12-19 12:26:53,347 INFO news: bias=0 event_risk=normal | Weekend session with no high-impact events scheduled in the next 2 hours. BTC recently reclaimed 50k as forced selling eased, but it is still down about 50% for
 2026-12-19 12:26:53,373 INFO equity=1150.00 USDT cash=1150.00 open={}
+2026-12-19 13:26:14,756 INFO Starting bot in PAPER mode
+2026-12-19 13:26:19,530 INFO news: bias=0 event_risk=normal | Saturday, no fresh market-moving shock found in the last ~6 hours. Background: BTC down ~50% in 2026 but recently reclaimed $50k as forced selling eased; centra
+2026-12-19 13:26:19,551 INFO equity=1150.00 USDT cash=1150.00 open={}
