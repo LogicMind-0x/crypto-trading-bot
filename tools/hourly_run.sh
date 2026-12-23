@@ -12,6 +12,8 @@ if [ -z "$MODE" ]; then
 fi
 if [ "$MODE" = "live" ]; then echo "hourly_run.sh refuses live mode" >&2; exit 1; fi
 TRADING_MODE="$MODE" python -m bot.main --once
+# second paper account; a failure here must not stop the main bot's state from being saved
+python -m bot.combined || echo "WARNING: combined strategy run failed" >&2
 python -m tools.report > "$BOT_DATA_DIR/latest_report.md"
 cat "$BOT_DATA_DIR/latest_report.md"
 cd "$BOT_DATA_DIR"

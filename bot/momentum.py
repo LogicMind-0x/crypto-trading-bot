@@ -43,17 +43,36 @@ def _signed(p: dict | None) -> float:
     return 0.0 if p is None else (p["qty"] if p["side"] == "long" else -p["qty"])
 
 
+def funding_since(ex, st, now: datetime) -> dict[str, float]:
+    """Funding actually charged by Bitget since the last run, per open position (sum of rates)."""
+    if not st.last_funding:
+        return {}
+    lo, hi = datetime.fromisoformat(st.last_funding).timestamp() * 1000, now.timestamp() * 1000
+    return {s: sum(float(r["fundingRate"]) for r in ex.fetch_funding_rate_history(f"{s}:USDT", limit=100)
+                   if lo < r["timestamp"] <= hi) for s in st.positions}
+
+
 def run_momentum(cfg, broker, risk: RiskManager, closes: dict, bar_day: str, prices: dict,
-                 news: dict, record, now: datetime | None = None) -> None:
-    """One pass. `closes` are closed daily candles, `bar_day` the date of the newest one.
+                 news: dict, record, now: datetime | None = None, rates: dict | None = None) -> None:
+    """One pass of the 3-coin strategy. `closes` are closed daily candles, `bar_day` the newest."""
+    weights = {} if risk.state.halted else target_weights(closes, cfg["momentum"])
+    rebalance(cfg, broker, risk, weights, bar_day, prices, news, record, now, rates, "momentum target")
+
+
+def rebalance(cfg, broker, risk: RiskManager, weights: dict, bar_day: str, prices: dict, news: dict,
+              record, now: datetime | None = None, rates: dict | None = None, label: str = "target") -> None:
+    """Move the account towards `weights` (signed share of equity). Coins held but not in
+    `weights` are closed.
     Each coin is rebalanced once per daily candle. Increases blocked by news or the daily
     pause are retried on later runs of the same day; reductions are never blocked."""
     now = now or datetime.now(timezone.utc)
     m, st, fee = cfg["momentum"], risk.state, cfg["risk"]["fee_pct"] / 100
     slip = m["paper_slippage_pct"] / 100 if broker.mode == "paper" else 0.0
 
-    if broker.mode == "paper":  # longs pay funding; shorts are assumed to receive nothing
-        if st.last_funding:
+    if broker.mode == "paper":
+        if rates is not None:   # real rates: positive means longs pay shorts
+            broker.charge(sum(_signed(p) * prices[s] * rates.get(s, 0.0) for s, p in st.positions.items()))
+        elif st.last_funding:   # replays: longs pay an assumed rate, shorts receive nothing
             hours = max(0.0, (now - datetime.fromisoformat(st.last_funding)).total_seconds() / 3600)
             longs = sum(p["qty"] * prices[s] for s, p in st.positions.items() if p["side"] == "long")
             broker.charge(longs * cfg.get("funding_pct_per_8h", 0.01) / 100 * hours / 8)
@@ -83,7 +102,7 @@ def run_momentum(cfg, broker, risk: RiskManager, closes: dict, bar_day: str, pri
             p["entry"] = (p["entry"] * p["qty"] + px * filled) / (p["qty"] + filled)
             p["qty"] += filled
         else:
-            st.positions[sym] = Position(sym, filled, px, 0.0, 0.0, px, now.isoformat(), "daily momentum",
+            st.positions[sym] = Position(sym, filled, px, 0.0, 0.0, px, now.isoformat(), label.removesuffix(" target"),
                                          side, bar_day).__dict__
         log.info("ADD %s %s qty=%.6f @ %.4f %s", side, sym, filled, px, reason)
         record({"time": now.isoformat(), "symbol": sym, "side": side, "action": "open", "qty": filled,
@@ -95,8 +114,8 @@ def run_momentum(cfg, broker, risk: RiskManager, closes: dict, bar_day: str, pri
         log.info("No trading: HALTED %s", st.halt_reason)
         return
 
-    weights = target_weights(closes, m)
-    for sym, w in weights.items():
+    targets = {**{s: 0.0 for s in st.positions if s not in weights}, **weights}
+    for sym, w in targets.items():
         if st.rebalanced.get(sym) == bar_day:
             continue
         px, target = prices[sym], w * equity                 # signed USDT
@@ -119,6 +138,6 @@ def run_momentum(cfg, broker, risk: RiskManager, closes: dict, bar_day: str, pri
         if not ok:
             log.info("WAIT %s %s: %s", side, sym, why)       # retried next run
             continue
-        add(sym, side, abs(diff) / px, "momentum target")
+        add(sym, side, abs(diff) / px, label)
         st.rebalanced[sym] = bar_day
-    log.info("targets for %s: %s", bar_day, {s: f"{w:+.1%}" for s, w in weights.items()})
+    log.info("targets for %s: %s", bar_day, {s: f"{w:+.1%}" for s, w in targets.items()})
