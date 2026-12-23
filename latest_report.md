@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 13:26 UTC
+# Bot report 2026-12-23 14:26 UTC
 
-- News: bias 0, event risk high: Mixed: BTC is steady near 47.3k, up about 4.6% over 24h on short covering, while spot ETF outflows and a strong dollar weigh. US PCE inflation and GDP are due at 13:30 UTC, minutes after this check, so event risk is high.
+- News: bias 0, event risk normal: Mixed: November headline PCE came in slightly hot at 3.8% y/y (3.7% expected), while core PCE (3.4%) and Q3 GDP (4.3%) were in line and jobless claims were low. BTC slipped about 1% to 46.7k after the data but is still up on the day; ETF outflows continue. The data is now out and no FOMC, CPI or NFP is due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1149.09 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 13:26 UTC
+- Status: equity=1150.34 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 14:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1147.27 USDT cash=660.30 long=10 short=15
-- Last run: 2026-12-23 13:26 UTC
+- Status: equity=1149.19 USDT cash=660.32 long=10 short=15
+- Last run: 2026-12-23 14:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 

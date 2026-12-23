@@ -64,3 +64,7 @@
 2026-12-23 13:26:03,852 INFO news: bias=0 event_risk=high | Mixed: BTC is steady near 47.3k, up about 4.6% over 24h on short covering, while spot ETF outflows and a strong dollar weigh. US PCE inflation and GDP are due a
 2026-12-23 13:26:04,509 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 13:26:04,509 INFO equity=1149.09 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 14:26:12,316 INFO Starting bot in PAPER mode
+2026-12-23 14:26:18,688 INFO news: bias=0 event_risk=normal | Mixed: November headline PCE came in slightly hot at 3.8% y/y (3.7% expected), while core PCE (3.4%) and Q3 GDP (4.3%) were in line and jobless claims were low.
+2026-12-23 14:26:19,358 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 14:26:19,358 INFO equity=1150.34 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
