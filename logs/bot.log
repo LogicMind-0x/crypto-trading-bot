@@ -68,3 +68,7 @@
 2026-12-23 14:26:18,688 INFO news: bias=0 event_risk=normal | Mixed: November headline PCE came in slightly hot at 3.8% y/y (3.7% expected), while core PCE (3.4%) and Q3 GDP (4.3%) were in line and jobless claims were low.
 2026-12-23 14:26:19,358 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 14:26:19,358 INFO equity=1150.34 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 15:26:09,725 INFO Starting bot in PAPER mode
+2026-12-23 15:26:17,941 INFO news: bias=0 event_risk=normal | Mixed: BTC has slid about 2% from its pre-data level to roughly 46.3k after November PCE inflation came in at 3.8% y/y, with yields and the dollar firmer. Again
+2026-12-23 15:26:18,665 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 15:26:18,665 INFO equity=1151.13 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
