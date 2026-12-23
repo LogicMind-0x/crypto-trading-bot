@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 12:26 UTC
+# Bot report 2026-12-23 13:26 UTC
 
-- News: bias 0, event risk high: Mixed: BTC is holding near 47k after Tuesday's short-squeeze rebound, but spot BTC ETFs lost about 77M USD on Tuesday, US chip stocks fell and the 10-year yield is above 5%. US PCE inflation and GDP are due 13:30 UTC, about one hour away, so event risk is high.
+- News: bias 0, event risk high: Mixed: BTC is steady near 47.3k, up about 4.6% over 24h on short covering, while spot ETF outflows and a strong dollar weigh. US PCE inflation and GDP are due at 13:30 UTC, minutes after this check, so event risk is high.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1148.74 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 12:26 UTC
+- Status: equity=1149.09 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 13:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1147.28 USDT cash=660.28 long=10 short=15
-- Last run: 2026-12-23 12:26 UTC
+- Status: equity=1147.27 USDT cash=660.30 long=10 short=15
+- Last run: 2026-12-23 13:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
