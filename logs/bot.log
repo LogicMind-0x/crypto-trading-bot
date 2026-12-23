@@ -48,3 +48,7 @@
 2026-12-23 09:26:08,261 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 47.2k, giving back part of Tuesday's roughly 6% rebound on profit-taking. European stocks are higher and oil is easing after Trump sa
 2026-12-23 09:26:08,975 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 09:26:08,975 INFO equity=1149.14 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 10:26:00,280 INFO Starting bot in PAPER mode
+2026-12-23 10:26:06,489 INFO news: bias=0 event_risk=normal | Mixed, no clear new shock found in the last few hours. BTC is steady near 47.2k, up about 4% over 24h, but spot ETF outflows continue to offset the bounce. US P
+2026-12-23 10:26:07,210 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 10:26:07,210 INFO equity=1149.06 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

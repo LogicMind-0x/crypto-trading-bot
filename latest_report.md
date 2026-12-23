@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 09:26 UTC
+# Bot report 2026-12-23 10:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is holding near 47.2k, giving back part of Tuesday's roughly 6% rebound on profit-taking. European stocks are higher and oil is easing after Trump said there are no immediate plans on Iran, but tanker attacks near Hormuz and US chip curbs remain a drag. US PCE inflation is due 13:30 UTC, about 4 hours away, so not yet high event risk.
+- News: bias 0, event risk normal: Mixed, no clear new shock found in the last few hours. BTC is steady near 47.2k, up about 4% over 24h, but spot ETF outflows continue to offset the bounce. US PCE and GDP data are due 13:30 UTC, about 3 hours away, so not yet high event risk.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1149.14 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 09:26 UTC
+- Status: equity=1149.06 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 10:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1147.22 USDT cash=660.11 long=10 short=15
-- Last run: 2026-12-23 09:26 UTC
+- Status: equity=1148.05 USDT cash=660.20 long=10 short=15
+- Last run: 2026-12-23 10:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
