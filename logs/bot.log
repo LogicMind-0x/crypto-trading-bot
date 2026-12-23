@@ -76,3 +76,7 @@
 2026-12-23 16:26:21,887 INFO news: bias=0 event_risk=normal | Mixed: November US PCE inflation at 3.8% y/y was slightly above the 3.7% forecast and core rose to 3.4%, keeping a January Fed hike likely, and BTC slipped belo
 2026-12-23 16:26:22,667 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 16:26:22,668 INFO equity=1150.23 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 17:26:03,304 INFO Starting bot in PAPER mode
+2026-12-23 17:26:09,588 INFO news: bias=0 event_risk=normal | Mixed: November US PCE inflation of 3.8% y/y kept a January Fed hike likely (odds about 85%) and BTC slipped to about 46-47k, but monthly PCE was only 0.1%, cor
+2026-12-23 17:26:10,325 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 17:26:10,326 INFO equity=1149.68 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

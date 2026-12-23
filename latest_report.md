@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 16:26 UTC
+# Bot report 2026-12-23 17:26 UTC
 
-- News: bias 0, event risk normal: Mixed: November US PCE inflation at 3.8% y/y was slightly above the 3.7% forecast and core rose to 3.4%, keeping a January Fed hike likely, and BTC slipped below 47k around the release. Against that, monthly inflation slowed to 0.1%, and BTC had rallied to about 49k on Dec 22 with heavy short liquidations. Spot BTC ETFs lost 77M USD on Dec 22; no FOMC, CPI or NFP is due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed: November US PCE inflation of 3.8% y/y kept a January Fed hike likely (odds about 85%) and BTC slipped to about 46-47k, but monthly PCE was only 0.1%, core was in line with forecasts and the move was small. New home sales missed badly (562k vs about 652k expected). No FOMC, CPI or NFP is due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1150.23 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 16:26 UTC
+- Status: equity=1149.68 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 17:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1149.12 USDT cash=660.37 long=10 short=15
-- Last run: 2026-12-23 16:26 UTC
+- Status: equity=1148.52 USDT cash=660.36 long=10 short=15
+- Last run: 2026-12-23 17:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 

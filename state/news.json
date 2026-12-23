@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T16:26:10.795040+00:00",
+  "generated_at": "2026-12-23T17:26:01.506714+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed: November US PCE inflation at 3.8% y/y was slightly above the 3.7% forecast and core rose to 3.4%, keeping a January Fed hike likely, and BTC slipped below 47k around the release. Against that, monthly inflation slowed to 0.1%, and BTC had rallied to about 49k on Dec 22 with heavy short liquidations. Spot BTC ETFs lost 77M USD on Dec 22; no FOMC, CPI or NFP is due in the next 2 hours.",
+  "summary": "Mixed: November US PCE inflation of 3.8% y/y kept a January Fed hike likely (odds about 85%) and BTC slipped to about 46-47k, but monthly PCE was only 0.1%, core was in line with forecasts and the move was small. New home sales missed badly (562k vs about 652k expected). No FOMC, CPI or NFP is due in the next 2 hours.",
   "headlines": [
-    "US PCE inflation holds at 3.8% vs 3.7% forecast, core rises to 3.4% (Crypto Times)",
-    "Crypto market stays cautious after PCE; 84% odds of January Fed hike priced before the report (The Coin Republic)",
-    "Spot Bitcoin ETFs saw 77.4M USD net outflows on Dec 22; 660M USD crypto liquidations in 24h (crypto.news)",
-    "Paribu restores withdrawals after 13.6M USD hot wallet theft (Cointelegraph)"
+    "Bitcoin slips back to 46,000 as inflation data points to more rate hikes (CoinDesk)",
+    "Odds of a late-January Fed hike reach 85%, up from 63% a month earlier (CoinDesk)",
+    "US new home sales fall 11.1% to 562k pace in November (CoinDesk)",
+    "US PCE inflation hits 3.8% in November, crypto market reacts cautiously (KuCoin)"
   ]
 }
