@@ -1,9 +1,9 @@
-# Bot report 2026-12-19 13:26 UTC
+# Bot report 2026-12-23 03:26 UTC
 
 - Status: equity=1150.00 USDT cash=1150.00 open={}
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
-- News: bias 0, event risk normal: Saturday, no fresh market-moving shock found in the last ~6 hours. Background: BTC down ~50% in 2026 but recently reclaimed $50k as forced selling eased; central bank decisions this week had little FX impact. No FOMC/CPI/NFP due in the next 2 hours (weekend).
+- News: bias 0, event risk normal: Mixed. BTC squeezed from about 45.4k to 49.6k late on Dec 22 with over 612M USD liquidated (about 69% shorts), then faded to about 47k. ETF outflows and a dollar near a 21-month high offset the bounce. US PCE is due 13:30 UTC today, about 10 hours away, so not yet high event risk.
 
 ## Open positions
 - none

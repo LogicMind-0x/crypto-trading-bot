@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-19T13:26:12.629772+00:00",
+  "generated_at": "2026-12-23T03:26:11.214292+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Saturday, no fresh market-moving shock found in the last ~6 hours. Background: BTC down ~50% in 2026 but recently reclaimed $50k as forced selling eased; central bank decisions this week had little FX impact. No FOMC/CPI/NFP due in the next 2 hours (weekend).",
+  "summary": "Mixed. BTC squeezed from about 45.4k to 49.6k late on Dec 22 with over 612M USD liquidated (about 69% shorts), then faded to about 47k. ETF outflows and a dollar near a 21-month high offset the bounce. US PCE is due 13:30 UTC today, about 10 hours away, so not yet high event risk.",
   "headlines": [
-    "Bitcoin reclaims $50,000 as forced selling and tech fears ease (Bloomberg Gov)",
-    "Bitcoin's 50% rout stands out in a year of global turmoil (Bloomberg Tax)",
-    "Major central bank decisions failing to move FX market (FXStreet, Dec 17)"
+    "Bitcoin jumps up to 10% after 600M USD liquidation wave (BeInCrypto)",
+    "Bitcoin tops 48,000 after AI quantum notes; short covering did much of the lifting (investingLive)",
+    "Spot bitcoin ETFs saw net outflows on Dec 21, estimates 115-217M USD (FinanceFeeds)",
+    "Asia stocks edge higher as Trump casts doubts on chip curbs; dollar near 21-month high (Reuters)",
+    "US November PCE due Dec 23 13:30 UTC (BBN Times)"
   ]
 }

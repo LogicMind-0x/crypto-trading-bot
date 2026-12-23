@@ -19,3 +19,6 @@
 2026-12-19 13:26:14,756 INFO Starting bot in PAPER mode
 2026-12-19 13:26:19,530 INFO news: bias=0 event_risk=normal | Saturday, no fresh market-moving shock found in the last ~6 hours. Background: BTC down ~50% in 2026 but recently reclaimed $50k as forced selling eased; centra
 2026-12-19 13:26:19,551 INFO equity=1150.00 USDT cash=1150.00 open={}
+2026-12-23 03:26:13,193 INFO Starting bot in PAPER mode
+2026-12-23 03:26:17,816 INFO news: bias=0 event_risk=normal | Mixed. BTC squeezed from about 45.4k to 49.6k late on Dec 22 with over 612M USD liquidated (about 69% shorts), then faded to about 47k. ETF outflows and a dolla
+2026-12-23 03:26:17,832 INFO equity=1150.00 USDT cash=1150.00 open={}
