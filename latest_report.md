@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 17:26 UTC
+# Bot report 2026-12-23 18:26 UTC
 
-- News: bias 0, event risk normal: Mixed: November US PCE inflation of 3.8% y/y kept a January Fed hike likely (odds about 85%) and BTC slipped to about 46-47k, but monthly PCE was only 0.1%, core was in line with forecasts and the move was small. New home sales missed badly (562k vs about 652k expected). No FOMC, CPI or NFP is due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed and little changed: November US PCE at 3.8% y/y keeps January Fed hike odds near 85%, and BTC dipped about 1% to roughly 46.8k after the data, but monthly PCE was only 0.1% and core matched forecasts. Turkish exchange Paribu lost 13.6M USD in a hot-wallet hack but is covering it. No FOMC, CPI or NFP found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1149.68 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 17:26 UTC
+- Status: equity=1149.54 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 18:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1148.52 USDT cash=660.36 long=10 short=15
-- Last run: 2026-12-23 17:26 UTC
+- Status: equity=1148.14 USDT cash=660.36 long=10 short=15
+- Last run: 2026-12-23 18:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 

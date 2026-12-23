@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T17:26:01.506714+00:00",
+  "generated_at": "2026-12-23T18:26:06.144160+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed: November US PCE inflation of 3.8% y/y kept a January Fed hike likely (odds about 85%) and BTC slipped to about 46-47k, but monthly PCE was only 0.1%, core was in line with forecasts and the move was small. New home sales missed badly (562k vs about 652k expected). No FOMC, CPI or NFP is due in the next 2 hours.",
+  "summary": "Mixed and little changed: November US PCE at 3.8% y/y keeps January Fed hike odds near 85%, and BTC dipped about 1% to roughly 46.8k after the data, but monthly PCE was only 0.1% and core matched forecasts. Turkish exchange Paribu lost 13.6M USD in a hot-wallet hack but is covering it. No FOMC, CPI or NFP found due in the next 2 hours.",
   "headlines": [
     "Bitcoin slips back to 46,000 as inflation data points to more rate hikes (CoinDesk)",
     "Odds of a late-January Fed hike reach 85%, up from 63% a month earlier (CoinDesk)",
     "US new home sales fall 11.1% to 562k pace in November (CoinDesk)",
-    "US PCE inflation hits 3.8% in November, crypto market reacts cautiously (KuCoin)"
+    "Turkish exchange Paribu loses 13.6M USD in hack, vows to cover losses (crypto.news)"
   ]
 }
