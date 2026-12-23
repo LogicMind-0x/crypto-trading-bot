@@ -3,10 +3,24 @@ starting_capital_usdt: 1150
 
 symbols: ["BTC/USDT", "ETH/USDT", "SOL/USDT"]
 
+# "daily_momentum" (current) or "hourly_breakout" (the first strategy, settings under `strategy:`)
+strategy_mode: "daily_momentum"
+
+momentum:                    # see BACKTEST_RESULTS.md
+  lookbacks: [14, 28, 56, 112]  # days; one up/down vote each
+  short_scale: 0.5           # shorts at half size
+  target_vol: 0.3            # yearly volatility aimed for per coin slot (sized to stay inside the 20% halt)
+  vol_halflife_days: 20
+  max_weight: 0.30           # max share of equity in one coin
+  max_gross: 1.0             # all positions together; 1.0 = no leverage
+  rebalance_band: 0.20       # only adjust when more than 20% off target
+  history_days: 260
+  paper_slippage_pct: 0.05   # added to paper fills so paper matches the backtest
+
 # Shorts use Bitget USDT-M perpetual futures at 1x (no leverage), isolated margin.
 # With allow_short on, longs also go through futures at 1x so everything uses one wallet.
 allow_short: true
-funding_pct_per_8h: 0.01   # backtest assumption for perpetual funding cost
+funding_pct_per_8h: 0.01   # assumed perpetual funding cost (backtests, and paper longs in momentum mode)
 timeframe: "1h"          # candle size the strategy reads
 trend_timeframe: "4h"    # higher timeframe used as a trend filter
 loop_seconds: 300        # how often the bot wakes up (server mode; hourly runs use --once)

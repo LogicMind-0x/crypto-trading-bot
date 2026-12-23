@@ -43,6 +43,28 @@ def fetch_ohlcv(ex, symbol: str, timeframe: str, limit: int = 300) -> pd.DataFra
     return df.iloc[:-1].reset_index(drop=True)  # drop the still-forming candle
 
 
+def fetch_daily(ex, symbol: str, days: int, now_ms: int | None = None) -> pd.DataFrame:
+    """Closed UTC daily candles. Bitget returns at most 90 per call, so page through them."""
+    day = 86_400_000
+    now_ms = now_ms or ex.milliseconds()
+    first = (now_ms // day - days) * day
+    # older pages leave out the candle at `since` itself, so start early and overlap the pages
+    since, rows = first - 2 * day, []
+    while since < now_ms:
+        batch = ex.fetch_ohlcv(symbol, timeframe="1d", since=since, limit=90)
+        if not batch:
+            break
+        rows += batch
+        if batch[-1][0] >= now_ms // day * day:
+            break
+        since = max(batch[-1][0] - day, since + day)
+    df = pd.DataFrame(rows, columns=["ts", "open", "high", "low", "close", "volume"])
+    df = df.drop_duplicates("ts").sort_values("ts")
+    df = df[(df["ts"] >= first) & (df["ts"] + day <= now_ms)].reset_index(drop=True)
+    df["ts"] = pd.to_datetime(df["ts"], unit="ms", utc=True)
+    return df
+
+
 class Broker:
     """Uniform open/close/equity interface over paper or real Bitget accounts.
     Positions themselves (entry, stop, side) are tracked by the risk state in main.py."""
@@ -99,6 +121,12 @@ class Broker:
         for sym, px in prices.items():
             total += float(bal.get(sym.split("/")[0], 0.0)) * px
         return total
+
+    def charge(self, amount: float) -> None:
+        """Paper only: deduct a cost such as funding. The exchange does this itself otherwise."""
+        if self.mode == "paper":
+            self.acct["USDT"] -= amount
+            self._save()
 
     # ---- orders --------------------------------------------------------
     def open(self, symbol: str, side: str, qty: float, price: float) -> float:

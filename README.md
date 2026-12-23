@@ -1,13 +1,16 @@
 # Crypto trading bot (Bitget, long + short, 1x)
 
-24/7 bot that scans BTC, ETH and SOL on Bitget and trades 20-hour breakouts in the
-direction of the 4h trend, long or short, on USDT-M futures at 1x (no leverage).
-Exits on an ATR stop-loss that trails once the trade is in profit.
+Trades BTC, ETH and SOL on Bitget USDT-M futures at 1x (no leverage), long or short, with a
+daily momentum strategy: once a day each coin is compared with its price 14, 28, 56 and 112
+days ago, and the votes set the direction and size. Shorts are half size, calmer coins get
+bigger positions, and there is no per-trade stop: positions change when the trend changes.
+
+The first strategy (hourly breakouts) is still in the code: set `strategy_mode: hourly_breakout`.
 
 **Status:** Backtested (Step 2). Run in `paper` or `demo` mode only.
 
 ## Safety rails (config.yaml > risk)
-- Max 2% of equity at risk per trade, max 30% of equity in one coin, max 3 positions
+- Max 30% of equity in one coin, max 100% in total. (2% risk per trade applies to `hourly_breakout` only)
 - Pause new entries for the day after a 5% daily loss
 - Close everything and halt after a 20% drawdown from peak (needs human review)
 - No leverage: 1x isolated margin on futures (spot long-only if `allow_short: false`)
@@ -15,16 +18,17 @@ Exits on an ATR stop-loss that trails once the trade is in profit.
 - Live mode refuses to start without `I_APPROVE_REAL_MONEY=yes`
 
 ## Layout
-- `bot/strategy.py` entry and exit signals
+- `bot/momentum.py` daily momentum strategy (current)
+- `bot/strategy.py` hourly breakout entry and exit signals
 - `bot/risk.py` position sizing and safety rails
 - `bot/exchange.py` Bitget client and paper/demo/live broker
 - `bot/main.py` main loop, logs to `logs/trades.csv` and `logs/bot.log`
-- `tests/test_offline.py` offline checks (`python -m tests.test_offline`)
+- `tests/test_offline.py` offline checks (`python -m tests.test_offline`, `python -m tests.test_momentum`)
 
 See `SETUP_GUIDE.md` to get running.
 
 ## Backtest
-See `BACKTEST_RESULTS.md`. Long + short: +16.3% over a year where buy-and-hold lost 48% (17.8% max drawdown).
+See `BACKTEST_RESULTS.md`. Re-run with `python -m tools.backtest_momentum`.
 
 ## Plan
 1. Set up base (repo, Bitget demo key, server)
@@ -40,6 +44,10 @@ A Claude scheduled task runs every hour:
 3. `tools/hourly_run.sh` runs one bot pass, writes `latest_report.md`, and pushes state back to `bot-state`.
 
 Mode is `demo` when `BITGET_API_KEY` is set in the environment, otherwise `paper`. The hourly script refuses `live`.
-Because the bot only wakes hourly, it replays every candle since the last run for exits, and in demo/live it
+In `daily_momentum` mode the first run after 00:00 UTC (5:30 AM IST) rebalances. Later runs check the
+safety rails and retry anything the news filter or daily pause blocked. No stop order sits on the
+exchange in this mode, so protection between runs depends on the next hourly run.
+
+In `hourly_breakout` mode the bot replays every candle since the last run for exits, and in demo/live it
 keeps a reduce-only stop-loss order on Bitget so positions are protected between runs.
 The news factor is a judgement filter and is not part of the backtest.

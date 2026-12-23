@@ -12,7 +12,8 @@ import pandas as pd
 import yaml
 from dotenv import load_dotenv
 
-from .exchange import Broker, fetch_ohlcv, make_client
+from .exchange import Broker, fetch_daily, fetch_ohlcv, make_client
+from .momentum import run_momentum
 from .risk import Position, RiskManager, RiskState
 from .news import allows as news_allows, load_news
 from .strategy import add_indicators, generate_signal
@@ -44,7 +45,35 @@ def record_trade(row: dict) -> None:
         w.writerow(row)
 
 
+def run_momentum_once(cfg, ex, broker, risk) -> None:
+    """Daily momentum pass: safe to run hourly, it rebalances once per daily candle."""
+    closes, prices, days = {}, {}, set()
+    for sym in cfg["symbols"]:
+        m = broker.market(sym)
+        d = fetch_daily(ex, m, cfg["momentum"]["history_days"])
+        yesterday = pd.Timestamp.now(tz="UTC").normalize() - pd.Timedelta(days=1)
+        gaps = d["ts"].diff().dropna() != pd.Timedelta(days=1)
+        if d.empty or d["ts"].iloc[-1] != yesterday or gaps.any():
+            raise RuntimeError(f"daily candles for {sym} are missing or late; no trades this run")
+        closes[sym] = d["close"]
+        days.add(d["ts"].iloc[-1].date().isoformat())
+        prices[sym] = float(fetch_ohlcv(ex, m, "1m", 5)["close"].iloc[-1])
+    news = load_news(STATE_DIR, cfg.get("news_max_age_hours", 2.0))
+    log.info("news: bias=%s event_risk=%s | %s", news["bias"], news["event_risk"],
+             news.get("summary", "")[:160])
+    st = risk.state
+    try:
+        run_momentum(cfg, broker, risk, closes, days.pop(), prices, news, record_trade)
+    finally:
+        save_state(st)  # keep positions in step with the account even if an order failed midway
+    log.info("equity=%.2f USDT cash=%.2f open=%s%s", broker.equity(prices, st.positions),
+             broker.cash(), {s: p["side"] for s, p in st.positions.items()},
+             " HALTED" if st.halted else "")
+
+
 def run_once(cfg, ex, broker, risk) -> None:
+    if cfg.get("strategy_mode") == "daily_momentum":
+        return run_momentum_once(cfg, ex, broker, risk)
     s_cfg, r_cfg = cfg["strategy"], cfg["risk"]
     allow_short = bool(cfg.get("allow_short", False))
     data, prices = {}, {}

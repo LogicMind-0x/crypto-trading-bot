@@ -25,6 +25,8 @@ class RiskState:
     halted: bool = False          # max drawdown hit: needs human review
     halt_reason: str = ""
     positions: dict = field(default_factory=dict)  # symbol -> Position as dict
+    rebalanced: dict = field(default_factory=dict)  # symbol -> daily candle last acted on (momentum)
+    last_funding: str = ""        # when paper funding was last charged (momentum)
 
     def to_dict(self):
         return asdict(self)
@@ -45,13 +47,20 @@ class RiskManager:
             self.state.halted = True
             self.state.halt_reason = f"max drawdown {dd:.1f}% reached"
 
-    def can_open_new(self, equity: float) -> tuple[bool, str]:
+    def can_add(self, equity: float) -> tuple[bool, str]:
+        """Account rails only: may exposure grow right now?"""
         if self.state.halted:
             return False, f"HALTED: {self.state.halt_reason}"
         if self.state.day_start_equity:
             day_loss = (self.state.day_start_equity - equity) / self.state.day_start_equity * 100
             if day_loss >= self.cfg["daily_loss_limit_pct"]:
                 return False, f"daily loss limit hit ({day_loss:.1f}%)"
+        return True, "ok"
+
+    def can_open_new(self, equity: float) -> tuple[bool, str]:
+        ok, why = self.can_add(equity)
+        if not ok:
+            return ok, why
         if len(self.state.positions) >= self.cfg["max_open_positions"]:
             return False, "max open positions"
         return True, "ok"
