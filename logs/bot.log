@@ -44,3 +44,7 @@
 2026-12-23 08:26:11,622 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 47.3k after a short-squeeze rebound to 49.6k, but spot ETFs still had net outflows on Dec 22. Macro is a headwind: US chip-curb worri
 2026-12-23 08:26:12,307 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 08:26:12,307 INFO equity=1148.77 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 09:26:02,361 INFO Starting bot in PAPER mode
+2026-12-23 09:26:08,261 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 47.2k, giving back part of Tuesday's roughly 6% rebound on profit-taking. European stocks are higher and oil is easing after Trump sa
+2026-12-23 09:26:08,975 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 09:26:08,975 INFO equity=1149.14 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
