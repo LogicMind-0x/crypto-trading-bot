@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T04:26:02.241234+00:00",
+  "generated_at": "2026-12-23T05:26:01.503136+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, little new in the last hour. BTC is holding near 47.1k after the Dec 22 short squeeze to about 49.6k faded; recent ETF outflows and a strong dollar offset the bounce. US PCE, final Q3 GDP and durable goods are due 13:30 UTC, about 9 hours away, so not yet high event risk.",
+  "summary": "Mixed. BTC is near 47.0k after its Dec 22 spike to about 49.6k faded; US chip stocks fell about 4.6%, the 10-year yield is above 5% and oil is up, while Trump said there are no immediate plans for action on Iran. US PCE, final Q3 GDP and durable goods are due 13:30 UTC, about 8 hours away, so not yet high event risk.",
   "headlines": [
-    "BTC futures about 47.1k at 04:25 UTC, down from a 49.6k high on Dec 22 (Bitget)",
-    "US Nov PCE, final Q3 GDP and durable goods due Dec 23 13:30 UTC (ActionForex)",
-    "Bitcoin jumps up to 10% after 600M USD liquidation wave (BeInCrypto, carried from previous run)",
-    "Spot bitcoin ETFs saw net outflows on Dec 21, estimates 115-217M USD (FinanceFeeds, carried from previous run)"
+    "BTC futures about 47.0k at 05:25 UTC, 24h range 44.6k-49.6k (Bitget)",
+    "Nasdaq down over 1%, chip stocks down about 4.6% after House passes chip export control bill (KuCoin daily report)",
+    "Trump: no immediate plans for action against Iran, but could change (KuCoin daily report)",
+    "US Nov PCE, final Q3 GDP and durable goods due Dec 23 13:30 UTC (ActionForex)"
   ]
 }

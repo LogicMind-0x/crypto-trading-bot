@@ -1,0 +1,28 @@
+2026-12-23 05:26:27,104 INFO skipping PONS/USDT: daily candles missing or late
+2026-12-23 05:26:30,467 INFO ADD short BTC/USDT qty=0.000733 @ 47007.2846 combined target
+2026-12-23 05:26:30,467 INFO ADD short ETH/USDT qty=0.007632 @ 1516.4814 combined target
+2026-12-23 05:26:30,467 INFO ADD short ZEC/USDT qty=0.036133 @ 704.2177 combined target
+2026-12-23 05:26:30,467 INFO ADD short SOL/USDT qty=0.612160 @ 58.2489 combined target
+2026-12-23 05:26:30,468 INFO ADD short XRP/USDT qty=27.981397 @ 0.7617 combined target
+2026-12-23 05:26:30,468 INFO ADD short HYPE/USDT qty=0.123472 @ 65.4633 combined target
+2026-12-23 05:26:30,468 INFO ADD long INIT/USDT qty=115.945039 @ 0.1639 combined target
+2026-12-23 05:26:30,468 INFO ADD short NEAR/USDT qty=13.466673 @ 2.1338 combined target
+2026-12-23 05:26:30,468 INFO ADD short ENA/USDT qty=92.751430 @ 0.1197 combined target
+2026-12-23 05:26:30,468 INFO ADD long PEPE/USDT qty=7539797.015552 @ 0.0000 combined target
+2026-12-23 05:26:30,468 INFO ADD long SUI/USDT qty=30.083136 @ 0.5587 combined target
+2026-12-23 05:26:30,469 INFO ADD long BTW/USDT qty=10.624874 @ 1.1535 combined target
+2026-12-23 05:26:30,469 INFO ADD long WLD/USDT qty=103.727781 @ 0.2422 combined target
+2026-12-23 05:26:30,469 INFO ADD short DOGE/USDT qty=571.886973 @ 0.0492 combined target
+2026-12-23 05:26:30,469 INFO ADD long STRK/USDT qty=246.643281 @ 0.0535 combined target
+2026-12-23 05:26:30,469 INFO ADD long ADA/USDT qty=167.481883 @ 0.1257 combined target
+2026-12-23 05:26:30,469 INFO ADD short TAO/USDT qty=0.096890 @ 160.2698 combined target
+2026-12-23 05:26:30,469 INFO ADD long ALGO/USDT qty=267.342384 @ 0.1076 combined target
+2026-12-23 05:26:30,470 INFO ADD short LINK/USDT qty=0.833627 @ 7.6472 combined target
+2026-12-23 05:26:30,470 INFO ADD short PUMP/USDT qty=7991.024749 @ 0.0025 combined target
+2026-12-23 05:26:30,470 INFO ADD short BNB/USDT qty=0.064073 @ 448.4856 combined target
+2026-12-23 05:26:30,470 INFO ADD short UNI/USDT qty=5.154210 @ 4.2099 combined target
+2026-12-23 05:26:30,470 INFO ADD long MMT/USDT qty=89.904126 @ 0.1426 combined target
+2026-12-23 05:26:30,470 INFO ADD short PIEVERSE/USDT qty=2.162259 @ 3.8964 combined target
+2026-12-23 05:26:30,470 INFO ADD long TRUMP/USDT qty=8.435589 @ 0.7509 combined target
+2026-12-23 05:26:30,471 INFO targets for 2026-12-22: {'BTC/USDT': '-3.0%', 'ETH/USDT': '-1.0%', 'ZEC/USDT': '-2.2%', 'SOL/USDT': '-3.1%', 'XRP/USDT': '-1.9%', 'HOME/USDT': '+0.2%', 'HYPE/USDT': '-0.7%', 'INIT/USDT': '+1.7%', 'SKYAI/USDT': '+0.1%', 'NEAR/USDT': '-2.5%', 'ENA/USDT': '-1.0%', 'PEPE/USDT': '+2.5%', 'ONDO/USDT': '-0.4%', 'SUI/USDT': '+1.5%', 'BTW/USDT': '+1.1%', 'WLD/USDT': '+2.2%', 'DOGE/USDT': '-2.4%', 'O/USDT': '+0.4%', 'POWER/USDT': '-0.3%', 'STRK/USDT': '+1.1%', 'ADA/USDT': '+1.8%', 'TAO/USDT': '-1.4%', 'ALGO/USDT': '+2.5%', 'LINK/USDT': '-0.6%', 'PUMP/USDT': '-1.8%', 'FIGHT/USDT': '+0.4%', 'BNB/USDT': '-2.5%', 'UNI/USDT': '-1.9%', 'RIVER/USDT': '+0.2%', 'MMT/USDT': '+1.1%', 'PIEVERSE/USDT': '-0.7%', 'EVAA/USDT': '-0.5%', 'TRUMP/USDT': '+0.6%'}
+2026-12-23 05:26:30,471 INFO equity=1149.27 USDT cash=659.93 long=10 short=15
