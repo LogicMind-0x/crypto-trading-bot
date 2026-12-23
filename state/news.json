@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-23T03:26:11.214292+00:00",
+  "generated_at": "2026-12-23T04:26:02.241234+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC squeezed from about 45.4k to 49.6k late on Dec 22 with over 612M USD liquidated (about 69% shorts), then faded to about 47k. ETF outflows and a dollar near a 21-month high offset the bounce. US PCE is due 13:30 UTC today, about 10 hours away, so not yet high event risk.",
+  "summary": "Mixed, little new in the last hour. BTC is holding near 47.1k after the Dec 22 short squeeze to about 49.6k faded; recent ETF outflows and a strong dollar offset the bounce. US PCE, final Q3 GDP and durable goods are due 13:30 UTC, about 9 hours away, so not yet high event risk.",
   "headlines": [
-    "Bitcoin jumps up to 10% after 600M USD liquidation wave (BeInCrypto)",
-    "Bitcoin tops 48,000 after AI quantum notes; short covering did much of the lifting (investingLive)",
-    "Spot bitcoin ETFs saw net outflows on Dec 21, estimates 115-217M USD (FinanceFeeds)",
-    "Asia stocks edge higher as Trump casts doubts on chip curbs; dollar near 21-month high (Reuters)",
-    "US November PCE due Dec 23 13:30 UTC (BBN Times)"
+    "BTC futures about 47.1k at 04:25 UTC, down from a 49.6k high on Dec 22 (Bitget)",
+    "US Nov PCE, final Q3 GDP and durable goods due Dec 23 13:30 UTC (ActionForex)",
+    "Bitcoin jumps up to 10% after 600M USD liquidation wave (BeInCrypto, carried from previous run)",
+    "Spot bitcoin ETFs saw net outflows on Dec 21, estimates 115-217M USD (FinanceFeeds, carried from previous run)"
   ]
 }
