@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T07:25:59.722042+00:00",
+  "generated_at": "2026-12-23T08:26:01.335365+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC is steady near 47.3k, up about 5.5% over 24h on short liquidations but below its 49.6k high, while spot ETFs still had net outflows on Dec 22. US PCE, final Q3 GDP and durable goods are due 13:30 UTC, about 6 hours away, so not yet high event risk.",
+  "summary": "Mixed. BTC is holding near 47.3k after a short-squeeze rebound to 49.6k, but spot ETFs still had net outflows on Dec 22. Macro is a headwind: US chip-curb worries hit Asian stocks, Brent is near 93 USD after Hormuz tanker attacks and the dollar is strong. US PCE and final Q3 GDP are due 13:30 UTC, about 5 hours away, so not yet high event risk.",
   "headlines": [
-    "BTC futures about 47.3k at 07:25 UTC, 24h range 44.8k-49.6k (Bitget)",
-    "362M USD of BTC shorts liquidated in 12 hours as price rebounds (crypto.news, Dec 23)",
-    "US spot BTC ETFs saw 77.4M USD net outflow on Dec 22 (crypto.news)",
+    "BTC futures about 47.3k at 08:25 UTC, 24h high 49.6k (Bitget)",
+    "362M USD of BTC shorts liquidated in 12 hours; ETFs saw 77.4M USD net outflow on Dec 22 (crypto.news, Dec 23)",
+    "Asian stocks slip as US chip curbs revive AI doubts; Brent about 93 USD after Hormuz tanker attacks; dollar index 106.16 (Irish Times/Reuters, Dec 23)",
     "US Nov PCE, final Q3 GDP and durable goods due Dec 23 13:30 UTC (ActionForex)"
   ]
 }
