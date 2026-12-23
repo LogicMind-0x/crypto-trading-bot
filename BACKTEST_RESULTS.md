@@ -17,6 +17,19 @@ with the hour of the daily decision. News and intraday moves are not simulated.
 The hourly breakout strategy below lost money when tested on earlier years: -45% (2023-24) and
 -28% (2024-25) without the halt. Its +16% year was the year it was tuned on.
 
+## Second paper account: combined strategy (added 23 Dec 2026)
+Trend strategy above plus the market-neutral part. Binance prices (including coins that later stopped
+trading) and real funding, 1,150 USDT, 6 USDT minimum order, 19 Dec 2023 to 30 Nov 2026:
+
+| | 3 coins | Combined, as the bot runs it |
+|---|---|---|
+| Return | +33.8% | +56.2% |
+| Worst drop from a peak | 18.6% | 13.1% |
+| Last 12 months or so (from 19 Dec 2025) | +11.8% | -0.8% |
+
+The research version scored +61.9% because it compared momentum across every coin; the bot compares the
+30 coins it ranks. About 200 versions were tried in total, so part of this may be luck.
+
 ---
 
 # Earlier strategy: hourly breakout

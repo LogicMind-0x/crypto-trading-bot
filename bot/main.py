@@ -13,7 +13,7 @@ import yaml
 from dotenv import load_dotenv
 
 from .exchange import Broker, fetch_daily, fetch_ohlcv, make_client
-from .momentum import run_momentum
+from .momentum import funding_since, run_momentum
 from .risk import Position, RiskManager, RiskState
 from .news import allows as news_allows, load_news
 from .strategy import add_indicators, generate_signal
@@ -24,19 +24,19 @@ STATE_DIR, LOG_DIR = DATA / "state", DATA / "logs"
 log = logging.getLogger("bot")
 
 
-def load_state(start_cap: float) -> RiskState:
-    f = STATE_DIR / "risk_state.json"
+def load_state(start_cap: float, state_dir: Path | None = None) -> RiskState:
+    f = (state_dir or STATE_DIR) / "risk_state.json"
     if f.exists():
         return RiskState(**json.loads(f.read_text()))
     return RiskState(peak_equity=start_cap)
 
 
-def save_state(state: RiskState) -> None:
-    (STATE_DIR / "risk_state.json").write_text(json.dumps(state.to_dict(), indent=2))
+def save_state(state: RiskState, state_dir: Path | None = None) -> None:
+    ((state_dir or STATE_DIR) / "risk_state.json").write_text(json.dumps(state.to_dict(), indent=2))
 
 
-def record_trade(row: dict) -> None:
-    f = LOG_DIR / "trades.csv"
+def record_trade(row: dict, log_dir: Path | None = None) -> None:
+    f = (log_dir or LOG_DIR) / "trades.csv"
     new = not f.exists()
     with f.open("a", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(row))
@@ -63,7 +63,8 @@ def run_momentum_once(cfg, ex, broker, risk) -> None:
              news.get("summary", "")[:160])
     st = risk.state
     try:
-        run_momentum(cfg, broker, risk, closes, days.pop(), prices, news, record_trade)
+        run_momentum(cfg, broker, risk, closes, days.pop(), prices, news, record_trade,
+                     rates=funding_since(ex, st, datetime.now(timezone.utc)) if broker.mode == "paper" else None)
     finally:
         save_state(st)  # keep positions in step with the account even if an order failed midway
     log.info("equity=%.2f USDT cash=%.2f open=%s%s", broker.equity(prices, st.positions),

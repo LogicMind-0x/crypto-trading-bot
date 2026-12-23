@@ -5,6 +5,12 @@ daily momentum strategy: once a day each coin is compared with its price 14, 28,
 days ago, and the votes set the direction and size. Shorts are half size, calmer coins get
 bigger positions, and there is no per-trade stop: positions change when the trend changes.
 
+A second paper account (`bot/combined.py`, paper only) runs next to it with its own 1,150 USDT. It adds
+a market-neutral part: each day it ranks the 30 most traded coins by momentum, closeness to the 90-day
+high and funding, buys the strongest and shorts the weakest. State is in `combined/` on `bot-state`.
+Turn it off with `combined.enabled: false`. A high event risk pauses its new trades; a bullish or
+bearish news bias does not, because that would leave it one-sided.
+
 The first strategy (hourly breakouts) is still in the code: set `strategy_mode: hourly_breakout`.
 
 **Status:** Backtested (Step 2). Run in `paper` or `demo` mode only.
@@ -23,7 +29,7 @@ The first strategy (hourly breakouts) is still in the code: set `strategy_mode: 
 - `bot/risk.py` position sizing and safety rails
 - `bot/exchange.py` Bitget client and paper/demo/live broker
 - `bot/main.py` main loop, logs to `logs/trades.csv` and `logs/bot.log`
-- `tests/test_offline.py` offline checks (`python -m tests.test_offline`, `python -m tests.test_momentum`)
+- `tests/test_offline.py` offline checks (`python -m tests.test_offline`, `python -m tests.test_momentum`, `python -m tests.test_combined`)
 
 See `SETUP_GUIDE.md` to get running.
 

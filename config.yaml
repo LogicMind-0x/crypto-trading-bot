@@ -17,6 +17,20 @@ momentum:                    # see BACKTEST_RESULTS.md
   history_days: 260
   paper_slippage_pct: 0.05   # added to paper fills so paper matches the backtest
 
+# Second paper account that runs next to the main one (bot/combined.py). Never real money.
+combined:
+  enabled: true
+  coins: 30                  # most traded coins (30-day volume) ranked each day
+  candidates: 80             # coins fetched, by 24h volume, before picking those 30
+  min_age_days: 60
+  momentum_days: [7, 14, 28, 56]
+  funding_days: 7
+  smooth_days: 7             # targets are the average of the last 7 days
+  vol_halflife_days: 20
+  max_weight: 0.05           # per coin, before the 0.5 size below
+  neutral_size: 0.5
+  max_gross: 1.0             # trend and neutral parts together; 1.0 = no leverage
+
 # Shorts use Bitget USDT-M perpetual futures at 1x (no leverage), isolated margin.
 # With allow_short on, longs also go through futures at 1x so everything uses one wallet.
 allow_short: true
