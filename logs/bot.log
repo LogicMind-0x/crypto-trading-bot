@@ -36,3 +36,7 @@
 2026-12-23 06:26:00,435 INFO news: bias=0 event_risk=normal | Mixed, nothing clearly new in the last hour. BTC is steady near 47.2k, up about 5% over 24h but below its 49.6k Dec 22 high, while spot ETF outflows continue. U
 2026-12-23 06:26:01,054 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 06:26:01,054 INFO equity=1149.29 USDT cash=1030.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 07:26:01,788 INFO Starting bot in PAPER mode
+2026-12-23 07:26:07,625 INFO news: bias=0 event_risk=normal | Mixed. BTC is steady near 47.3k, up about 5.5% over 24h on short liquidations but below its 49.6k high, while spot ETFs still had net outflows on Dec 22. US PCE
+2026-12-23 07:26:08,330 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 07:26:08,330 INFO equity=1148.92 USDT cash=1030.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
