@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 19:26 UTC
+# Bot report 2026-12-23 20:26 UTC
 
-- News: bias 0, event risk normal: Neutral: BTC slipped below 47k after November PCE kept January Fed hike odds high, but that data is over 5 hours old and no fresh shock turned up in searches. A 10.6B USD options expiry is approaching and traders hold downside hedges. No high-impact release found in the next 2 hours; next is US jobless claims on Dec 24 at 13:30 UTC.
+- News: bias 0, event risk normal: Neutral: hot November PCE pushed BTC to about 46-47k and lifted January Fed hike bets, but the release is about 7 hours old, US stocks edged higher and Treasuries were steady. No fresh shock found in searches. No high-impact release found in the next 2 hours; next is US jobless claims on Dec 24 at 13:30 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1149.22 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 19:26 UTC
+- Status: equity=1149.05 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 20:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1147.35 USDT cash=660.35 long=10 short=15
-- Last run: 2026-12-23 19:26 UTC
+- Status: equity=1146.54 USDT cash=660.34 long=10 short=15
+- Last run: 2026-12-23 20:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 

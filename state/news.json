@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-23T19:25:52.863202+00:00",
+  "generated_at": "2026-12-23T20:25:53.132513+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral: BTC slipped below 47k after November PCE kept January Fed hike odds high, but that data is over 5 hours old and no fresh shock turned up in searches. A 10.6B USD options expiry is approaching and traders hold downside hedges. No high-impact release found in the next 2 hours; next is US jobless claims on Dec 24 at 13:30 UTC.",
+  "summary": "Neutral: hot November PCE pushed BTC to about 46-47k and lifted January Fed hike bets, but the release is about 7 hours old, US stocks edged higher and Treasuries were steady. No fresh shock found in searches. No high-impact release found in the next 2 hours; next is US jobless claims on Dec 24 at 13:30 UTC.",
   "headlines": [
-    "Bitcoin slips below 47,000 as inflation data points to more rate hikes (CoinDesk)",
-    "Bitcoin traders cling to hedges down to 35,000 as 10.6B USD expiry nears (CoinDesk)",
-    "XRP falls 19% in a month as sellers keep the upper hand on Binance (CoinDesk)"
+    "Bitcoin Drops to 46,000 as Hot PCE Data Fuels January Rate Hike Bets (TechNewsReel)",
+    "Dow, S&P 500, Nasdaq edge higher as PCE inflation data comes in hotter than expected (Yahoo Finance)",
+    "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes (Bloomberg)",
+    "Bitcoin slips to 46k, 900M USD weekly ETF outflows (Cointelegraph)"
   ]
 }
