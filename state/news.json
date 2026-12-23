@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T22:26:14.234598+00:00",
+  "generated_at": "2026-12-23T23:26:07.785057+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed: BTC near 47.1k. The November PCE release (3.8% y/y vs 3.7% forecast) that lifted January Fed hike odds to 85% is about 9 hours old, while US stocks closed higher (S&P 500 +0.8%, Nasdaq 100 +1.2%), oil fell over 3% and Q4 GDPNow was cut to 0.8%. No fresh crypto shock found and no high-impact release found due within 2 hours.",
+  "summary": "Neutral/mixed: BTC near 47.1k and flat over the last 6 hours. The hot November PCE release (3.8% y/y vs 3.7% forecast, January Fed hike odds about 85%) is 10 hours old, and weak growth data (Q4 GDP tracker showing barely any growth, weak home sales) pulls the other way. BoJ minutes are due 23:50 UTC, which is not treated as high impact; next notable US release is jobless claims at 13:30 UTC Dec 24.",
   "headlines": [
     "Bitcoin slips back to 47,000 as inflation data points to more rate hikes (CoinDesk)",
-    "Atlanta Fed GDPNow falls to 0.8% for Q4 (CoinDesk live updates)",
-    "Closing tape: S&P 500 +0.8%, Nasdaq 100 +1.2%, oil down over 3% (MarketAlleys)"
+    "Widely-followed GDP tracker showing barely any growth in Q4 (CoinDesk)",
+    "US spot Bitcoin ETFs saw 216.7M USD outflows Monday; about 9.5B USD options expire Friday (BigGo Finance)"
   ]
 }

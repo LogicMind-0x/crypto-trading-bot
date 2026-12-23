@@ -100,3 +100,7 @@
 2026-12-23 22:26:23,987 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC near 47.1k. The November PCE release (3.8% y/y vs 3.7% forecast) that lifted January Fed hike odds to 85% is about 9 hours old, while US stoc
 2026-12-23 22:26:24,675 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 22:26:24,675 INFO equity=1148.84 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 23:26:09,583 INFO Starting bot in PAPER mode
+2026-12-23 23:26:15,102 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC near 47.1k and flat over the last 6 hours. The hot November PCE release (3.8% y/y vs 3.7% forecast, January Fed hike odds about 85%) is 10 ho
+2026-12-23 23:26:15,735 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 23:26:15,735 INFO equity=1149.13 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
