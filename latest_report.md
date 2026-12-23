@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 21:26 UTC
+# Bot report 2026-12-23 22:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed: BTC near 46.8k, down about 2% after November PCE (3.8% y/y vs 3.7% forecast) kept January Fed hike odds near 85%, but that release is about 8 hours old. Since then weak growth data (Atlanta Fed GDPNow cut to 0.8%, new home sales -11%) pulls the other way. No fresh shock found and no high-impact release found due within 2 hours.
+- News: bias 0, event risk normal: Neutral/mixed: BTC near 47.1k. The November PCE release (3.8% y/y vs 3.7% forecast) that lifted January Fed hike odds to 85% is about 9 hours old, while US stocks closed higher (S&P 500 +0.8%, Nasdaq 100 +1.2%), oil fell over 3% and Q4 GDPNow was cut to 0.8%. No fresh crypto shock found and no high-impact release found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1149.77 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 21:26 UTC
+- Status: equity=1148.84 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 22:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1148.53 USDT cash=660.31 long=10 short=15
-- Last run: 2026-12-23 21:26 UTC
+- Status: equity=1148.20 USDT cash=660.28 long=10 short=15
+- Last run: 2026-12-23 22:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
