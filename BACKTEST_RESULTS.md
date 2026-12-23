@@ -1,9 +1,31 @@
-# Backtest results: 19 Dec 2025 to 19 Dec 2026 (1 year, Bitget)
+# Backtest results
+
+## Current strategy: daily momentum, 3 coins (added 23 Dec 2026)
+Replay of the bot's own code (`python -m tools.backtest_momentum`), 1,150 USDT start, with 0.1% fees,
+0.05% slippage and 0.01% funding per 8h on longs. UTC daily candles.
+
+| 20 Dec 2023 to 19 Dec 2026 | |
+|---|---|
+| Return | +40.9% (1,150 -> 1,620 USDT) |
+| Worst drop from a peak | 18.8% |
+| Orders | 911 (about 0.8 a day) |
+
+The rules were chosen on Dec 2020 to Dec 2023 from 12 candidates. Position size was then cut to 75%
+because full size broke the 20% halt in the later years, so 18.8% is not a safe ceiling. Results move
+with the hour of the daily decision. News and intraday moves are not simulated.
+
+The hourly breakout strategy below lost money when tested on earlier years: -45% (2023-24) and
+-28% (2024-25) without the halt. Its +16% year was the year it was tuned on.
+
+---
+
+# Earlier strategy: hourly breakout
+## Results: 19 Dec 2025 to 19 Dec 2026 (1 year, Bitget)
 
 Starting capital 1,150 USDT (about INR 1,00,000). Includes 0.1% fees, 0.05% slippage per fill,
 and 0.01% funding per 8h on futures shorts. Coins: BTC, ETH, SOL. No leverage (1x).
 
-## Current strategy: long + short breakout (1h candles, 4h trend filter)
+## Long + short breakout (1h candles, 4h trend filter)
 Enter long when price closes above the prior 20-hour high while the 4h and 200-EMA trends are up;
 enter short on a close below the prior 20-hour low while trends are down. Exit only on a
 3 x ATR stop-loss that trails at 2.5 x ATR once the trade is 1 ATR in profit. Risk 2% per trade.

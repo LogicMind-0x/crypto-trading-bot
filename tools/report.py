@@ -29,7 +29,8 @@ print(f"- Closed trades: {len(closed)}, wins {wins}, total P&L {total_pnl:.2f} U
 print(f"- News: bias {news.get('bias', 'n/a')}, event risk {news.get('event_risk', 'n/a')}: {news.get('summary', '')}")
 print("\n## Open positions")
 for sym, p in (st.get("positions") or {}).items():
-    print(f"- {p['side']} {sym} qty {p['qty']:.6f} entry {p['entry']:.4f} stop {p['stop']:.4f} ({p['reason']})")
+    print(f"- {p['side']} {sym} qty {p['qty']:.6f} entry {p['entry']:.4f} "
+          + (f"stop {p['stop']:.4f} " if p['stop'] else "exits when the trend changes ") + f"({p['reason']})")
 if not st.get("positions"):
     print("- none")
 print("\n## Trades in the last 24h")

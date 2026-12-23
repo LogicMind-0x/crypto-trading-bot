@@ -85,7 +85,7 @@ def test_missed_candles_still_hit_stop():
             return rows[["ts", "open", "high", "low", "close", "volume"]].values.tolist() + [[0, 1, 1, 1, 1, 1]]
 
     from bot.exchange import Broker
-    c = dict(cfg, symbols=["ETH/USDT"], allow_short=False)
+    c = dict(cfg, symbols=["ETH/USDT"], allow_short=False, strategy_mode="hourly_breakout")
     broker = Broker(FakeEx(), "paper", 1000, 0.0, bm.STATE_DIR)
     rm = RiskManager(c["risk"], c["strategy"], RiskState(peak_equity=1000))
     pos = rm.new_position("ETH/USDT", 0.001, entry, entry * 0.02, "test", side="long")
