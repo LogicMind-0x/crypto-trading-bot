@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-23T10:25:58.528989+00:00",
+  "generated_at": "2026-12-23T11:26:05.421444+00:00",
   "bias": 0,
-  "event_risk": "normal",
-  "summary": "Mixed, no clear new shock found in the last few hours. BTC is steady near 47.2k, up about 4% over 24h, but spot ETF outflows continue to offset the bounce. US PCE and GDP data are due 13:30 UTC, about 3 hours away, so not yet high event risk.",
+  "event_risk": "high",
+  "summary": "Mixed: BTC is steady near 47k after a 6% gain on Tuesday, but spot ETFs lost about 77M USD on Tuesday and the dollar index is above 106. US PCE inflation and GDP are due 13:30 UTC, about 2 hours away, with markets pricing over 80% odds of a January Fed hike, so event risk is high.",
   "headlines": [
-    "BTC futures about 47.2k at 10:26 UTC, 24h range 44.9k-49.6k (Bitget)",
-    "Bitcoin surpasses 47K as battered crypto market finds footing (Anews, Dec 23)",
-    "Bitcoin reclaims 47,000 despite 216.6M USD ETF outflows (FinanceFeeds)",
-    "Crypto market rebounds ahead of today's US PCE and GDP data (CoinGape, Dec 23)"
+    "BTC steadies near 47,000 as ETF outflows meet pre-PCE US Dollar strength (FXStreet, Dec 23 10:55 UTC)",
+    "US core PCE, Q3 GDP final and durable goods due 13:30 GMT Dec 23 (ActionForex calendar)",
+    "Bitcoin reclaims 47,000 despite 216.6M USD ETF outflows (FinanceFeeds)"
   ]
 }
