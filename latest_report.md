@@ -1,10 +1,10 @@
-# Bot report 2026-12-23 15:26 UTC
+# Bot report 2026-12-23 16:26 UTC
 
-- News: bias 0, event risk normal: Mixed: BTC has slid about 2% from its pre-data level to roughly 46.3k after November PCE inflation came in at 3.8% y/y, with yields and the dollar firmer. Against that, US stock futures were higher and oil fell over 3% as Trump ruled out immediate action against Iran. Turkish exchange Paribu lost 13.6M USD in a hack but is covering it; no FOMC, CPI or NFP is due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed: November US PCE inflation at 3.8% y/y was slightly above the 3.7% forecast and core rose to 3.4%, keeping a January Fed hike likely, and BTC slipped below 47k around the release. Against that, monthly inflation slowed to 0.1%, and BTC had rallied to about 49k on Dec 22 with heavy short liquidations. Spot BTC ETFs lost 77M USD on Dec 22; no FOMC, CPI or NFP is due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1151.13 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-23 15:26 UTC
+- Status: equity=1150.23 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-23 16:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -19,8 +19,8 @@
 - 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1150.38 USDT cash=660.33 long=10 short=15
-- Last run: 2026-12-23 15:26 UTC
+- Status: equity=1149.12 USDT cash=660.37 long=10 short=15
+- Last run: 2026-12-23 16:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 

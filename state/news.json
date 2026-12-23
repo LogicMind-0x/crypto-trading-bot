@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T15:26:07.768426+00:00",
+  "generated_at": "2026-12-23T16:26:10.795040+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed: BTC has slid about 2% from its pre-data level to roughly 46.3k after November PCE inflation came in at 3.8% y/y, with yields and the dollar firmer. Against that, US stock futures were higher and oil fell over 3% as Trump ruled out immediate action against Iran. Turkish exchange Paribu lost 13.6M USD in a hack but is covering it; no FOMC, CPI or NFP is due in the next 2 hours.",
+  "summary": "Mixed: November US PCE inflation at 3.8% y/y was slightly above the 3.7% forecast and core rose to 3.4%, keeping a January Fed hike likely, and BTC slipped below 47k around the release. Against that, monthly inflation slowed to 0.1%, and BTC had rallied to about 49k on Dec 22 with heavy short liquidations. Spot BTC ETFs lost 77M USD on Dec 22; no FOMC, CPI or NFP is due in the next 2 hours.",
   "headlines": [
-    "Bitcoin falls below 47,000 after US inflation data; 10-year yield 5.02%, dollar index +0.26% (SquawkNews)",
-    "WTI down 3.55% after Trump rules out immediate military action against Iran; S&P futures +0.28% (SquawkNews)",
-    "Turkish exchange Paribu loses 13.6M USD in hack, vows to cover losses (crypto.news)",
-    "Bitcoin dips 0.95% after US PCE data release (COINOTAG)"
+    "US PCE inflation holds at 3.8% vs 3.7% forecast, core rises to 3.4% (Crypto Times)",
+    "Crypto market stays cautious after PCE; 84% odds of January Fed hike priced before the report (The Coin Republic)",
+    "Spot Bitcoin ETFs saw 77.4M USD net outflows on Dec 22; 660M USD crypto liquidations in 24h (crypto.news)",
+    "Paribu restores withdrawals after 13.6M USD hot wallet theft (Cointelegraph)"
   ]
 }
