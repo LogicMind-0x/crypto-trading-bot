@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-23T11:26:05.421444+00:00",
+  "generated_at": "2026-12-23T12:25:55.409712+00:00",
   "bias": 0,
   "event_risk": "high",
-  "summary": "Mixed: BTC is steady near 47k after a 6% gain on Tuesday, but spot ETFs lost about 77M USD on Tuesday and the dollar index is above 106. US PCE inflation and GDP are due 13:30 UTC, about 2 hours away, with markets pricing over 80% odds of a January Fed hike, so event risk is high.",
+  "summary": "Mixed: BTC is holding near 47k after Tuesday's short-squeeze rebound, but spot BTC ETFs lost about 77M USD on Tuesday, US chip stocks fell and the 10-year yield is above 5%. US PCE inflation and GDP are due 13:30 UTC, about one hour away, so event risk is high.",
   "headlines": [
-    "BTC steadies near 47,000 as ETF outflows meet pre-PCE US Dollar strength (FXStreet, Dec 23 10:55 UTC)",
-    "US core PCE, Q3 GDP final and durable goods due 13:30 GMT Dec 23 (ActionForex calendar)",
-    "Bitcoin reclaims 47,000 despite 216.6M USD ETF outflows (FinanceFeeds)"
+    "US PCE (3.7% y/y expected vs 3.8% prior) and Q3 GDP due 13:30 UTC Dec 23 (CoinGape)",
+    "BTC about 47,200, 581M USD liquidated in 24h, 392M of it shorts (CoinGape)",
+    "Spot Bitcoin ETFs saw 77.4M USD outflows on Tuesday (CoinGape)",
+    "Nasdaq down about 1%, chip stocks down 4.6%, 10-year yield above 5% (KuCoin daily report)"
   ]
 }

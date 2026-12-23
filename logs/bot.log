@@ -56,3 +56,7 @@
 2026-12-23 11:26:12,982 INFO news: bias=0 event_risk=high | Mixed: BTC is steady near 47k after a 6% gain on Tuesday, but spot ETFs lost about 77M USD on Tuesday and the dollar index is above 106. US PCE inflation and GD
 2026-12-23 11:26:13,878 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 11:26:13,878 INFO equity=1149.28 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-23 12:25:57,154 INFO Starting bot in PAPER mode
+2026-12-23 12:26:04,031 INFO news: bias=0 event_risk=high | Mixed: BTC is holding near 47k after Tuesday's short-squeeze rebound, but spot BTC ETFs lost about 77M USD on Tuesday, US chip stocks fell and the 10-year yield
+2026-12-23 12:26:04,754 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
+2026-12-23 12:26:04,754 INFO equity=1148.74 USDT cash=1030.97 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
