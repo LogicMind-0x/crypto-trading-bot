@@ -146,3 +146,7 @@
 2026-12-24 09:26:16,087 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC has climbed about 2% since 05:00 UTC to roughly 48.1k in thin holiday trading, but searches found no clear fresh catalyst for the move. Hot P
 2026-12-24 09:26:16,806 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 09:26:16,806 INFO equity=1144.27 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 10:25:59,500 INFO Starting bot in PAPER mode
+2026-12-24 10:26:05,786 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC is holding near 48.2k, up about 2% in 24h, helped by a small 19.8M USD spot ETF inflow on Dec 23 after two outflow days and by short covering
+2026-12-24 10:26:06,466 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 10:26:06,467 INFO equity=1144.20 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
