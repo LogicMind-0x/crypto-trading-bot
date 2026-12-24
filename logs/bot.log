@@ -118,3 +118,7 @@
 2026-12-24 02:26:13,126 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC recovered to about 47k on Dec 23 but the 49.6k rally faded; annual PCE at 3.8% keeps 
 2026-12-24 02:26:13,801 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 02:26:13,802 INFO equity=1148.85 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 03:26:18,425 INFO Starting bot in PAPER mode
+2026-12-24 03:26:24,085 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC was near 47k at the last dated report, down about 2.5% on the day, with extreme fear 
+2026-12-24 03:26:24,743 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 03:26:24,743 INFO equity=1149.14 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

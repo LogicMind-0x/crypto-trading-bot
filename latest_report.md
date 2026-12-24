@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 02:26 UTC
+# Bot report 2026-12-24 03:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC recovered to about 47k on Dec 23 but the 49.6k rally faded; annual PCE at 3.8% keeps a January Fed hike in play and sentiment is extreme fear. BoJ Governor Ueda speaks at Keidanren around 03:30-04:00 UTC (estimated), judged below FOMC/CPI/NFP impact as he may repeat last Friday's message; thin holiday trading could exaggerate moves.
+- News: bias 0, event risk normal: Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC was near 47k at the last dated report, down about 2.5% on the day, with extreme fear and thin holiday liquidity ahead of a ~9B USD Deribit expiry on Dec 25 08:00 UTC. BoJ Governor Ueda speaks at Keidanren around 03:30-04:00 UTC (estimated) with the yen near 162, judged below FOMC/CPI/NFP impact; US jobless claims are due 13:30 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1148.85 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 02:26 UTC
+- Status: equity=1149.14 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 03:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -21,8 +21,8 @@
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1147.09 USDT cash=602.21 long=10 short=16
-- Last run: 2026-12-24 02:26 UTC
+- Status: equity=1146.60 USDT cash=602.21 long=10 short=16
+- Last run: 2026-12-24 03:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 

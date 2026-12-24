@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-24T02:26:03.247671+00:00",
+  "generated_at": "2026-12-24T03:26:16.251591+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC recovered to about 47k on Dec 23 but the 49.6k rally faded; annual PCE at 3.8% keeps a January Fed hike in play and sentiment is extreme fear. BoJ Governor Ueda speaks at Keidanren around 03:30-04:00 UTC (estimated), judged below FOMC/CPI/NFP impact as he may repeat last Friday's message; thin holiday trading could exaggerate moves.",
+  "summary": "Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC was near 47k at the last dated report, down about 2.5% on the day, with extreme fear and thin holiday liquidity ahead of a ~9B USD Deribit expiry on Dec 25 08:00 UTC. BoJ Governor Ueda speaks at Keidanren around 03:30-04:00 UTC (estimated) with the yen near 162, judged below FOMC/CPI/NFP impact; US jobless claims are due 13:30 UTC.",
   "headlines": [
-    "BoJ Gov Ueda speaks at Keidanren Thursday, est. 03:30-04:00 GMT (investingLive)",
-    "Bitcoin climbs near 47K as markets take mixed PCE data in stride (Crypto Briefing)",
-    "Bitcoin above 47,000, sentiment remains in extreme fear (TokenPost)",
-    "BTC rally to 49,600 fades before Christmas options expiry (BBN Times)"
+    "Bitcoin hovers around 47,000 ahead of massive Christmas options expiry (Edaily)",
+    "Yen slips back towards 162 before Ueda talks to the bosses (FXStreet)",
+    "BoJ Gov Ueda speaks Thursday, est. 03:30-04:00 GMT (investingLive)"
   ]
 }
