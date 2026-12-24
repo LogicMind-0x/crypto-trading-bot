@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 21:26 UTC
+# Bot report 2026-12-24 22:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed. BTC is steady near 48.5k in thin Christmas Eve trade, after pulling back from a day's high near 49.95k. Spot BTC ETFs took back a small 19.8M USD on Dec 23 after two days of outflows, while November PCE inflation was hot at 3.8%. A 9-12B USD options expiry is due Dec 25 08:00 UTC, more than 10 hours away; searches found no fresh shock.
+- News: bias 0, event risk normal: Neutral/mixed. BTC is about 49.25k, up roughly 4.5% in 24h but still under the day's high near 49.95k, in thin Christmas Eve trade. Spot BTC ETFs took back a small 19.8M USD after two days of outflows, while core PCE inflation rose to 3.4% and markets price another Fed hike in January. A 9-12B USD options expiry is due Dec 25 08:00 UTC, more than 9 hours away; searches found no fresh shock.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.81 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 21:26 UTC
+- Status: equity=1141.60 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 22:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1141.28 USDT cash=602.90 long=10 short=16
-- Last run: 2026-12-24 21:26 UTC
+- Status: equity=1136.81 USDT cash=603.01 long=10 short=16
+- Last run: 2026-12-24 22:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 
