@@ -130,3 +130,7 @@
 2026-12-24 05:26:13,237 INFO news: bias=0 event_risk=normal | Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The backdrop is unchanged: January Fed hike odds are high after the Dec 23 PCE d
 2026-12-24 05:26:13,912 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 05:26:13,913 INFO equity=1147.73 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 06:25:55,300 INFO Starting bot in PAPER mode
+2026-12-24 06:26:01,306 INFO news: bias=0 event_risk=normal | Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The backdrop is unchanged: Fed hike worries after the Dec 23 PCE data, Brent nea
+2026-12-24 06:26:01,982 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 06:26:01,982 INFO equity=1146.25 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
