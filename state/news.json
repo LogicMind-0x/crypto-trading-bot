@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T12:26:08.801675+00:00",
+  "generated_at": "2026-12-24T13:26:05.031894+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is near 48.35k, up about 2% in 24h, and US spot bitcoin ETFs had a small 19.8M USD inflow on Dec 23 after two outflow days, but holiday liquidity is thin and sentiment is still extreme fear. US jobless claims are due 13:30 UTC (second-tier data) and a roughly 9.3B USD Deribit expiry follows on Dec 25 08:00 UTC.",
+  "summary": "Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is near 48.5k, up about 2.7% in 24h, with a small 19.8M USD spot ETF inflow on Dec 23, but earlier outflows and thin holiday liquidity offset this. US jobless claims are due 13:30 UTC (second-tier data) and a roughly 10B USD Deribit expiry follows on Dec 25 08:00 UTC.",
   "headlines": [
-    "BTC futures about 48.35k at 12:25 UTC, 24h range 46.1k-48.5k (Bitget)",
-    "US spot bitcoin ETFs took in 19.8M USD on Dec 23 after 293.9M USD of outflows on Dec 21-22 (Coin Republic citing Farside, Dec 24)",
-    "About 9.3B USD of bitcoin options expire on Deribit Dec 25 08:00 UTC; Fear and Greed at 13 (CryptoTicker, Dec 24)",
-    "US jobless claims due Dec 24; US stocks close early at 18:00 GMT (Newsquawk)"
+    "BTC futures about 48.5k at 13:25 UTC, 24h range 46.1k-48.7k (Bitget)",
+    "US spot bitcoin ETFs took in 19.8M USD on Dec 23 after 293.9M USD of net outflows on the prior two days (Coin Republic, Dec 24)",
+    "About 10B USD of bitcoin options expire on Deribit Dec 25 08:00 UTC; QCP warns of amplified moves in thin liquidity (Coin Republic, Dec 24)",
+    "US jobless claims due Dec 24 13:30 UTC (Newsquawk, from an earlier run)"
   ]
 }
