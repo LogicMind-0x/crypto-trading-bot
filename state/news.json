@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-24T15:26:11.070821+00:00",
+  "generated_at": "2026-12-24T16:26:04.602906+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed with a mild risk-on tilt. BTC rose about 2% in the last two hours to about 49.5k and US stocks opened slightly higher on the extended US-China trade truce, but inflation is sticky (November PCE 3.8%), spot BTC ETFs are net negative this week, and a roughly 10B USD Deribit expiry is due Dec 25 08:00 UTC in thin holiday trade. No fresh shock and no high-impact event found within 2 hours.",
+  "summary": "Mixed with a mild risk-on tilt. BTC tested 49.96k this hour and trades near 49.7k, helped by the extended US-China trade truce and slightly higher US stocks in a shortened session. A roughly 10B USD options expiry on Dec 25 and thin holiday trade keep direction unclear. No fresh shock found and no high-impact event found within 2 hours.",
   "headlines": [
-    "Wall St opens higher as US-China trade truce brings Christmas cheer (Reuters via Investing.com, Dec 24)",
-    "Bitcoin nears 50,000 before 10B USD Christmas expiry (crypto.news, Dec 24)",
-    "US spot BTC ETFs +19.8M USD Wednesday, but -274.1M over the week's first three sessions (crypto.news, Dec 24)",
-    "November PCE inflation 3.8% y/y, core 3.4% (crypto.news, Dec 24)"
+    "US stocks tick higher in final, abbreviated day of trading for the week (AP via Local10, Dec 24)",
+    "US, China trade truce lends Christmas lift to stocks (CNBC, Dec 24)",
+    "Bitcoin price nears 50,000 before 10B USD Christmas expiry (crypto.news)"
   ]
 }
