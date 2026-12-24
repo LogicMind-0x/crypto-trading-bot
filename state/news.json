@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T10:25:57.051585+00:00",
+  "generated_at": "2026-12-24T11:26:12.768722+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed: BTC is holding near 48.2k, up about 2% in 24h, helped by a small 19.8M USD spot ETF inflow on Dec 23 after two outflow days and by short covering. Hot US inflation data and thin holiday liquidity offset this, with a roughly 9.3B USD Deribit expiry on Dec 25 08:00 UTC. US jobless claims are due 13:30 UTC, outside the 2-hour window.",
+  "summary": "Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is holding near 48.2k, up about 2% in 24h in thin holiday trading, while the Fed's December hike, expected further tightening and recent ETF outflows still weigh. US jobless claims are due 13:30 UTC (second-tier data) and a roughly 9.3B USD Deribit expiry follows on Dec 25 08:00 UTC.",
   "headlines": [
-    "US spot bitcoin ETFs took in 19.8M USD on Dec 23 after outflows of 77.3M and 216.6M (CryptoTicker, Farside data, Dec 24)",
-    "About 9.3B USD of bitcoin options expire on Deribit Dec 25 08:00 UTC (CryptoTicker, Dec 24)",
-    "Bitcoin eyes 50,000 test on short covering and easing quantum worries (DigitalToday, updated Dec 24)",
-    "BTC futures about 48.2k at 10:25 UTC, 24h range 46.1k-48.3k (Bitget)"
+    "BTC futures about 48.2k at 11:26 UTC, 24h range 46.1k-48.4k (Bitget)",
+    "Fed raised rates to 4.00-4.25% on Dec 9; markets priced about 85% odds of a January hike (BBN Times, Dec 20)",
+    "US jobless claims due Dec 24; US stocks close early at 18:00 GMT (Newsquawk)",
+    "About 9.3B USD of bitcoin options expire on Deribit Dec 25 08:00 UTC (CryptoTicker, Dec 24, from the previous run)"
   ]
 }
