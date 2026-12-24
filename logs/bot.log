@@ -122,3 +122,7 @@
 2026-12-24 03:26:24,085 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC was near 47k at the last dated report, down about 2.5% on the day, with extreme fear 
 2026-12-24 03:26:24,743 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 03:26:24,743 INFO equity=1149.14 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 04:26:01,007 INFO Starting bot in PAPER mode
+2026-12-24 04:26:07,838 INFO news: bias=0 event_risk=normal | Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The latest dated items still show extreme fear and thin holiday liquidity ahead 
+2026-12-24 04:26:08,488 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 04:26:08,489 INFO equity=1148.72 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
