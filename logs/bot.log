@@ -174,3 +174,7 @@
 2026-12-24 16:26:13,183 INFO news: bias=0 event_risk=normal | Mixed with a mild risk-on tilt. BTC tested 49.96k this hour and trades near 49.7k, helped by the extended US-China trade truce and slightly higher US stocks in 
 2026-12-24 16:26:13,903 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 16:26:13,903 INFO equity=1139.87 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 17:25:54,396 INFO Starting bot in PAPER mode
+2026-12-24 17:26:00,275 INFO news: bias=0 event_risk=normal | Mixed with a mild risk-on tilt. BTC trades near 49.7k after stalling just under 50k, supported by the extended US-China trade truce and slightly higher US stock
+2026-12-24 17:26:00,949 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 17:26:00,949 INFO equity=1140.20 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

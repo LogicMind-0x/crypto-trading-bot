@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 16:26 UTC
+# Bot report 2026-12-24 17:26 UTC
 
-- News: bias 0, event risk normal: Mixed with a mild risk-on tilt. BTC tested 49.96k this hour and trades near 49.7k, helped by the extended US-China trade truce and slightly higher US stocks in a shortened session. A roughly 10B USD options expiry on Dec 25 and thin holiday trade keep direction unclear. No fresh shock found and no high-impact event found within 2 hours.
+- News: bias 0, event risk normal: Mixed with a mild risk-on tilt. BTC trades near 49.7k after stalling just under 50k, supported by the extended US-China trade truce and slightly higher US stocks in a shortened session. A roughly 10B USD options expiry on Dec 25 and thin holiday trade keep direction unclear. No fresh shock found and no high-impact event found within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1139.87 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 16:26 UTC
+- Status: equity=1140.20 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 17:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.91 USDT cash=602.48 long=10 short=16
-- Last run: 2026-12-24 16:26 UTC
+- Status: equity=1134.36 USDT cash=602.53 long=10 short=16
+- Last run: 2026-12-24 17:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 
