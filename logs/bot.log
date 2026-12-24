@@ -104,3 +104,9 @@
 2026-12-23 23:26:15,102 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC near 47.1k and flat over the last 6 hours. The hot November PCE release (3.8% y/y vs 3.7% forecast, January Fed hike odds about 85%) is 10 ho
 2026-12-23 23:26:15,735 INFO targets for 2026-12-22: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.5%', 'SOL/USDT': '-3.4%'}
 2026-12-23 23:26:15,735 INFO equity=1149.13 USDT cash=1030.98 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 00:26:29,644 INFO Starting bot in PAPER mode
+2026-12-24 00:26:36,325 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC near 47.1k and little changed. The hot November PCE release is about 11 hours old and no fresh crypto shock was found. BoJ Governor Ueda spea
+2026-12-24 00:26:36,997 INFO ADD short BTC/USDT qty=0.000860 @ 47115.0307 momentum target
+2026-12-24 00:26:36,998 INFO ADD short SOL/USDT qty=0.665613 @ 59.2594 momentum target
+2026-12-24 00:26:36,998 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 00:26:36,998 INFO equity=1148.55 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

@@ -1,14 +1,14 @@
 {
   "peak_equity": 1151.1257588105702,
-  "day": "2026-12-23",
-  "day_start_equity": 1150,
+  "day": "2026-12-24",
+  "day_start_equity": 1148.6708108274324,
   "halted": false,
   "halt_reason": "",
   "positions": {
     "BTC/USDT": {
       "symbol": "BTC/USDT",
-      "qty": 0.0008410971170394519,
-      "entry": 47017.17965,
+      "qty": 0.0017012704086247607,
+      "entry": 47066.65377200722,
       "stop": 0.0,
       "take_profit": 0.0,
       "highest": 47017.17965,
@@ -31,8 +31,8 @@
     },
     "SOL/USDT": {
       "symbol": "SOL/USDT",
-      "qty": 0.6705492050296111,
-      "entry": 58.2518595,
+      "qty": 1.3361626800620345,
+      "entry": 58.75374667560211,
       "stop": 0.0,
       "take_profit": 0.0,
       "highest": 58.2518595,
@@ -43,9 +43,9 @@
     }
   },
   "rebalanced": {
-    "BTC/USDT": "2026-12-22",
-    "ETH/USDT": "2026-12-22",
-    "SOL/USDT": "2026-12-22"
+    "BTC/USDT": "2026-12-23",
+    "ETH/USDT": "2026-12-23",
+    "SOL/USDT": "2026-12-23"
   },
-  "last_funding": "2026-12-23T23:26:15.734733+00:00"
+  "last_funding": "2026-12-24T00:26:36.997282+00:00"
 }
