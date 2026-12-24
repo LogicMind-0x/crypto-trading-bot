@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T06:25:52.864721+00:00",
+  "generated_at": "2026-12-24T07:26:02.145852+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The backdrop is unchanged: Fed hike worries after the Dec 23 PCE data, Brent near 94 USD on Gulf attacks (Dec 22 report), and thin holiday liquidity ahead of a ~9.5B USD Deribit expiry on Dec 25 08:00 UTC. US jobless claims are due 13:30 UTC, outside the 2-hour window.",
+  "summary": "Neutral/mixed: searches found no new crypto-moving shock in the last few hours. Backdrop unchanged: Fed hike worries after the Dec 23 PCE data, Gulf tension keeping oil elevated (Dec 22 report), and thin holiday liquidity ahead of a ~9.5B USD Deribit expiry on Dec 25 08:00 UTC. US jobless claims are due 13:30 UTC, outside the 2-hour window.",
   "headlines": [
-    "Brent surges to 94 USD in pre-Christmas rally (OilPrice, Dec 22)",
     "Bitcoin slips back to 47,000 as inflation data points to more rate hikes (CoinDesk, Dec 23)",
+    "Brent surges to 94 USD in pre-Christmas rally (OilPrice, Dec 22)",
     "About 9.5B USD of bitcoin options expire on Deribit on Christmas Day (Cointelegraph, Dec 21)"
   ]
 }
