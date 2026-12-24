@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 11:26 UTC
+# Bot report 2026-12-24 12:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is holding near 48.2k, up about 2% in 24h in thin holiday trading, while the Fed's December hike, expected further tightening and recent ETF outflows still weigh. US jobless claims are due 13:30 UTC (second-tier data) and a roughly 9.3B USD Deribit expiry follows on Dec 25 08:00 UTC.
+- News: bias 0, event risk normal: Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is near 48.35k, up about 2% in 24h, and US spot bitcoin ETFs had a small 19.8M USD inflow on Dec 23 after two outflow days, but holiday liquidity is thin and sentiment is still extreme fear. US jobless claims are due 13:30 UTC (second-tier data) and a roughly 9.3B USD Deribit expiry follows on Dec 25 08:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.48 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 11:26 UTC
+- Status: equity=1143.91 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 12:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1138.47 USDT cash=602.26 long=10 short=16
-- Last run: 2026-12-24 11:26 UTC
+- Status: equity=1139.08 USDT cash=602.28 long=10 short=16
+- Last run: 2026-12-24 12:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 

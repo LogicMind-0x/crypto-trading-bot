@@ -154,3 +154,7 @@
 2026-12-24 11:26:19,378 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is holding near 48.2k, up about 2% in 24h in thin holiday trading, while the Fed's De
 2026-12-24 11:26:20,016 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 11:26:20,017 INFO equity=1144.48 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 12:26:12,156 INFO Starting bot in PAPER mode
+2026-12-24 12:26:17,920 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is near 48.35k, up about 2% in 24h, and US spot bitcoin ETFs had a small 19.8M USD in
+2026-12-24 12:26:18,558 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 12:26:18,559 INFO equity=1143.91 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
