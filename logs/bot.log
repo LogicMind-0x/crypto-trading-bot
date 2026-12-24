@@ -162,3 +162,7 @@
 2026-12-24 13:26:22,755 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is near 48.5k, up about 2.7% in 24h, with a small 19.8M USD spot ETF inflow on Dec 23
 2026-12-24 13:26:23,513 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 13:26:23,513 INFO equity=1143.65 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 14:26:11,808 INFO Starting bot in PAPER mode
+2026-12-24 14:26:22,953 INFO news: bias=0 event_risk=normal | Neutral/mixed, mild risk-on tone. BTC is near 48.4k, up about 3.6% in 24h but flat over the last few hours; US jobless claims held steady at 181k, stock futures
+2026-12-24 14:26:23,711 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 14:26:23,712 INFO equity=1143.91 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
