@@ -110,3 +110,7 @@
 2026-12-24 00:26:36,998 INFO ADD short SOL/USDT qty=0.665613 @ 59.2594 momentum target
 2026-12-24 00:26:36,998 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 00:26:36,998 INFO equity=1148.55 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 01:26:06,782 INFO Starting bot in PAPER mode
+2026-12-24 01:26:15,000 INFO news: bias=0 event_risk=normal | Neutral/mixed: BTC near 47k, down about 2.5% on the day after the 49.6k rally faded; Monday-Tuesday spot ETF outflows were about 294M USD and hot PCE keeps a Ja
+2026-12-24 01:26:15,679 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 01:26:15,680 INFO equity=1149.00 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

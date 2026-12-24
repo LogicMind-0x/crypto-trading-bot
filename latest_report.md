@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 00:27 UTC
+# Bot report 2026-12-24 01:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed: BTC near 47.1k and little changed. The hot November PCE release is about 11 hours old and no fresh crypto shock was found. BoJ Governor Ueda speaks today at an unconfirmed time, estimated 03:30-04:00 UTC (about 3 hours away); US jobless claims are due 13:30 UTC.
+- News: bias 0, event risk normal: Neutral/mixed: BTC near 47k, down about 2.5% on the day after the 49.6k rally faded; Monday-Tuesday spot ETF outflows were about 294M USD and hot PCE keeps a January Fed hike priced in, but none of this is new in the last few hours. BoJ Governor Ueda may speak around 03:30-04:00 UTC (time unconfirmed, about 2 hours or more away); US jobless claims are due 13:30 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1148.55 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 00:26 UTC
+- Status: equity=1149.00 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 01:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -21,8 +21,8 @@
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1148.19 USDT cash=602.23 long=10 short=16
-- Last run: 2026-12-24 00:27 UTC
+- Status: equity=1149.81 USDT cash=602.22 long=10 short=16
+- Last run: 2026-12-24 01:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 
