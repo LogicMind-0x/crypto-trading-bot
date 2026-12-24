@@ -186,3 +186,7 @@
 2026-12-24 19:26:05,418 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC eased to about 48.5k, roughly 3% below the day's high near 49.95k, in thin Christmas Eve trade. US spot BTC ETFs took back a small 19.8M USD,
 2026-12-24 19:26:06,148 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 19:26:06,148 INFO equity=1145.32 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 20:26:11,804 INFO Starting bot in PAPER mode
+2026-12-24 20:26:17,803 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is steady near 48.4k after pulling back about 3% from the day's high near 49.95k, in thin holiday trade. US stocks closed higher on Christmas
+2026-12-24 20:26:18,448 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 20:26:18,448 INFO equity=1145.44 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
