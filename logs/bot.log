@@ -138,3 +138,7 @@
 2026-12-24 07:26:09,801 INFO news: bias=0 event_risk=normal | Neutral/mixed: searches found no new crypto-moving shock in the last few hours. Backdrop unchanged: Fed hike worries after the Dec 23 PCE data, Gulf tension kee
 2026-12-24 07:26:10,421 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 07:26:10,421 INFO equity=1146.38 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 08:26:02,165 INFO Starting bot in PAPER mode
+2026-12-24 08:26:11,714 INFO news: bias=0 event_risk=normal | Neutral/mixed: no new crypto-moving shock found in the last few hours. BTC is stuck near 47,000 USD, weighed by sticky US inflation and ETF outflows, with thin 
+2026-12-24 08:26:12,430 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 08:26:12,430 INFO equity=1144.87 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
