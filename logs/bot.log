@@ -166,3 +166,7 @@
 2026-12-24 14:26:22,953 INFO news: bias=0 event_risk=normal | Neutral/mixed, mild risk-on tone. BTC is near 48.4k, up about 3.6% in 24h but flat over the last few hours; US jobless claims held steady at 181k, stock futures
 2026-12-24 14:26:23,711 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 14:26:23,712 INFO equity=1143.91 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-24 15:26:12,849 INFO Starting bot in PAPER mode
+2026-12-24 15:26:19,649 INFO news: bias=0 event_risk=normal | Mixed with a mild risk-on tilt. BTC rose about 2% in the last two hours to about 49.5k and US stocks opened slightly higher on the extended US-China trade truce
+2026-12-24 15:26:20,344 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
+2026-12-24 15:26:20,345 INFO equity=1139.82 USDT cash=950.94 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
