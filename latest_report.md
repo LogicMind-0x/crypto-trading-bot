@@ -1,10 +1,10 @@
-# Bot report 2026-12-24 04:26 UTC
+# Bot report 2026-12-24 05:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The latest dated items still show extreme fear and thin holiday liquidity ahead of a ~9-10B USD Deribit expiry on Dec 25 08:00 UTC. No report was found yet on BoJ Governor Ueda's Keidanren speech (estimated 03:30-04:00 UTC); US jobless claims are due 13:30 UTC, outside the 2-hour window.
+- News: bias 0, event risk normal: Neutral/mixed: searches found no new crypto-moving shock in the last few hours. The backdrop is unchanged: January Fed hike odds are high after the Dec 23 PCE data, and holiday liquidity is thin ahead of a ~9.5B USD Deribit expiry on Dec 25 08:00 UTC. No report was found on BoJ Governor Ueda's Keidanren speech today; US jobless claims are due 13:30 UTC, outside the 2-hour window.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1148.72 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-24 04:26 UTC
+- Status: equity=1147.73 USDT cash=950.93 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-24 05:26 UTC
 - Halted: False 
 - Closed trades: 0, wins 0, total P&L 0.00 USDT
 
@@ -14,15 +14,12 @@
 - short SOL/USDT qty 1.33616 entry 58.7537 (momentum)
 
 ### Trades in the last 24h
-- 2026-12-23T05:26 open short BTC/USDT @ 47017.2 momentum target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short ETH/USDT @ 1516.61 momentum target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short SOL/USDT @ 58.2519 momentum target; news bias 0 pnl 0
 - 2026-12-24T00:26 open short BTC/USDT @ 47115 momentum target; news bias 0 pnl 0
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2594 momentum target; news bias 0 pnl 0
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1145.54 USDT cash=602.21 long=10 short=16
-- Last run: 2026-12-24 04:26 UTC
+- Status: equity=1143.95 USDT cash=602.20 long=10 short=16
+- Last run: 2026-12-24 05:26 UTC
 - Halted: False 
 - Closed trades: 3, wins 2, total P&L -1.25 USDT
 
@@ -55,31 +52,6 @@
 - short ONDO/USDT qty 52.7577 entry 0.161619 (combined)
 
 ### Trades in the last 24h
-- 2026-12-23T05:26 open short BTC/USDT @ 47007.3 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short ETH/USDT @ 1516.48 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short ZEC/USDT @ 704.218 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short SOL/USDT @ 58.2489 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short XRP/USDT @ 0.761719 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short HYPE/USDT @ 65.4633 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long INIT/USDT @ 0.163902 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short NEAR/USDT @ 2.13383 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short ENA/USDT @ 0.11969 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long PEPE/USDT @ 3.81501e-06 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long SUI/USDT @ 0.558679 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long BTW/USDT @ 1.15347 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long WLD/USDT @ 0.242221 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short DOGE/USDT @ 0.0492254 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long STRK/USDT @ 0.0534907 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long ADA/USDT @ 0.125663 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short TAO/USDT @ 160.27 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long ALGO/USDT @ 0.107594 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short LINK/USDT @ 7.64717 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short PUMP/USDT @ 0.00252674 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short BNB/USDT @ 448.486 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short UNI/USDT @ 4.20989 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long MMT/USDT @ 0.142571 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open short PIEVERSE/USDT @ 3.89636 combined target; news bias 0 pnl 0
-- 2026-12-23T05:26 open long TRUMP/USDT @ 0.750875 combined target; news bias 0 pnl 0
 - 2026-12-24T00:26 open short BTC/USDT @ 47103.3 combined target; news bias 0 pnl 0
 - 2026-12-24T00:26 open short SOL/USDT @ 59.2324 combined target; news bias 0 pnl 0
 - 2026-12-24T00:26 open short XRP/USDT @ 0.776212 combined target; news bias 0 pnl 0
