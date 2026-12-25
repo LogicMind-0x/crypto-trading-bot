@@ -240,3 +240,7 @@
 2026-12-25 08:26:18,343 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC briefly topped 50k (high 50,250) around the 08:00 UTC Deribit options expiry, then slipped back to about 49.7k in thin Christmas trading. Oil
 2026-12-25 08:26:18,979 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 08:26:18,979 INFO equity=1140.40 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 09:25:55,171 INFO Starting bot in PAPER mode
+2026-12-25 09:26:01,184 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is holding near 50.0k, a more than two-week high, after the 08:00 UTC Deribit Christmas options expiry, but holiday trading is thin. Gulf shi
+2026-12-25 09:26:01,811 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 09:26:01,811 INFO equity=1139.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
