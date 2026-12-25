@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 09:26 UTC
+# Bot report 2026-12-25 10:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed. BTC is holding near 50.0k, a more than two-week high, after the 08:00 UTC Deribit Christmas options expiry, but holiday trading is thin. Gulf shipping tensions persist with Brent near 90 USD. Searches found no fresh shock and no high-impact event due within 2 hours.
+- News: bias 1, event risk normal: Mildly bullish. BTC is near 50.4k, its highest since Dec 10, after US spot BTC ETFs took in 281.7M USD on Christmas Eve (best day since Dec 8) and the US and China extended their tariff truce by six months. Offsets: thin holiday trading, planned US AI chip export curbs and Gulf tanker attacks with Brent near 90 USD. No high-impact event found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1139.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 09:26 UTC
+- Status: equity=1138.76 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 10:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1132.74 USDT cash=724.43 long=8 short=16
-- Last run: 2026-12-25 09:26 UTC
+- Status: equity=1131.58 USDT cash=724.43 long=8 short=16
+- Last run: 2026-12-25 10:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 
