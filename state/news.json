@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-25T04:26:13.910612+00:00",
+  "generated_at": "2026-12-25T05:25:51.511078+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Neutral/mixed. BTC is flat near 49.2k and has held a 49.0-49.6k range for the past several hours, with thin Christmas liquidity and US markets shut. A roughly 9-10B USD Deribit options expiry is due 08:00 UTC, about 3.5 hours away; no fresh shock or high-impact event within 2 hours was found.",
+  "summary": "Neutral/mixed. BTC is near 49.6k, edging up within a 49.0-49.7k range in thin Christmas trading, with US markets shut. A roughly 9-10B USD Deribit options expiry is due 08:00 UTC, about 2.5 hours away; oil is elevated on Gulf tensions, but searches found no fresh shock or high-impact event within 2 hours.",
   "headlines": [
-    "Bitcoin bulls face a $9 billion options expiry on Christmas Day (Yahoo Finance)",
-    "Bitcoin faces $9.5bn Christmas options expiry amid thin holiday liquidity (GazeWire)",
-    "Bitcoin price at $47,500 ahead of Christmas options expiry (CryptoTicker)"
+    "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire (investingLive)",
+    "Bitcoin price nears $50,000 before $10B Christmas expiry (crypto.news)",
+    "Bitcoin Price Near $49,000 as ETFs Take Back $19.8M (FinanceFeeds)",
+    "Brent Surges to $94 in Pre-Christmas Rally (OilPrice)"
   ]
 }
