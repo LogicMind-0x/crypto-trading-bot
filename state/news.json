@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T17:25:58.360197+00:00",
+  "generated_at": "2026-12-25T18:25:59.644342+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet and mixed: BTC is flat near 49.4k over the last three hours after slipping from about 50.4k earlier on Christmas Day, with ETH and SOL also flat. The roughly 10B USD Bitcoin options expiry passed at 08:00 UTC and markets in the US, UK and Europe are closed. Easing oil prices help risk appetite while ETF outflows this month weigh; searches found no fresh shock and no event due within 2 hours.",
+  "summary": "Quiet Christmas trading: BTC touched about 50.4k earlier today, slipped to 49.1k and has been flat near 49.4k for the last few hours, with ETH and SOL also flat. The Deribit Christmas options expiry has passed and Wall Street is closed. Headlines on ETF flows are mixed; searches found no fresh shock and no high-impact event due within 2 hours.",
   "headlines": [
-    "Falling oil prices and tech rebound boost risk appetite; Bitcoin returns above 48,000, Dec 24 (Longbridge)",
-    "Bitcoin nears 50,000 before Christmas options expiry; spot ETFs see outflows, Dec 23 (crypto.news)",
-    "Russia and Ukraine accuse each other of violating Christmas ceasefire, Dec 24 (NPR)",
-    "No data releases on Dec 25; US, UK and European markets closed (Newsquawk)"
+    "Bitcoin Price Tests $50,000 After $9bn Christmas Options Expiry, Dec 25 (FX Leaders)",
+    "Bitcoin Trades Near $49,300 on Christmas Day, Down 43.5% From Last Christmas (The Crypto Basic)",
+    "BTC Reclaims $50,000 on Christmas Day After ETF Inflows Return, Dec 25 (VuFine)",
+    "SEC, CFTC face mounting political headwinds as they reshape crypto regulation, Dec 23 (The Block)"
   ]
 }
