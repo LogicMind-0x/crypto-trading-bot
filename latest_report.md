@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 18:26 UTC
+# Bot report 2026-12-25 19:26 UTC
 
-- News: bias 0, event risk normal: Quiet Christmas trading: BTC touched about 50.4k earlier today, slipped to 49.1k and has been flat near 49.4k for the last few hours, with ETH and SOL also flat. The Deribit Christmas options expiry has passed and Wall Street is closed. Headlines on ETF flows are mixed; searches found no fresh shock and no high-impact event due within 2 hours.
+- News: bias 0, event risk normal: Quiet Christmas trading: BTC touched about 50.4k around 12:00 UTC, then faded and has held around 49.3-49.5k for the last few hours, with ETH and SOL also flat. US spot BTC ETFs took in 281.7M on Dec 24, but price has not held the gain, so signals are mixed. Searches found no fresh shock and no high-impact event due within 2 hours; US markets are closed.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.06 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 18:26 UTC
+- Status: equity=1141.33 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 19:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1135.74 USDT cash=724.44 long=8 short=16
-- Last run: 2026-12-25 18:26 UTC
+- Status: equity=1136.14 USDT cash=724.45 long=8 short=16
+- Last run: 2026-12-25 19:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 

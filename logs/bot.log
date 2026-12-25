@@ -280,3 +280,7 @@
 2026-12-25 18:26:09,706 INFO news: bias=0 event_risk=normal | Quiet Christmas trading: BTC touched about 50.4k earlier today, slipped to 49.1k and has been flat near 49.4k for the last few hours, with ETH and SOL also flat
 2026-12-25 18:26:10,385 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 18:26:10,385 INFO equity=1141.06 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 19:26:04,844 INFO Starting bot in PAPER mode
+2026-12-25 19:26:12,517 INFO news: bias=0 event_risk=normal | Quiet Christmas trading: BTC touched about 50.4k around 12:00 UTC, then faded and has held around 49.3-49.5k for the last few hours, with ETH and SOL also flat.
+2026-12-25 19:26:13,239 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 19:26:13,240 INFO equity=1141.33 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
