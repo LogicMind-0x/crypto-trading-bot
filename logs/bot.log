@@ -208,3 +208,7 @@
 2026-12-25 00:26:09,852 INFO REDUCE short SOL/USDT smaller target qty=0.692662 @ 61.2056 pnl=-1.78
 2026-12-25 00:26:09,852 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 00:26:09,852 INFO equity=1141.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 01:25:53,842 INFO Starting bot in PAPER mode
+2026-12-25 01:26:00,765 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is near 49.4k, up about 4.8% in 24h but still under the 49.95k high, in thin Christmas trade. A roughly 10B USD Deribit options expiry is due
+2026-12-25 01:26:01,535 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 01:26:01,535 INFO equity=1141.30 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

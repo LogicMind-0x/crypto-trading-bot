@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 00:26 UTC
+# Bot report 2026-12-25 01:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed. BTC is steady near 49.2k, up about 4.3% in 24h but under the 49.95k high, with small ETF inflows supportive; BoJ Governor Ueda signalled further rate hikes, a mild headwind, and BTC held steady over the past hour. A roughly 10B USD options expiry is due Dec 25 08:00 UTC, over 7 hours away; US markets are closed for Christmas and searches found no fresh shock.
+- News: bias 0, event risk normal: Neutral/mixed. BTC is near 49.4k, up about 4.8% in 24h but still under the 49.95k high, in thin Christmas trade. A roughly 10B USD Deribit options expiry is due Dec 25 08:00 UTC, over 6 hours away. Searches found no fresh shock and no high-impact event within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 00:26 UTC
+- Status: equity=1141.30 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 01:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1135.31 USDT cash=723.81 long=8 short=16
-- Last run: 2026-12-25 00:26 UTC
+- Status: equity=1134.69 USDT cash=723.93 long=8 short=16
+- Last run: 2026-12-25 01:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 
@@ -50,13 +50,6 @@
 - long HOME/USDT qty 987.733 entry 0.00816608 (combined)
 
 ### Trades in the last 24h
-- 2026-12-24T00:26 open short BTC/USDT @ 47103.3 combined target; news bias 0 pnl 0
-- 2026-12-24T00:26 open short SOL/USDT @ 59.2324 combined target; news bias 0 pnl 0
-- 2026-12-24T00:26 open short XRP/USDT @ 0.776212 combined target; news bias 0 pnl 0
-- 2026-12-24T00:26 open short ONDO/USDT @ 0.161619 combined target; news bias 0 pnl 0
-- 2026-12-24T00:26 close long SUI/USDT @ 0.573213 smaller target pnl 0.2083
-- 2026-12-24T00:26 close short PUMP/USDT @ 0.00278439 smaller target pnl -1.6457
-- 2026-12-24T00:26 close long ADA/USDT @ 0.127836 smaller target pnl 0.1911
 - 2026-12-25T00:26 close long TRUMP/USDT @ 0.766117 trend changed pnl 0.1158
 - 2026-12-25T00:26 close short BTC/USDT @ 49238.6 smaller target pnl -2.3693
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2036 smaller target pnl -1.8825
