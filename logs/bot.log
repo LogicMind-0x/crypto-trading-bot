@@ -232,3 +232,7 @@
 2026-12-25 06:26:06,402 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is near 49.7k, inching up within a 49.2-49.8k range over the past few hours in thin Christmas trading. A roughly 9-10B USD Deribit options ex
 2026-12-25 06:26:07,058 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 06:26:07,058 INFO equity=1140.56 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 07:26:12,709 INFO Starting bot in PAPER mode
+2026-12-25 07:26:18,297 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is near 49.7k, flat within a 49.2-49.8k range over the past few hours in thin Christmas trading. A roughly 10-11B USD Deribit options expiry 
+2026-12-25 07:26:18,927 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 07:26:18,927 INFO equity=1140.73 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
