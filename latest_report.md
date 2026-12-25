@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 22:26 UTC
+# Bot report 2026-12-25 23:26 UTC
 
-- News: bias 0, event risk normal: BTC is back above 50k late on Christmas Day (about 50.1k, up roughly 1.5% in two hours) with ETH and SOL also higher, helped by short covering and returning ETF inflows. Offsetting that, Iran says two tankers hit mines near Hormuz and the US-Iran conflict continues. Evidence is mixed in thin holiday trading, and searches showed no high-impact event due within 2 hours.
+- News: bias 0, event risk normal: BTC briefly topped 50k on Christmas Day on returning ETF inflows and short covering, and is now flat just under it (about 49.9k), with ETH and SOL steady. Offsetting that, Iran claims more tankers hit mines near Hormuz, which the US disputes. Evidence is mixed in thin holiday trading, and searches showed no high-impact event due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1139.68 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 22:26 UTC
+- Status: equity=1140.33 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 23:25 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.18 USDT cash=724.46 long=8 short=16
-- Last run: 2026-12-25 22:26 UTC
+- Status: equity=1134.28 USDT cash=724.48 long=8 short=16
+- Last run: 2026-12-25 23:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 
