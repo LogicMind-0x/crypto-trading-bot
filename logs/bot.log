@@ -256,3 +256,7 @@
 2026-12-25 12:26:07,807 INFO news: bias=1 event_risk=normal | Mildly bullish: BTC reclaimed 50k on Christmas Day for the first time in two weeks and is holding about 50.3k (12h range 49.2k-50.7k), with a reported 343M USD 
 2026-12-25 12:26:08,485 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 12:26:08,485 INFO equity=1138.84 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 13:25:58,071 INFO Starting bot in PAPER mode
+2026-12-25 13:26:05,805 INFO news: bias=0 event_risk=normal | Mixed, down from mildly bullish: BTC slipped back under 50k this hour (50.2k to about 49.4k, -1.6%, with ETH and SOL also down 1.5%), giving up part of the Chri
+2026-12-25 13:26:06,475 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 13:26:06,476 INFO equity=1140.80 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
