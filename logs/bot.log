@@ -268,3 +268,7 @@
 2026-12-25 15:25:56,965 INFO news: bias=0 event_risk=normal | Mixed: BTC has slipped to about 49.4k, roughly 2% below its Christmas Day high above 50k, with ETH and SOL down similarly and about $375M of crypto liquidations
 2026-12-25 15:25:57,612 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 15:25:57,612 INFO equity=1141.50 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 16:25:55,067 INFO Starting bot in PAPER mode
+2026-12-25 16:26:01,948 INFO news: bias=0 event_risk=normal | Mixed and quiet: BTC is steady near 49.4k after slipping from about 50.7k earlier on Christmas Day, with ETH and SOL also flat over the last hour. Mine strikes 
+2026-12-25 16:26:02,653 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 16:26:02,653 INFO equity=1141.33 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
