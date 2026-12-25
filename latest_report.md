@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 03:26 UTC
+# Bot report 2026-12-25 04:26 UTC
 
-- News: bias 0, event risk normal: Neutral/mixed. BTC is near 49.3k, up about 4.8% in 24h but flat over the last few hours and under the 49.95k high; ETF outflows this month weigh against the rebound. US markets are shut for Christmas and liquidity is thin. A 9-10B USD Deribit options expiry is due 08:00 UTC, over 4 hours away; no fresh shock or high-impact event within 2 hours was found.
+- News: bias 0, event risk normal: Neutral/mixed. BTC is flat near 49.2k and has held a 49.0-49.6k range for the past several hours, with thin Christmas liquidity and US markets shut. A roughly 9-10B USD Deribit options expiry is due 08:00 UTC, about 3.5 hours away; no fresh shock or high-impact event within 2 hours was found.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.39 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 03:26 UTC
+- Status: equity=1141.43 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 04:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1134.48 USDT cash=724.15 long=8 short=16
-- Last run: 2026-12-25 03:26 UTC
+- Status: equity=1134.10 USDT cash=724.26 long=8 short=16
+- Last run: 2026-12-25 04:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 
