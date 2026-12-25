@@ -4,3 +4,5 @@ time,symbol,side,action,qty,price,reason,pnl_usdt,mode
 2026-12-23T05:26:08.689830+00:00,SOL/USDT,short,open,0.6705492050296111,58.2518595,momentum target; news bias 0,0,paper
 2026-12-24T00:26:36.997282+00:00,BTC/USDT,short,open,0.0008601732915853088,47115.0307,momentum target; news bias 0,0,paper
 2026-12-24T00:26:36.997282+00:00,SOL/USDT,short,open,0.6656134750324235,59.259355500000005,momentum target; news bias 0,0,paper
+2026-12-25T00:26:09.851346+00:00,BTC/USDT,short,close,0.0009024565683686197,49225.2003,smaller target,-2.0349,paper
+2026-12-25T00:26:09.851346+00:00,SOL/USDT,short,close,0.6926617546452947,61.20558749999999,smaller target,-1.7814,paper

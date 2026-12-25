@@ -202,3 +202,9 @@
 2026-12-24 23:26:05,670 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is about 49.1k, up roughly 4.4% in 24h but below the day's 49.95k high, with US stocks closing higher in a shortened Christmas Eve session an
 2026-12-24 23:26:06,366 INFO targets for 2026-12-23: {'BTC/USDT': '-7.0%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-6.9%'}
 2026-12-24 23:26:06,366 INFO equity=1142.24 USDT cash=950.96 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 00:26:03,712 INFO Starting bot in PAPER mode
+2026-12-25 00:26:09,230 INFO news: bias=0 event_risk=normal | Neutral/mixed. BTC is steady near 49.2k, up about 4.3% in 24h but under the 49.95k high, with small ETF inflows supportive; BoJ Governor Ueda signalled further 
+2026-12-25 00:26:09,851 INFO REDUCE short BTC/USDT smaller target qty=0.000902 @ 49225.2003 pnl=-2.03
+2026-12-25 00:26:09,852 INFO REDUCE short SOL/USDT smaller target qty=0.692662 @ 61.2056 pnl=-1.78
+2026-12-25 00:26:09,852 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 00:26:09,852 INFO equity=1141.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
