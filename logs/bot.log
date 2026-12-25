@@ -248,3 +248,7 @@
 2026-12-25 10:26:22,364 INFO news: bias=1 event_risk=normal | Mildly bullish. BTC is near 50.4k, its highest since Dec 10, after US spot BTC ETFs took in 281.7M USD on Christmas Eve (best day since Dec 8) and the US and Ch
 2026-12-25 10:26:23,030 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 10:26:23,031 INFO equity=1138.76 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 11:26:05,030 INFO Starting bot in PAPER mode
+2026-12-25 11:26:11,621 INFO news: bias=1 event_risk=normal | Mildly bullish, carried over from last hour: BTC is holding about 50.3k (12h low 49.1k, high 50.7k) after 281.7M USD of spot ETF inflows on Christmas Eve and a 
+2026-12-25 11:26:12,282 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 11:26:12,282 INFO equity=1138.88 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

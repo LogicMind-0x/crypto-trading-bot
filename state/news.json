@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-25T10:26:15.670087+00:00",
+  "generated_at": "2026-12-25T11:26:02.328528+00:00",
   "bias": 1,
   "event_risk": "normal",
-  "summary": "Mildly bullish. BTC is near 50.4k, its highest since Dec 10, after US spot BTC ETFs took in 281.7M USD on Christmas Eve (best day since Dec 8) and the US and China extended their tariff truce by six months. Offsets: thin holiday trading, planned US AI chip export curbs and Gulf tanker attacks with Brent near 90 USD. No high-impact event found due within 2 hours.",
+  "summary": "Mildly bullish, carried over from last hour: BTC is holding about 50.3k (12h low 49.1k, high 50.7k) after 281.7M USD of spot ETF inflows on Christmas Eve and a US-China tariff truce extension. This hour's searches found nothing newer. Offsets: thin holiday trading and Gulf shipping attacks with Brent near 90 USD. US markets are closed today and no high-impact event was found due within 2 hours.",
   "headlines": [
     "Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (Cointelegraph)",
     "Bitcoin taps $50,200 as spot ETF inflows hit $281.7M (GazeWire)",
-    "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes (NewsBTC)",
-    "Oil settles flat for the week even as Iran escalates ship attacks (The National)"
+    "Strait of Hormuz Strikes Set Two Ships on Fire as Brent Holds Near $90 (FinanceFeeds)"
   ]
 }

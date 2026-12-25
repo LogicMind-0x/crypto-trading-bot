@@ -1,10 +1,10 @@
-# Bot report 2026-12-25 10:26 UTC
+# Bot report 2026-12-25 11:26 UTC
 
-- News: bias 1, event risk normal: Mildly bullish. BTC is near 50.4k, its highest since Dec 10, after US spot BTC ETFs took in 281.7M USD on Christmas Eve (best day since Dec 8) and the US and China extended their tariff truce by six months. Offsets: thin holiday trading, planned US AI chip export curbs and Gulf tanker attacks with Brent near 90 USD. No high-impact event found due within 2 hours.
+- News: bias 1, event risk normal: Mildly bullish, carried over from last hour: BTC is holding about 50.3k (12h low 49.1k, high 50.7k) after 281.7M USD of spot ETF inflows on Christmas Eve and a US-China tariff truce extension. This hour's searches found nothing newer. Offsets: thin holiday trading and Gulf shipping attacks with Brent near 90 USD. US markets are closed today and no high-impact event was found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1138.76 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-25 10:26 UTC
+- Status: equity=1138.88 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-25 11:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -18,8 +18,8 @@
 - 2026-12-25T00:26 close short SOL/USDT @ 61.2056 smaller target pnl -1.7814
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1131.58 USDT cash=724.43 long=8 short=16
-- Last run: 2026-12-25 10:26 UTC
+- Status: equity=1133.54 USDT cash=724.44 long=8 short=16
+- Last run: 2026-12-25 11:26 UTC
 - Halted: False 
 - Closed trades: 10, wins 5, total P&L -5.37 USDT
 
