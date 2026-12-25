@@ -292,3 +292,7 @@
 2026-12-25 21:26:14,601 INFO news: bias=0 event_risk=normal | Quiet Christmas evening: BTC retook 50k earlier today, squeezing about 343M of bearish bets, but has since held flat around 49.3-49.5k with ETH and SOL also fla
 2026-12-25 21:26:15,253 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
 2026-12-25 21:26:15,253 INFO equity=1141.21 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-25 22:25:55,810 INFO Starting bot in PAPER mode
+2026-12-25 22:26:05,078 INFO news: bias=0 event_risk=normal | BTC is back above 50k late on Christmas Day (about 50.1k, up roughly 1.5% in two hours) with ETH and SOL also higher, helped by short covering and returning ETF
+2026-12-25 22:26:05,749 INFO targets for 2026-12-24: {'BTC/USDT': '-3.4%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.4%'}
+2026-12-25 22:26:05,749 INFO equity=1139.68 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
