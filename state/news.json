@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-26T22:25:49.878952+00:00",
+  "generated_at": "2026-12-26T23:25:59.216649+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet holiday Saturday night: BTC is near 49.2k, drifting inside a 49.1-49.7k range for the last 8 hours. The Christmas Day Coinbase exploit (about 80-86M USD) is a mild negative that prices have already absorbed. No high-impact event was found due within 2 hours.",
+  "summary": "Quiet holiday Saturday night: BTC is near 49.2k, inside a 48.9-49.7k range for the last 8 hours. The Christmas Day Coinbase exploit (about 80M USD of corporate funds) is a mild negative already absorbed by prices. No high-impact event was found due within 2 hours.",
   "headlines": [
+    "Coinbase says hackers exploited bug to steal corporate cash (Reuters via Investing.com)",
     "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals (BleepingComputer)",
-    "Coinbase loss estimated at about $86 million, exceeding last quarter's operating profit (PANews)",
+    "BTC slips back to $49,000 as extreme fear outlasts the Christmas rally (BBN Times)",
     "Crypto market December 26, 2026: Bitcoin at $49,300 (CryptoTicker)"
   ]
 }
