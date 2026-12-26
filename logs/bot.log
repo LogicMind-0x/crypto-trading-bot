@@ -324,3 +324,7 @@
 2026-12-26 05:26:00,034 INFO news: bias=0 event_risk=normal | Mixed news in thin holiday weekend trading. BTC neared 50k on Dec 24 as US-Iran tension eased and the US-China trade truce was extended, but Iran's IRGC now cla
 2026-12-26 05:26:00,757 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 05:26:00,757 INFO equity=1142.76 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 06:26:04,986 INFO Starting bot in PAPER mode
+2026-12-26 06:26:11,842 INFO news: bias=0 event_risk=normal | Mixed news in thin holiday weekend trading. BTC briefly reclaimed 50k over Christmas on reported ETF inflows and slipped back to the 49,000s, with small long li
+2026-12-26 06:26:12,519 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 06:26:12,520 INFO equity=1142.86 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
