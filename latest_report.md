@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 03:26 UTC
+# Bot report 2026-12-26 04:26 UTC
 
-- News: bias 0, event risk normal: BTC topped 50k on Christmas Day on ETF inflows and short covering, then slipped back just under it. Coinbase lost corporate cash (on-chain estimates 80-86M, unconfirmed) to a deposit bug on Dec 25; it says the bug is patched and customer funds are unaffected. Iran's IRGC claims more tanker explosions near Hormuz. Evidence is mixed in thin weekend trading, and searches showed no high-impact event due within 2 hours.
+- News: bias 0, event risk normal: BTC slipped back to about 49k after topping 50k on Christmas Day, following confirmation of the Coinbase corporate-cash theft (about 80-86M; customer funds reported safe). Iran reports four tanker explosions near Hormuz, blamed on naval mines, with oil near 90. Mildly negative headlines offset the earlier rally in thin weekend trading, and searches showed no high-impact event due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.72 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 03:26 UTC
+- Status: equity=1143.28 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 04:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1135.84 USDT cash=698.16 long=9 short=18
-- Last run: 2026-12-26 03:26 UTC
+- Status: equity=1139.45 USDT cash=698.15 long=9 short=18
+- Last run: 2026-12-26 04:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
