@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T13:25:59.697405+00:00",
+  "generated_at": "2026-12-26T14:26:03.154435+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet, thin holiday weekend trading: BTC is flat near 49.4k over the last few hours, below its Christmas high above 50k. The Coinbase exploit of Dec 25 remains the main negative story, but prices have not reacted sharply. No newer market-moving headline and no high-impact event due within 2 hours was found.",
+  "summary": "Quiet, thin holiday weekend trading: BTC is flat near 49.4k over the last few hours, below its Christmas high of about 50.7k. The Dec 25 Coinbase exploit (about 80-86M USD of company funds, reported fixed) and Iran's Hormuz tanker claims are ongoing negatives without a sharp price reaction. No high-impact event found due within 2 hours; next are ETF trading Monday and Fed minutes on Dec 30.",
   "headlines": [
-    "Crypto market December 26, 2026: Bitcoin at 49,300 (CryptoTicker)",
-    "Bitcoin Price 48,900: Christmas Climb Above 50K Fades (FinanceFeeds)",
-    "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit (NewsAgent Data)",
-    "Bitcoin Christmas Rally Fades as Gold Heads for Worst Year Since 2013 (CoinAlertNews)"
+    "Crypto market December 26, 2026: Bitcoin at $49,300 (CryptoTicker)",
+    "Bitcoin Price $48,900: Christmas Climb Above $50K Fades (FinanceFeeds)",
+    "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds (The Hacker News)",
+    "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz (Middle East Monitor)"
   ]
 }
