@@ -340,3 +340,7 @@
 2026-12-26 09:26:06,368 INFO news: bias=0 event_risk=normal | Thin holiday weekend trading; BTC steady near 49.1k after fading from a Christmas high above 50k. Coinbase exploit of roughly 80-85M USD on Dec 25 and Iran's un
 2026-12-26 09:26:07,045 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 09:26:07,045 INFO equity=1142.29 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 10:26:16,555 INFO Starting bot in PAPER mode
+2026-12-26 10:26:22,535 INFO news: bias=0 event_risk=normal | Thin holiday weekend trading; BTC eased to about 48.9k from a Christmas high above 50k, with small hourly moves. The roughly 85M USD Coinbase exploit of Dec 25 
+2026-12-26 10:26:23,147 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 10:26:23,148 INFO equity=1142.82 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
