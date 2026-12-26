@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T08:26:03.619974+00:00",
+  "generated_at": "2026-12-26T09:25:57.832582+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Thin holiday weekend trading. BTC slipped from a 50.7k Christmas high to about 48.9k by 06:55 UTC with no clear news trigger. A roughly 85M USD Coinbase exploit on Dec 25 is patched and customer funds are reported safe; Hormuz mine strikes and US-Cuba tension persist. No high-impact event due within 2 hours (next: Fed minutes Dec 30).",
+  "summary": "Thin holiday weekend trading; BTC steady near 49.1k after fading from a Christmas high above 50k. Coinbase exploit of roughly 80-85M USD on Dec 25 and Iran's unconfirmed claim of seven tankers hitting mines near Hormuz are mild negatives, but crypto has not moved on them in recent hours. No high-impact event found within 2 hours.",
   "headlines": [
-    "Bitcoin price 48,900: Christmas climb above 50K fades (FinanceFeeds)",
-    "Coinbase suffers 85 million Christmas Day exploit, customer funds unaffected (CryptoSlate)",
-    "IRGC says tankers hit mines near Hormuz; US-Cuba tensions (Anadolu)"
+    "Bitcoin Price 48,900: Christmas Climb Above 50K Fades (FinanceFeeds)",
+    "Coinbase Suffers 80M Hack, BTC Retreats to 49,000 (KuCoin News)",
+    "Iran claims 7 oil tankers hit mines near Strait of Hormuz in 2 days; US disputes it (Zee News)"
   ]
 }
