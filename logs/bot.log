@@ -380,3 +380,7 @@
 2026-12-26 19:26:14,249 INFO news: bias=0 event_risk=normal | Quiet holiday Saturday: BTC is near 49.4k, inside a 49.2-49.7k range for the last 9 hours. The Coinbase corporate funds theft on Christmas Day ($80-86M) is a mi
 2026-12-26 19:26:14,888 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 19:26:14,888 INFO equity=1141.60 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 20:26:03,305 INFO Starting bot in PAPER mode
+2026-12-26 20:26:09,074 INFO news: bias=0 event_risk=normal | Quiet holiday Saturday: BTC is near 49.4k, inside a 49.2-49.75k range for the last 8 hours. The Coinbase corporate funds theft on Christmas Day (about $80M) is 
+2026-12-26 20:26:09,716 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 20:26:09,716 INFO equity=1141.77 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
