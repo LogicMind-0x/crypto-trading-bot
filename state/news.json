@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T23:25:49.030083+00:00",
+  "generated_at": "2026-12-26T00:25:56.322011+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "BTC briefly topped 50k on Christmas Day on returning ETF inflows and short covering, and is now flat just under it (about 49.9k), with ETH and SOL steady. Offsetting that, Iran claims more tankers hit mines near Hormuz, which the US disputes. Evidence is mixed in thin holiday trading, and searches showed no high-impact event due within 2 hours.",
+  "summary": "BTC is holding just under 50k (about 49.7k) after topping it on Christmas Day on returning ETF inflows and short covering. Offsetting that, Iran's IRGC claims two more tankers hit mines near Hormuz, which the US disputes, with oil near 90 dollars. Evidence is mixed in thin holiday trading, and searches showed no high-impact event due within 2 hours.",
   "headlines": [
-    "BTC retakes 50K on Christmas Day, wiping out 343M in bearish bets (Crypto Times, Dec 25)",
-    "Bitcoin price tests 50,000 after 9bn Christmas options expiry (FX Leaders, Dec 25)",
-    "US says Iran is lying about tankers hitting mines in Strait of Hormuz (The Defense Post, Dec 25)",
-    "Revolutionary Guards say two tankers hit mines near Hormuz (Iran International, Dec 25)"
+    "Bitcoin taps 50,200 as spot ETF inflows hit 281.7M (GazeWire)",
+    "Bitcoin price tests 50,000 after 9bn Christmas options expiry (FX Leaders)",
+    "Revolutionary Guards say two tankers hit mines near Hormuz (Iran International)",
+    "Scott Bessent disputes Iran claim of tankers hitting mines (Benzinga)"
   ]
 }
