@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 14:26 UTC
+# Bot report 2026-12-26 15:26 UTC
 
-- News: bias 0, event risk normal: Quiet, thin holiday weekend trading: BTC is flat near 49.4k over the last few hours, below its Christmas high of about 50.7k. The Dec 25 Coinbase exploit (about 80-86M USD of company funds, reported fixed) and Iran's Hormuz tanker claims are ongoing negatives without a sharp price reaction. No high-impact event found due within 2 hours; next are ETF trading Monday and Fed minutes on Dec 30.
+- News: bias 0, event risk normal: Quiet holiday Saturday: BTC is steady near 49.4k and has held a 49.2-49.4k range for about 6 hours, below its Christmas climb above 50k. Iran now says five tankers have caught fire after hitting mines near Hormuz, and the roughly 80M USD Coinbase hack is still in the news, but neither is moving crypto prices right now. No high-impact event was found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.78 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 14:26 UTC
+- Status: equity=1141.73 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1132.18 USDT cash=698.32 long=9 short=18
-- Last run: 2026-12-26 14:26 UTC
+- Status: equity=1131.96 USDT cash=698.34 long=9 short=18
+- Last run: 2026-12-26 15:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
