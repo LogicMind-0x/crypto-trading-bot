@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 21:26 UTC
+# Bot report 2026-12-26 22:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Saturday: BTC is near 49.3k, inside a 49.2-49.7k range for the last 8 hours. The Christmas Day Coinbase corporate funds exploit is a mild negative already absorbed by prices, and sentiment is in extreme fear. No high-impact event was found due within 2 hours; Fed minutes are due Wednesday.
+- News: bias 0, event risk normal: Quiet holiday Saturday night: BTC is near 49.2k, drifting inside a 49.1-49.7k range for the last 8 hours. The Christmas Day Coinbase exploit (about 80-86M USD) is a mild negative that prices have already absorbed. No high-impact event was found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.05 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 21:26 UTC
+- Status: equity=1142.26 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 22:25 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.16 USDT cash=698.36 long=9 short=18
-- Last run: 2026-12-26 21:26 UTC
+- Status: equity=1133.29 USDT cash=698.36 long=9 short=18
+- Last run: 2026-12-26 22:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
