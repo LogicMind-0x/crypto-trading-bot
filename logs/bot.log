@@ -368,3 +368,7 @@
 2026-12-26 16:26:06,853 INFO news: bias=0 event_risk=normal | Quiet holiday Saturday: BTC is near 49.3k and has stayed in roughly a 49.2-49.5k range for about 6 hours, after its Christmas climb above 50k faded. Iran says m
 2026-12-26 16:26:07,506 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 16:26:07,507 INFO equity=1141.91 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 17:26:00,266 INFO Starting bot in PAPER mode
+2026-12-26 17:26:06,314 INFO news: bias=0 event_risk=normal | Quiet holiday Saturday: BTC is near 49.4k and has held roughly 49.2-49.5k for about 7 hours. Iran says a third tanker caught fire after a mine strike east of Ho
+2026-12-26 17:26:06,976 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 17:26:06,977 INFO equity=1141.71 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
