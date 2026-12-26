@@ -304,3 +304,7 @@
 2026-12-26 00:26:05,291 INFO news: bias=0 event_risk=normal | BTC is holding just under 50k (about 49.7k) after topping it on Christmas Day on returning ETF inflows and short covering. Offsetting that, Iran's IRGC claims t
 2026-12-26 00:26:05,920 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 00:26:05,920 INFO equity=1140.76 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 01:26:05,563 INFO Starting bot in PAPER mode
+2026-12-26 01:26:11,911 INFO news: bias=0 event_risk=normal | BTC is hovering around 50k (about 50.0k) with ETH steady near 1,590, supported by Christmas Eve spot ETF inflows of 281.7M and short covering. Offsetting that, 
+2026-12-26 01:26:12,547 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 01:26:12,547 INFO equity=1140.12 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
