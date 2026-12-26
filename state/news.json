@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T18:25:51.242664+00:00",
+  "generated_at": "2026-12-26T19:26:05.788044+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet holiday Saturday: BTC is near 49.6k, up slightly in the last hour and inside a 48.6-49.7k range over about 9 hours. The $80M theft of Coinbase corporate funds (reported 25 Dec) and Iran's disputed tanker mine claims near Hormuz are negative but prices are holding, while recent ETF inflows are supportive. No high-impact event was found due within 2 hours.",
+  "summary": "Quiet holiday Saturday: BTC is near 49.4k, inside a 49.2-49.7k range for the last 9 hours. The Coinbase corporate funds theft on Christmas Day ($80-86M) is a mild negative that prices have absorbed. No high-impact event was found due within 2 hours.",
   "headlines": [
-    "Coinbase exploited for $80 million (CoinDesk)",
-    "Coinbase confirms corporate cash stolen via bug (Cryptonews)",
-    "Iran says third tanker on fire after mine strike east of Hormuz (Investing.com)",
+    "Coinbase loses $86 million to Christmas Day hack: onchain data (The Block)",
+    "Coinbase confirms Christmas Day exploit after $80 million in withdrawals (BleepingComputer)",
+    "Bitcoin Price $48,900: Christmas Climb Above $50K Fades (FinanceFeeds)",
     "Crypto market December 26, 2026: Bitcoin at $49,300 (CryptoTicker)"
   ]
 }

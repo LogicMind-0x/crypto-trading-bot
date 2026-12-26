@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 18:26 UTC
+# Bot report 2026-12-26 19:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Saturday: BTC is near 49.6k, up slightly in the last hour and inside a 48.6-49.7k range over about 9 hours. The $80M theft of Coinbase corporate funds (reported 25 Dec) and Iran's disputed tanker mine claims near Hormuz are negative but prices are holding, while recent ETF inflows are supportive. No high-impact event was found due within 2 hours.
+- News: bias 0, event risk normal: Quiet holiday Saturday: BTC is near 49.4k, inside a 49.2-49.7k range for the last 9 hours. The Coinbase corporate funds theft on Christmas Day ($80-86M) is a mild negative that prices have absorbed. No high-impact event was found due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.29 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 18:26 UTC
+- Status: equity=1141.60 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 19:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.28 USDT cash=698.36 long=9 short=18
-- Last run: 2026-12-26 18:26 UTC
+- Status: equity=1134.13 USDT cash=698.36 long=9 short=18
+- Last run: 2026-12-26 19:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
