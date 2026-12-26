@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 06:26 UTC
+# Bot report 2026-12-26 07:26 UTC
 
-- News: bias 0, event risk normal: Mixed news in thin holiday weekend trading. BTC briefly reclaimed 50k over Christmas on reported ETF inflows and slipped back to the 49,000s, with small long liquidations. Against that, Iran's IRGC says more tankers hit mines near Hormuz and Coinbase reported an 84.6M USD theft with user funds unaffected; no high-impact event was found due within 2 hours.
+- News: bias 0, event risk normal: Mixed news in thin holiday weekend trading. BTC neared or briefly passed 50k over Christmas on dip buying and a short squeeze and ended Dec 25 at about 49,865. Against that, Iran continues to claim tanker mine strikes near Hormuz. No clearly new market-moving item from the last few hours and no high-impact event due within 2 hours were found.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.86 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 06:26 UTC
+- Status: equity=1142.74 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 07:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1137.93 USDT cash=698.18 long=9 short=18
-- Last run: 2026-12-26 06:26 UTC
+- Status: equity=1136.97 USDT cash=698.20 long=9 short=18
+- Last run: 2026-12-26 07:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
