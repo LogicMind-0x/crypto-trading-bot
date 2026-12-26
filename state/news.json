@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T02:25:55.501428+00:00",
+  "generated_at": "2026-12-26T03:26:05.087444+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Bitcoin reclaimed 50k on Christmas Day, helped by ETF inflows, then reportedly slipped back to the 49,000s, with Glassnode cautioning the bottom is not in. Iran reports tanker explosions near Hormuz and blames mines, which the US rejects, while oil is holding steady. Signals are mixed in thin holiday trading and searches showed no high-impact event due within 2 hours (Saturday).",
+  "summary": "BTC topped 50k on Christmas Day on ETF inflows and short covering, then slipped back just under it. Coinbase lost corporate cash (on-chain estimates 80-86M, unconfirmed) to a deposit bug on Dec 25; it says the bug is patched and customer funds are unaffected. Iran's IRGC claims more tanker explosions near Hormuz. Evidence is mixed in thin weekend trading, and searches showed no high-impact event due within 2 hours.",
   "headlines": [
-    "Bitcoin Price Hits 50,000 on Christmas Day as Buyers Extend Santa Rally (Cointelegraph)",
-    "Bitcoin reclaims 50,000 but warning signs persist; Glassnode says not yet bottom (Digital Today)",
-    "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines (Business Standard)",
-    "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus (Energy Connects)"
+    "Bitcoin tops 50,000 on Christmas Day, then slips back below it (mlq.ai)",
+    "Crypto liquidations hit 375M, about 69% shorts (NewsBTC)",
+    "Coinbase deposit bug drains corporate cash, theft estimated at 85.6M (Cryptopolitan)",
+    "IRGC claims two more oil tankers explode west of Strait of Hormuz (ANI)"
   ]
 }

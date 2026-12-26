@@ -312,3 +312,7 @@
 2026-12-26 02:26:03,519 INFO news: bias=0 event_risk=normal | Bitcoin reclaimed 50k on Christmas Day, helped by ETF inflows, then reportedly slipped back to the 49,000s, with Glassnode cautioning the bottom is not in. Iran
 2026-12-26 02:26:04,187 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 02:26:04,187 INFO equity=1140.18 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 03:26:07,485 INFO Starting bot in PAPER mode
+2026-12-26 03:26:13,126 INFO news: bias=0 event_risk=normal | BTC topped 50k on Christmas Day on ETF inflows and short covering, then slipped back just under it. Coinbase lost corporate cash (on-chain estimates 80-86M, unc
+2026-12-26 03:26:13,993 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 03:26:13,994 INFO equity=1141.72 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
