@@ -308,3 +308,7 @@
 2026-12-26 01:26:11,911 INFO news: bias=0 event_risk=normal | BTC is hovering around 50k (about 50.0k) with ETH steady near 1,590, supported by Christmas Eve spot ETF inflows of 281.7M and short covering. Offsetting that, 
 2026-12-26 01:26:12,547 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 01:26:12,547 INFO equity=1140.12 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 02:25:57,806 INFO Starting bot in PAPER mode
+2026-12-26 02:26:03,519 INFO news: bias=0 event_risk=normal | Bitcoin reclaimed 50k on Christmas Day, helped by ETF inflows, then reportedly slipped back to the 49,000s, with Glassnode cautioning the bottom is not in. Iran
+2026-12-26 02:26:04,187 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 02:26:04,187 INFO equity=1140.18 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

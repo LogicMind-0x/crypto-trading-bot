@@ -1,10 +1,10 @@
-# Bot report 2026-12-26 01:26 UTC
+# Bot report 2026-12-26 02:26 UTC
 
-- News: bias 0, event risk normal: BTC is hovering around 50k (about 50.0k) with ETH steady near 1,590, supported by Christmas Eve spot ETF inflows of 281.7M and short covering. Offsetting that, Iran's IRGC claims two more tankers hit mines near Hormuz, which the US disputes. Evidence is mixed in thin holiday trading, and searches showed no high-impact event due within 2 hours.
+- News: bias 0, event risk normal: Bitcoin reclaimed 50k on Christmas Day, helped by ETF inflows, then reportedly slipped back to the 49,000s, with Glassnode cautioning the bottom is not in. Iran reports tanker explosions near Hormuz and blames mines, which the US rejects, while oil is holding steady. Signals are mixed in thin holiday trading and searches showed no high-impact event due within 2 hours (Saturday).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.12 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-26 01:26 UTC
+- Status: equity=1140.18 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-26 02:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.31 USDT cash=698.12 long=9 short=18
-- Last run: 2026-12-26 01:26 UTC
+- Status: equity=1133.37 USDT cash=698.14 long=9 short=18
+- Last run: 2026-12-26 02:26 UTC
 - Halted: False 
 - Closed trades: 13, wins 5, total P&L -8.17 USDT
 
