@@ -348,3 +348,7 @@
 2026-12-26 11:25:58,648 INFO news: bias=0 event_risk=normal | Mixed, thin holiday weekend trading: BTC is around 49.3k, slightly up over the last few hours but below its Christmas high above 50k. The roughly 80-85M USD Coi
 2026-12-26 11:25:59,275 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 11:25:59,276 INFO equity=1142.01 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-26 12:25:51,970 INFO Starting bot in PAPER mode
+2026-12-26 12:25:57,546 INFO news: bias=0 event_risk=normal | Mixed, thin holiday weekend trading: BTC is flat near 49.3k over the last few hours, below its Christmas high above 50k. The roughly 80-86M USD Coinbase exploit
+2026-12-26 12:25:58,195 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
+2026-12-26 12:25:58,195 INFO equity=1142.15 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

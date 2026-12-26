@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T11:25:50.220004+00:00",
+  "generated_at": "2026-12-26T12:25:49.079297+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, thin holiday weekend trading: BTC is around 49.3k, slightly up over the last few hours but below its Christmas high above 50k. The roughly 80-85M USD Coinbase exploit of Dec 25 and returning ETF inflows pull in opposite directions. Iran claims more tankers hit mines near Hormuz, which the US Treasury Secretary calls false; crypto has not reacted sharply. No high-impact event found due within 2 hours.",
+  "summary": "Mixed, thin holiday weekend trading: BTC is flat near 49.3k over the last few hours, below its Christmas high above 50k. The roughly 80-86M USD Coinbase exploit of Dec 25 and Iran's claims of more tankers hitting mines near Hormuz (disputed by the US) weigh on sentiment, but crypto has not reacted sharply. No high-impact event found due within 2 hours.",
   "headlines": [
+    "Crypto market December 26, 2026: Bitcoin at 49,300 (CryptoTicker)",
+    "Coinbase Confirms Christmas Day Exploit, Estimated 85.6M USD Stolen (GBHackers)",
     "Bitcoin Price 48,900: Christmas Climb Above 50K Fades (FinanceFeeds)",
-    "Coinbase Suffers 80M USD Hack, BTC Retreats to 49,000 (KuCoin News)",
-    "Bitcoin's brief run above 50,000 fades as ETF flows and Coinbase disclosure pull in opposite directions (ad-hoc-news)",
-    "Iran says four more tankers hit mines in Hormuz on Dec 25; US Treasury Secretary calls claims false (GSM Global News)"
+    "Iran claims new tanker mine blasts in Hormuz; US calls it a lie as oil heads into Monday near 91 USD (StockCircle)"
   ]
 }
