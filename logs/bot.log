@@ -428,3 +428,7 @@
 2026-12-27 07:26:19,187 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday with no fresh shock found. BTC is about 49.5k (up ~1% in 24h) and stuck below 50k: January Fed rate-hike expectations and a stronger dollar
 2026-12-27 07:26:19,821 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
 2026-12-27 07:26:19,822 INFO equity=1141.45 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 08:26:01,657 INFO Starting bot in PAPER mode
+2026-12-27 08:26:08,024 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday; no fresh shock found in searches. BTC was about 49.2k in Asian trading, below 50k: January Fed hike expectations and a firmer dollar weigh
+2026-12-27 08:26:08,652 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 08:26:08,653 INFO equity=1140.78 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

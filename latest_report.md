@@ -1,10 +1,10 @@
-# Bot report 2026-12-27 07:26 UTC
+# Bot report 2026-12-27 08:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Sunday with no fresh shock found. BTC is about 49.5k (up ~1% in 24h) and stuck below 50k: January Fed rate-hike expectations and a stronger dollar weigh, while Dec 24 spot ETF inflows of 281.7M USD offset. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.
+- News: bias 0, event risk normal: Quiet holiday Sunday; no fresh shock found in searches. BTC was about 49.2k in Asian trading, below 50k: January Fed hike expectations and a firmer dollar weigh, while Dec 24 spot ETF inflows of 281.7M USD offset. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.45 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-27 07:26 UTC
+- Status: equity=1140.78 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-27 08:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1131.60 USDT cash=690.65 long=9 short=17
-- Last run: 2026-12-27 07:26 UTC
+- Status: equity=1129.83 USDT cash=690.66 long=9 short=17
+- Last run: 2026-12-27 08:26 UTC
 - Halted: False 
 - Closed trades: 18, wins 6, total P&L -10.16 USDT
 
