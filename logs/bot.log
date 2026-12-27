@@ -436,3 +436,7 @@
 2026-12-27 09:26:19,659 INFO news: bias=0 event_risk=normal | Mixed. Middle East conflict is escalating (tankers hitting mines near Hormuz, Israel killed Hezbollah's military chief, Iraq on high alert), a real tail risk, b
 2026-12-27 09:26:20,310 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
 2026-12-27 09:26:20,311 INFO equity=1140.47 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 10:25:57,854 INFO Starting bot in PAPER mode
+2026-12-27 10:26:05,099 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday; searches found no fresh shock in the last few hours. BTC futures are near 49.8k, up about 1% over 8 hours but still below 50k. Middle East
+2026-12-27 10:26:06,024 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 10:26:06,024 INFO equity=1140.88 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
