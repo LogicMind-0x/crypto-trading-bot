@@ -480,3 +480,7 @@
 2026-12-27 20:26:13,922 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday with mixed signals. BTC futures hold near 50,150 (+1.6% in 24h) with no clear new catalyst; Iran's unconfirmed claim of four tankers hittin
 2026-12-27 20:26:14,600 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
 2026-12-27 20:26:14,601 INFO equity=1139.88 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 21:26:02,275 INFO Starting bot in PAPER mode
+2026-12-27 21:26:09,520 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday. BTC futures slipped to about 49,450 from about 50,150 an hour ago, still inside the 24h range, with no clear catalyst found. Iran's claim 
+2026-12-27 21:26:10,220 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 21:26:10,221 INFO equity=1141.54 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
