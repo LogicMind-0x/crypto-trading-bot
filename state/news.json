@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T02:26:05.006010+00:00",
+  "generated_at": "2026-12-27T03:27:01.006243+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet holiday weekend: BTC is near 49.2k, inside a 48.9-49.7k range for the last 10 hours. The Christmas Day Coinbase exploit (about 80M USD, customer funds reported untouched) and extreme-fear sentiment are mild negatives that prices have held through. No high-impact event was found due within 2 hours.",
+  "summary": "Quiet holiday weekend: BTC was near 49.3k late on Dec 26, back under 50k after the Christmas peak. The Coinbase exploit (now put at about 86M USD, company funds only) and a hawkish Fed are mild negatives, offset by 281.7M USD of spot BTC ETF inflows on Dec 24. No high-impact event found within 2 hours; Fed minutes are due Wednesday.",
   "headlines": [
-    "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals (BleepingComputer)",
-    "Bitcoin slips in weekend trading as Christmas rebound stalls (KuCoin)",
-    "BTC Slips Back to $49,000 as Extreme Fear Outlasts the Christmas Rally (BBN Times)"
+    "Christmas heist: Hackers exploit Coinbase bug to drain $86 million, firm says customer funds safe (BusinessToday)",
+    "Weekend Crypto: Bitcoin Slips Back Under 50,000 After Christmas Peak (Global View)",
+    "Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 (Yahoo Finance)"
   ]
 }
