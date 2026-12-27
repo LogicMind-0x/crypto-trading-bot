@@ -1,10 +1,10 @@
-# Bot report 2026-12-27 12:26 UTC
+# Bot report 2026-12-27 13:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Sunday with mixed news. BTC is about 49.8k, up roughly 1% over 8 hours after briefly touching 50.2k. Iran's Hormuz tanker-mine claim is unverified and Coinbase says its patched bug hit only its own cash, so neither is a clear signal; no high-impact event found due within 2 hours.
+- News: bias 0, event risk normal: Quiet holiday Sunday with mixed signals. BTC is about 49.9k, up roughly 1.4% over 8 hours but still failing to hold above 50k. Iran's claim that four tankers hit mines near Hormuz remains a tail risk without a visible crypto reaction; searches found no high-impact event due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.02 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-27 12:26 UTC
+- Status: equity=1140.67 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-27 13:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.43 USDT cash=690.67 long=9 short=17
-- Last run: 2026-12-27 12:26 UTC
+- Status: equity=1128.38 USDT cash=690.68 long=9 short=17
+- Last run: 2026-12-27 13:26 UTC
 - Halted: False 
 - Closed trades: 18, wins 6, total P&L -10.16 USDT
 
