@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T08:25:59.668342+00:00",
+  "generated_at": "2026-12-27T09:26:10.141945+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet holiday Sunday; no fresh shock found in searches. BTC was about 49.2k in Asian trading, below 50k: January Fed hike expectations and a firmer dollar weigh, while Dec 24 spot ETF inflows of 281.7M USD offset. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.",
+  "summary": "Mixed. Middle East conflict is escalating (tankers hitting mines near Hormuz, Israel killed Hezbollah's military chief, Iraq on high alert), a real tail risk, but BTC has not reacted and edged up to about 49.9k. Dec 24 spot ETF inflows of 281.7M USD offset extreme fear. No scheduled high-impact event found due within 2 hours; US markets reopen Monday and Fed minutes are due Wednesday.",
   "headlines": [
-    "Bitcoin traded near 49,000 on Sunday; January Fed hike expectations support dollar (Archyde, Dec 27 06:29 UTC)",
-    "US spot BTC ETFs took in 281.7M USD on Dec 24, only 7.6M net for Dec 21-24 (Archyde)",
-    "BTC futures liquidations topped 100M USD in 24h on Saturday, mostly longs; Fear and Greed at 15 (World Today News)",
-    "Week ahead: Fed minutes due Wednesday (Trading Economics)"
+    "Iran says four oil tankers hit mines near Strait of Hormuz since Friday (The Nation, Dec 27)",
+    "Israel kills Hezbollah's military chief; Iran vows revenge, Baghdad on full alert (The Levant Files, Dec 27)",
+    "US spot BTC ETFs took in 281.7M USD on Dec 24, strongest day since Dec 8 (agentic-blog crypto briefing)",
+    "Coinbase Christmas Day exploit hit corporate funds, not customers; 80-86M USD outflow figure unconfirmed (agentic-blog crypto briefing)"
   ]
 }
