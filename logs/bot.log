@@ -396,3 +396,7 @@
 2026-12-26 23:26:07,705 INFO news: bias=0 event_risk=normal | Quiet holiday Saturday night: BTC is near 49.2k, inside a 48.9-49.7k range for the last 8 hours. The Christmas Day Coinbase exploit (about 80M USD of corporate 
 2026-12-26 23:26:08,376 INFO targets for 2026-12-25: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.6%', 'SOL/USDT': '-3.5%'}
 2026-12-26 23:26:08,376 INFO equity=1142.02 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 00:26:16,215 INFO Starting bot in PAPER mode
+2026-12-27 00:26:22,240 INFO news: bias=0 event_risk=normal | Quiet holiday weekend: BTC is near 49.4k, inside a 49.0-49.7k range for the last 9 hours. The Christmas Day Coinbase exploit (about 80M USD) and extreme-fear se
+2026-12-27 00:26:22,908 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 00:26:22,908 INFO equity=1141.75 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
