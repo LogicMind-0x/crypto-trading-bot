@@ -1,10 +1,10 @@
-# Bot report 2026-12-27 19:26 UTC
+# Bot report 2026-12-27 20:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Sunday with mixed signals. BTC futures are holding just above 50k (about 50,250, +1.6% in 24h) with no clear fresh catalyst, while Iran's claims of more tanker hits remain a risk when oil reopens. No high-impact event found due within 2 hours; Fed minutes are Dec 30.
+- News: bias 0, event risk normal: Quiet holiday Sunday with mixed signals. BTC futures hold near 50,150 (+1.6% in 24h) with no clear new catalyst; Iran's unconfirmed claim of four tankers hitting mines near Hormuz is a risk when oil reopens later tonight. No high-impact event found due within 2 hours; Fed minutes are Dec 30.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1139.46 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-27 19:26 UTC
+- Status: equity=1139.88 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-27 20:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1127.02 USDT cash=690.70 long=9 short=17
-- Last run: 2026-12-27 19:26 UTC
+- Status: equity=1127.30 USDT cash=690.70 long=9 short=17
+- Last run: 2026-12-27 20:26 UTC
 - Halted: False 
 - Closed trades: 18, wins 6, total P&L -10.16 USDT
 
