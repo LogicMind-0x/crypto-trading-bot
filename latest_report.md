@@ -1,10 +1,10 @@
-# Bot report 2026-12-27 22:26 UTC
+# Bot report 2026-12-27 23:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Sunday. BTC futures are about 49,600, little changed from an hour ago and inside the 24h range. Iran's claim that four tankers hit mines near Hormuz is unconfirmed by others and could move oil when it reopens tonight; no high-impact data found due within 2 hours, Fed minutes are Dec 30.
+- News: bias 0, event risk normal: BTC futures slipped about 1% this hour to about 49,085, near the 24h low, with no confirmed catalyst. Iran's claims of tankers hitting mines near Hormuz remain disputed; no oil reaction after the reopen was found. No high-impact event found due within 2 hours; Fed minutes are Dec 30.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.30 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-27 22:26 UTC
+- Status: equity=1142.67 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-27 23:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1128.20 USDT cash=690.70 long=9 short=17
-- Last run: 2026-12-27 22:26 UTC
+- Status: equity=1131.17 USDT cash=690.70 long=9 short=17
+- Last run: 2026-12-27 23:26 UTC
 - Halted: False 
 - Closed trades: 18, wins 6, total P&L -10.16 USDT
 

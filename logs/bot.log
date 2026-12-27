@@ -488,3 +488,7 @@
 2026-12-27 22:26:20,401 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday. BTC futures are about 49,600, little changed from an hour ago and inside the 24h range. Iran's claim that four tankers hit mines near Horm
 2026-12-27 22:26:21,031 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
 2026-12-27 22:26:21,031 INFO equity=1141.30 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 23:26:03,443 INFO Starting bot in PAPER mode
+2026-12-27 23:26:10,040 INFO news: bias=0 event_risk=normal | BTC futures slipped about 1% this hour to about 49,085, near the 24h low, with no confirmed catalyst. Iran's claims of tankers hitting mines near Hormuz remain 
+2026-12-27 23:26:10,751 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 23:26:10,752 INFO equity=1142.67 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
