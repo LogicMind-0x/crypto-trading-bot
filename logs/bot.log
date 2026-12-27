@@ -464,3 +464,7 @@
 2026-12-27 16:26:14,104 INFO news: bias=0 event_risk=normal | Quiet holiday Sunday, mixed signals. BTC is about 49.9k, up about 1% in 24h and holding just under 50k. Iran's claim that four tankers hit mines near Hormuz is 
 2026-12-27 16:26:14,775 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
 2026-12-27 16:26:14,776 INFO equity=1140.49 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-27 17:26:13,084 INFO Starting bot in PAPER mode
+2026-12-27 17:26:19,802 INFO news: bias=0 event_risk=normal | Quiet, thin holiday Sunday: BTC near 49.8k, up about 7% on the week but repeatedly stalling at 50k. The Dec 24 ETF inflow is offset by hot PCE, hawkish Fed pric
+2026-12-27 17:26:20,485 INFO targets for 2026-12-26: {'BTC/USDT': '-3.5%', 'ETH/USDT': '-3.7%', 'SOL/USDT': '-3.6%'}
+2026-12-27 17:26:20,486 INFO equity=1140.52 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
