@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T13:26:00.206300+00:00",
+  "generated_at": "2026-12-27T14:26:21.416663+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Quiet holiday Sunday with mixed signals. BTC is about 49.9k, up roughly 1.4% over 8 hours but still failing to hold above 50k. Iran's claim that four tankers hit mines near Hormuz remains a tail risk without a visible crypto reaction; searches found no high-impact event due within 2 hours.",
+  "summary": "Quiet holiday Sunday, mixed signals. BTC is about 49.7k, still below 50k after an intraday high near 50.2k. Iran's unconfirmed claim that four tankers hit mines near Hormuz is a tail risk, offset by a 281.7M USD spot BTC ETF inflow on Dec 24; no high-impact event found due within 2 hours (next: Fed minutes on Dec 30).",
   "headlines": [
-    "BTC spot about 49.9k at 13:25 UTC (Bitget)",
-    "Iran says 4 'violating' oil tankers explode after hitting mines in Hormuz Strait (Xinhua, Dec 27)",
-    "Iran Says Tankers Hit Mines in Hormuz. No One Else Confirms (Altcoin Buzz)"
+    "Iran claims four tankers hit mines in Hormuz, unconfirmed (Company Chronicle, Dec 27)",
+    "Bitcoin at 49,814 USD, up 7% in a week as ETFs netted 7.6M USD (Company Chronicle, Dec 27)",
+    "US Treasury finalizes state oversight standards for payment stablecoins (Company Chronicle, Dec 27)"
   ]
 }
