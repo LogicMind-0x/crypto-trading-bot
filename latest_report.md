@@ -1,10 +1,10 @@
-# Bot report 2026-12-27 14:26 UTC
+# Bot report 2026-12-27 15:26 UTC
 
-- News: bias 0, event risk normal: Quiet holiday Sunday, mixed signals. BTC is about 49.7k, still below 50k after an intraday high near 50.2k. Iran's unconfirmed claim that four tankers hit mines near Hormuz is a tail risk, offset by a 281.7M USD spot BTC ETF inflow on Dec 24; no high-impact event found due within 2 hours (next: Fed minutes on Dec 30).
+- News: bias 0, event risk normal: Quiet holiday Sunday, mixed signals. BTC is about 49.9k, up about 1% in 24h and still under 50k. Iran's unconfirmed claim that four tankers hit mines near Hormuz is a tail risk with little crypto reaction so far; no high-impact event found due within 2 hours (next: Fed minutes on Dec 30).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.05 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-27 14:26 UTC
+- Status: equity=1140.61 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-27 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1127.14 USDT cash=690.69 long=9 short=17
-- Last run: 2026-12-27 14:26 UTC
+- Status: equity=1129.03 USDT cash=690.69 long=9 short=17
+- Last run: 2026-12-27 15:26 UTC
 - Halted: False 
 - Closed trades: 18, wins 6, total P&L -10.16 USDT
 
