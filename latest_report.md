@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 14:26 UTC
+# Bot report 2026-12-28 15:26 UTC
 
-- News: bias 0, event risk normal: Mixed, leaning cautious. The US strike on Cuba is about seven hours old; as of about 13:10 UTC no Cuban retaliation or further US strikes were reported and Cuba said it wants to avoid escalation. BTC was about 48,580 at 13:21 UTC, down 2% on the day but above its 47,644 low, with US futures down 0.4-0.9%. Mt. Gox-linked wallets moved about 34,358 BTC; no sale is reported. Fed minutes are Wednesday.
+- News: bias 0, event risk normal: Mixed, leaning cautious. The US strike on Havana is hours old; reports up to about 14:40 UTC show no Cuban retaliation, and Trump said no more strikes are currently planned. US stocks opened modestly lower (Nasdaq about -0.6% to -1.2%) on China chip curbs and Cuba, while BTC recovered to about 48,600 from a 47,646 low. Mt. Gox-linked wallets moved 34,358 BTC with no confirmed sale; Fed minutes are Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.44 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 14:26 UTC
+- Status: equity=1144.04 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1138.01 USDT cash=669.70 long=10 short=16
-- Last run: 2026-12-28 14:26 UTC
+- Status: equity=1137.03 USDT cash=669.70 long=10 short=16
+- Last run: 2026-12-28 15:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
