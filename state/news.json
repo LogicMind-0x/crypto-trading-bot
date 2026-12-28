@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T19:26:23.232129+00:00",
+  "generated_at": "2026-12-28T20:25:55.841141+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, leaning cautious. The US strike on Cuba and China chip curbs pulled US stocks and BTC lower earlier today, and Cuba says it will respond forcefully to any further attacks, but no actual retaliation was found. BTC has been flat around 48,400-48,700 for the last few hours (Bitget), so the shock looks largely absorbed. Fed minutes are due Wednesday and no high-impact release was found for the next 2 hours.",
+  "summary": "Mixed. The US strike on Cuba and China chip curbs pushed US stocks modestly lower today (S&P 500 about -0.4%, Nasdaq about -0.7% in intraday reports), and BTC fell to about 47,650 this morning but has since recovered to about 48,760 (Bitget). No fresh escalation was found in this check, and no high-impact release was found for the next 2 hours; Fed minutes are due Wednesday.",
   "headlines": [
-    "Cuba warns U.S. it will respond forcefully to further attacks (CBS News)",
-    "Donald Trump bombed Cuba, Bitcoin and gold both fell (Yahoo Finance, Dec 28)",
-    "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba (Bloomberg via swissinfo, Dec 28)",
+    "Stock market today: S&P 500, Nasdaq slip following US strike on Cuba (Yahoo Finance, Dec 28)",
+    "Stocks slip as Trump won't block China chip curbs, U.S. strikes Cuba (Quartz, Dec 28)",
+    "Bitcoin Price Slides To $47,646 After Cuba Strike (Bitcoin Magazine)",
     "Week Ahead - Dec 28th: Fed minutes Wednesday (Trading Economics)"
   ]
 }
