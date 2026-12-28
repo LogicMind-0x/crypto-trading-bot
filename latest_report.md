@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 03:26 UTC
+# Bot report 2026-12-28 04:26 UTC
 
-- News: bias 0, event risk normal: BTC futures slid further to about 48,550 (low 48,401), roughly 3.5% below 50.3k seen at 20:00 UTC Sunday, in thin holiday trade with no confirmed fresh catalyst found. The Coinbase Christmas Day hack (reported at about 80-86M USD of corporate cash, customer funds reported safe) is a lingering negative but over two days old. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.
+- News: bias 0, event risk normal: BTC futures slipped to about 48,300 (24h low 48,216), down about 2% over 24h, alongside a mild risk-off tone: Asian stocks are lower and Nasdaq futures are down 0.7% on US chip curbs on China, with the dollar near a 21-month high. The moves are modest and no crypto-specific catalyst was found, so bias stays neutral. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.46 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 03:26 UTC
+- Status: equity=1143.96 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 04:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1132.77 USDT cash=669.68 long=10 short=16
-- Last run: 2026-12-28 03:26 UTC
+- Status: equity=1133.27 USDT cash=669.68 long=10 short=16
+- Last run: 2026-12-28 04:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
