@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-28T05:26:10.106873+00:00",
+  "generated_at": "2026-12-28T06:26:10.387052+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "BTC is steady near 48,350 after sliding about 2% on the day in a mild risk-off move: Trump will let a bill tightening AI chip limits on China become law, and Asian stocks fell. The drop is modest and has paused, with no new crypto-specific shock in the last 6 hours, so bias stays neutral. No high-impact event found due within 2 hours.",
+  "summary": "BTC is steady near 48,400, about 3.5% below last evening's 50,200, after a mild risk-off move on US chip curbs for China and weaker Asian tech stocks. Selling has paused since 04:00 UTC and Dec 24 ETF inflows were positive, so the evidence is mixed and bias stays neutral. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.",
   "headlines": [
-    "Bitcoin slips under 48,500 as Trump clears way for China chip curbs (CoinDesk, Dec 28 04:04 UTC)",
-    "MSCI Asia-Pacific -0.5%, Kospi -1% on chip selloff (CoinDesk)",
-    "US spot BTC ETFs +7.4M USD last week after -902M the week before (KuCoin daily report)",
-    "Coinbase lost about 86M USD in Christmas Day exploit; patched, customer funds reported unaffected (KuCoin daily report)"
+    "Bitcoin slips below 48,500 as China chip curbs weigh on risk appetite (Investing.com)",
+    "Kospi down over 1%, Hang Seng -1.2%, Nasdaq 100 futures -0.7% on US chip bill (Yahoo Finance)",
+    "Spot BTC ETFs took in 281.7M USD on Dec 24, but about 1.7B net outflow Dec 1-24 (Investing.com)",
+    "Coinbase says Christmas Day exploit took a small amount of corporate cash, customer funds unaffected (Investing.com)",
+    "Fed minutes due Wednesday Dec 30 (Trading Economics)"
   ]
 }
