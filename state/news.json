@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T12:26:14.062735+00:00",
-  "bias": -1,
+  "generated_at": "2026-12-28T13:26:16.767948+00:00",
+  "bias": 0,
   "event_risk": "normal",
-  "summary": "The US strike on Havana is about five hours old. No Cuban retaliation or further strikes were found in reports up to 11:52 UTC; Washington says none are planned and Trump says Cuba wants to negotiate, though Cuba's response is still open. The initial shock has settled (oil spike faded) but risk appetite is weak: BTC about 48,150, down about 3% in 24h, S&P futures down 0.5%, Nasdaq 100 futures down almost 1%, dollar near a 21-month high. Only second-tier US data is due at 13:30 UTC.",
+  "summary": "Mixed. The US strike on Havana is about six hours old; as of 12:31 UTC no Cuban retaliation or further US strikes were reported, and Diaz-Canel said Cuba will do everything possible to avoid escalation while reserving the right to respond. BTC has recovered to about 48,540 from 47,976 earlier today, against still-weak US futures and a dollar near a 21-month high. Only second-tier US data (advance goods trade) is due around 13:30 UTC; Fed minutes are Wednesday.",
   "headlines": [
+    "Cuba wants to avoid escalation, Diaz-Canel says; no retaliation reported (ABC News live, Dec 28)",
     "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment (The National, Dec 28)",
-    "Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba (CCN via Yahoo Finance, Dec 28)",
-    "Cuba calls Havana strike a violation of international law as oil gains fade (Unbiased Headlines, Dec 28)",
-    "US goods trade balance and retail inventories due Monday (PrimeXBT)"
+    "Bitcoin Falls Below 48K After Trump Announces US Strike on Cuba (Yahoo Finance, Dec 28)",
+    "Week ahead: Fed minutes due Wednesday (Trading Economics)"
   ]
 }

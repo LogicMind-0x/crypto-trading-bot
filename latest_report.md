@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 12:26 UTC
+# Bot report 2026-12-28 13:26 UTC
 
-- News: bias -1, event risk normal: The US strike on Havana is about five hours old. No Cuban retaliation or further strikes were found in reports up to 11:52 UTC; Washington says none are planned and Trump says Cuba wants to negotiate, though Cuba's response is still open. The initial shock has settled (oil spike faded) but risk appetite is weak: BTC about 48,150, down about 3% in 24h, S&P futures down 0.5%, Nasdaq 100 futures down almost 1%, dollar near a 21-month high. Only second-tier US data is due at 13:30 UTC.
+- News: bias 0, event risk normal: Mixed. The US strike on Havana is about six hours old; as of 12:31 UTC no Cuban retaliation or further US strikes were reported, and Diaz-Canel said Cuba will do everything possible to avoid escalation while reserving the right to respond. BTC has recovered to about 48,540 from 47,976 earlier today, against still-weak US futures and a dollar near a 21-month high. Only second-tier US data (advance goods trade) is due around 13:30 UTC; Fed minutes are Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.99 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 12:26 UTC
+- Status: equity=1144.18 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 13:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1138.66 USDT cash=669.69 long=10 short=16
-- Last run: 2026-12-28 12:26 UTC
+- Status: equity=1136.61 USDT cash=669.70 long=10 short=16
+- Last run: 2026-12-28 13:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
