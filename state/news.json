@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T02:26:19.501074+00:00",
+  "generated_at": "2026-12-28T03:26:08.761301+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "BTC futures drifted down to about 48,650, a new 24h low and about 3.5% under Sunday's 50.4k high, in thin holiday trade with no confirmed fresh catalyst found. Tanker mine reports near Hormuz and US-Cuba tension are background risks without a clear crypto link. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.",
+  "summary": "BTC futures slid further to about 48,550 (low 48,401), roughly 3.5% below 50.3k seen at 20:00 UTC Sunday, in thin holiday trade with no confirmed fresh catalyst found. The Coinbase Christmas Day hack (reported at about 80-86M USD of corporate cash, customer funds reported safe) is a lingering negative but over two days old. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.",
   "headlines": [
-    "BTC futures about 48,650 and ETH about 1,563 at 02:26 UTC (Bitget)",
-    "Cuba strike would not spike oil, Hormuz mines already have (The Currency Analytics, Dec 27)",
+    "BTC futures about 48,550 and ETH about 1,560 at 03:25 UTC (Bitget)",
+    "Coinbase confirms exploit amid 80M USD withdrawal reports, user funds safe (Cointelegraph)",
     "FOMC minutes due Dec 30; UK, Canada, Australia, NZ on holiday Monday (Newsquawk)"
   ]
 }

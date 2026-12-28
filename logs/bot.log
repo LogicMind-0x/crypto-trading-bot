@@ -504,3 +504,7 @@
 2026-12-28 02:26:26,936 INFO news: bias=0 event_risk=normal | BTC futures drifted down to about 48,650, a new 24h low and about 3.5% under Sunday's 50.4k high, in thin holiday trade with no confirmed fresh catalyst found. 
 2026-12-28 02:26:27,569 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
 2026-12-28 02:26:27,570 INFO equity=1143.24 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-28 03:26:11,331 INFO Starting bot in PAPER mode
+2026-12-28 03:26:17,666 INFO news: bias=0 event_risk=normal | BTC futures slid further to about 48,550 (low 48,401), roughly 3.5% below 50.3k seen at 20:00 UTC Sunday, in thin holiday trade with no confirmed fresh catalyst
+2026-12-28 03:26:18,382 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
+2026-12-28 03:26:18,383 INFO equity=1143.46 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
