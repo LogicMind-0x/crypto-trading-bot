@@ -528,3 +528,7 @@
 2026-12-28 08:26:32,512 INFO news: bias=-1 event_risk=high | The US struck a naval shipyard and military site in Havana, Cuba (announced around 07:15 UTC Monday), a market-moving shock still unfolding. BTC dropped below 4
 2026-12-28 08:26:33,273 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
 2026-12-28 08:26:33,274 INFO equity=1145.16 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-28 09:26:04,290 INFO Starting bot in PAPER mode
+2026-12-28 09:26:14,324 INFO news: bias=-1 event_risk=high | The US strike on a Havana shipyard and military site is about two hours old. US officials say it was limited and no further strikes are expected unless Cuba ret
+2026-12-28 09:26:14,989 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
+2026-12-28 09:26:14,989 INFO equity=1144.50 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
