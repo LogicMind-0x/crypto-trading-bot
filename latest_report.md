@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 01:26 UTC
+# Bot report 2026-12-28 02:26 UTC
 
-- News: bias 0, event risk normal: BTC futures eased to about 49,000 from 50,300 on Dec 27 in thin holiday trade, with no confirmed fresh catalyst found. Fed rate-hike expectations remain a background drag. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.
+- News: bias 0, event risk normal: BTC futures drifted down to about 48,650, a new 24h low and about 3.5% under Sunday's 50.4k high, in thin holiday trade with no confirmed fresh catalyst found. Tanker mine reports near Hormuz and US-Cuba tension are background risks without a clear crypto link. No high-impact event found due within 2 hours; Fed minutes are Wednesday Dec 30 at 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.59 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 01:26 UTC
+- Status: equity=1143.24 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 02:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1130.97 USDT cash=669.68 long=10 short=16
-- Last run: 2026-12-28 01:26 UTC
+- Status: equity=1132.32 USDT cash=669.68 long=10 short=16
+- Last run: 2026-12-28 02:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
