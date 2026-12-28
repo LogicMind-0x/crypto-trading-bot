@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 22:26 UTC
+# Bot report 2026-12-28 23:26 UTC
 
-- News: bias 0, event risk normal: Mixed. The US strike on Cuba this morning pushed BTC below 48,000 and weighed on US stocks, but BTC has since held around 48,450-48,650 for about 8 hours (Bitget). This check found no headline of fresh escalation and no high-impact release due within 2 hours; Fed minutes are due Wednesday.
+- News: bias 0, event risk normal: Mixed. The US strike on Cuba this morning knocked BTC below 48,000 and hurt US stocks, but BTC has recovered to about 48,860 (Bitget, 23:25 UTC). CBS live updates to about 23:00 UTC reported no new strikes or Cuban retaliation, though both sides warn of more. No high-impact release found due within 2 hours; Fed minutes are due Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.53 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 22:26 UTC
+- Status: equity=1142.74 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 23:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1135.22 USDT cash=669.69 long=10 short=16
-- Last run: 2026-12-28 22:26 UTC
+- Status: equity=1133.58 USDT cash=669.69 long=10 short=16
+- Last run: 2026-12-28 23:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
