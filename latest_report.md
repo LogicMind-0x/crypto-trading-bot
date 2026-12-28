@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 07:26 UTC
+# Bot report 2026-12-28 08:26 UTC
 
-- News: bias 0, event risk normal: BTC fell to a new low for the day near 47,700 just after 07:00 UTC, about 5% below last evening's 50,200, extending the risk-off move linked to US chip curbs on China. This hour's searches found no new catalyst: the chip bill has been known since Dec 21-24, so bias stays neutral despite weak prices. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.
+- News: bias -1, event risk high: The US struck a naval shipyard and military site in Havana, Cuba (announced around 07:15 UTC Monday), a market-moving shock still unfolding. BTC dropped below 48,000 (low about 47,660) while gold and stock futures also weakened and the dollar rose, on top of selling over US chip curbs on China. Fed minutes are due Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1145.50 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 07:26 UTC
+- Status: equity=1145.16 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 08:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1137.28 USDT cash=669.69 long=10 short=16
-- Last run: 2026-12-28 07:26 UTC
+- Status: equity=1136.78 USDT cash=669.68 long=10 short=16
+- Last run: 2026-12-28 08:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 

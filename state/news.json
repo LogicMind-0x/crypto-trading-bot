@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T07:26:13.418645+00:00",
-  "bias": 0,
-  "event_risk": "normal",
-  "summary": "BTC fell to a new low for the day near 47,700 just after 07:00 UTC, about 5% below last evening's 50,200, extending the risk-off move linked to US chip curbs on China. This hour's searches found no new catalyst: the chip bill has been known since Dec 21-24, so bias stays neutral despite weak prices. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.",
+  "generated_at": "2026-12-28T08:26:19.119261+00:00",
+  "bias": -1,
+  "event_risk": "high",
+  "summary": "The US struck a naval shipyard and military site in Havana, Cuba (announced around 07:15 UTC Monday), a market-moving shock still unfolding. BTC dropped below 48,000 (low about 47,660) while gold and stock futures also weakened and the dollar rose, on top of selling over US chip curbs on China. Fed minutes are due Wednesday.",
   "headlines": [
-    "BTC 47,846 at 07:25 UTC, day low 47,715; ETH 1,530 (Bitget candles)",
-    "Trump says he will sign AI chip export bill targeting China (Crypto Briefing, Dec 24)",
-    "China vows resolute countermeasures over chip export bill (Crypto Briefing, Dec 22)",
-    "Coinbase confirms Christmas Day exploit, says user funds safe (Cointelegraph)",
-    "Fed minutes due Wednesday Dec 30 (Trading Economics, carried from 06:26 run)"
+    "U.S. attacks Cuba. Bitcoin and gold drop (CoinDesk, Dec 28)",
+    "Trump says US launched strike against Cuba (Al Jazeera, Dec 28)",
+    "Forex Today: US launches attack on Cuba, Dollar preserves its strength (FXStreet, Dec 28)",
+    "Bitcoin slips under $48,500 as Trump clears way for China chip curbs (CoinDesk, Dec 28)",
+    "Fed minutes due Wednesday (Trading Economics)"
   ]
 }
