@@ -512,3 +512,7 @@
 2026-12-28 04:26:20,684 INFO news: bias=0 event_risk=normal | BTC futures slipped to about 48,300 (24h low 48,216), down about 2% over 24h, alongside a mild risk-off tone: Asian stocks are lower and Nasdaq futures are down
 2026-12-28 04:26:21,463 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
 2026-12-28 04:26:21,464 INFO equity=1143.96 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-28 05:26:12,214 INFO Starting bot in PAPER mode
+2026-12-28 05:26:17,950 INFO news: bias=0 event_risk=normal | BTC is steady near 48,350 after sliding about 2% on the day in a mild risk-off move: Trump will let a bill tightening AI chip limits on China become law, and As
+2026-12-28 05:26:18,609 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
+2026-12-28 05:26:18,609 INFO equity=1143.72 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
