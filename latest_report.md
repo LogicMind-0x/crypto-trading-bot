@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 17:26 UTC
+# Bot report 2026-12-28 18:26 UTC
 
-- News: bias 0, event risk normal: Mixed, leaning cautious. The US strike on Cuba and China chip curbs still weigh on US stocks (S&P about -0.5%, Nasdaq about -0.8% in a 16:43 UTC report), but BTC has steadied near 48,500 after a 47,644 low. No Cuban retaliation was found in search results; Fed minutes are due Wednesday and no high-impact release was found for the next 2 hours.
+- News: bias 0, event risk normal: Mixed, leaning cautious. The US strike on Cuba, China chip curbs and a strong dollar weigh on US stocks (S&P about -0.5%, Nasdaq about -0.8% in a 16:55 UTC report), but BTC was holding near 48,500, above its 47,644 low. No newer market-moving report and no Cuban retaliation were found; Fed minutes are due Wednesday and no high-impact release was found for the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.79 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 17:26 UTC
+- Status: equity=1143.81 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-28 18:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1135.57 USDT cash=669.69 long=10 short=16
-- Last run: 2026-12-28 17:26 UTC
+- Status: equity=1134.70 USDT cash=669.69 long=10 short=16
+- Last run: 2026-12-28 18:26 UTC
 - Halted: False 
 - Closed trades: 21, wins 7, total P&L -10.58 USDT
 
