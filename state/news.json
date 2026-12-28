@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T06:26:10.387052+00:00",
+  "generated_at": "2026-12-28T07:26:13.418645+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "BTC is steady near 48,400, about 3.5% below last evening's 50,200, after a mild risk-off move on US chip curbs for China and weaker Asian tech stocks. Selling has paused since 04:00 UTC and Dec 24 ETF inflows were positive, so the evidence is mixed and bias stays neutral. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.",
+  "summary": "BTC fell to a new low for the day near 47,700 just after 07:00 UTC, about 5% below last evening's 50,200, extending the risk-off move linked to US chip curbs on China. This hour's searches found no new catalyst: the chip bill has been known since Dec 21-24, so bias stays neutral despite weak prices. No high-impact event found due within 2 hours; Fed minutes are due Wednesday.",
   "headlines": [
-    "Bitcoin slips below 48,500 as China chip curbs weigh on risk appetite (Investing.com)",
-    "Kospi down over 1%, Hang Seng -1.2%, Nasdaq 100 futures -0.7% on US chip bill (Yahoo Finance)",
-    "Spot BTC ETFs took in 281.7M USD on Dec 24, but about 1.7B net outflow Dec 1-24 (Investing.com)",
-    "Coinbase says Christmas Day exploit took a small amount of corporate cash, customer funds unaffected (Investing.com)",
-    "Fed minutes due Wednesday Dec 30 (Trading Economics)"
+    "BTC 47,846 at 07:25 UTC, day low 47,715; ETH 1,530 (Bitget candles)",
+    "Trump says he will sign AI chip export bill targeting China (Crypto Briefing, Dec 24)",
+    "China vows resolute countermeasures over chip export bill (Crypto Briefing, Dec 22)",
+    "Coinbase confirms Christmas Day exploit, says user funds safe (Cointelegraph)",
+    "Fed minutes due Wednesday Dec 30 (Trading Economics, carried from 06:26 run)"
   ]
 }
