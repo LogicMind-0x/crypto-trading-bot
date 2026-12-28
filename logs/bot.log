@@ -568,3 +568,7 @@
 2026-12-28 18:26:16,853 INFO news: bias=0 event_risk=normal | Mixed, leaning cautious. The US strike on Cuba, China chip curbs and a strong dollar weigh on US stocks (S&P about -0.5%, Nasdaq about -0.8% in a 16:55 UTC repo
 2026-12-28 18:26:17,572 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
 2026-12-28 18:26:17,573 INFO equity=1143.81 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-28 19:26:25,732 INFO Starting bot in PAPER mode
+2026-12-28 19:26:32,862 INFO news: bias=0 event_risk=normal | Mixed, leaning cautious. The US strike on Cuba and China chip curbs pulled US stocks and BTC lower earlier today, and Cuba says it will respond forcefully to an
+2026-12-28 19:26:33,604 INFO targets for 2026-12-27: {'BTC/USDT': '-3.6%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.6%'}
+2026-12-28 19:26:33,604 INFO equity=1143.87 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
