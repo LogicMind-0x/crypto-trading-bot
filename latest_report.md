@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 13:26 UTC
+# Bot report 2026-12-29 14:26 UTC
 
-- News: bias 0, event risk normal: Mixed, with no clear new shock found in the last few hours. BTC is about 48,250 (Bitget, 13:25 UTC), down 0.6% over 24h and 1.6% since midnight UTC. The Coinbase corporate-funds theft, Cuba tensions and record 2026 ETF outflows still weigh, but these are days old; no FOMC, CPI or jobs release found within 2 hours, and Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Backdrop leans negative but with no clear new shock in the last few hours. BTC is about 48,270 (Bitget, 14:25 UTC), roughly 0.5% lower over 24h, with weak spot demand and ETF outflows, US strikes on Cuba, a 10-year yield near 5.04% and 82% odds of a January Fed hike; US stock futures were only slightly lower. No FOMC, CPI or jobs release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.85 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 13:26 UTC
+- Status: equity=1143.74 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 14:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.27 USDT cash=674.12 long=11 short=15
-- Last run: 2026-12-29 13:26 UTC
+- Status: equity=1130.53 USDT cash=674.13 long=11 short=15
+- Last run: 2026-12-29 14:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 

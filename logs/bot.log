@@ -644,3 +644,7 @@
 2026-12-29 13:26:17,028 INFO news: bias=0 event_risk=normal | Mixed, with no clear new shock found in the last few hours. BTC is about 48,250 (Bitget, 13:25 UTC), down 0.6% over 24h and 1.6% since midnight UTC. The Coinbas
 2026-12-29 13:26:17,738 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 13:26:17,738 INFO equity=1143.85 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 14:26:02,776 INFO Starting bot in PAPER mode
+2026-12-29 14:26:09,311 INFO news: bias=0 event_risk=normal | Backdrop leans negative but with no clear new shock in the last few hours. BTC is about 48,270 (Bitget, 14:25 UTC), roughly 0.5% lower over 24h, with weak spot 
+2026-12-29 14:26:09,973 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 14:26:09,973 INFO equity=1143.74 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
