@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-29T22:25:58.794128+00:00",
+  "generated_at": "2026-12-29T23:26:08.495702+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no new shock found. US 10-year yield above 5% is weighing on risk appetite, offset by three straight sessions of US spot bitcoin ETF inflows (147.9M USD on Dec 28). BTC is about 48,200 (Bitget, 22:25 UTC), up slightly from 47,710 lows around 19:00 UTC. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Mixed, no new shock found. US stocks closed lower on Dec 29 on big-tech weakness, with the 10-year yield around 5.1%, offset by a three-session US spot bitcoin ETF inflow streak. BTC is flat near 48,070 (Bitget, 23:25 UTC). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite (Economies.com)",
-    "US spot Bitcoin ETFs took in 147.9M USD Monday, 449.4M over three sessions (The Crypto Basic)",
-    "Brasil Bitcoin suspends access after wallet incident, est. 6.7M USD drained (The Crypto Basic)",
-    "Initia to shut its Layer 1 after three exploits, INIT to migrate to Ethereum (The Crypto Basic)"
+    "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market (BNN Bloomberg)",
+    "Bitcoin Near 48,000 as Treasury Yields Hit 5.103% (World Today Journal)",
+    "BTC slips to 48,500 as bond yields jump despite 148M USD of ETF inflows (BBN Times)"
   ]
 }

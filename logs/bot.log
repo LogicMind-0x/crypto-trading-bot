@@ -680,3 +680,7 @@
 2026-12-29 22:26:06,482 INFO news: bias=0 event_risk=normal | Mixed, no new shock found. US 10-year yield above 5% is weighing on risk appetite, offset by three straight sessions of US spot bitcoin ETF inflows (147.9M USD 
 2026-12-29 22:26:07,133 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 22:26:07,134 INFO equity=1144.01 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 23:26:11,838 INFO Starting bot in PAPER mode
+2026-12-29 23:26:17,900 INFO news: bias=0 event_risk=normal | Mixed, no new shock found. US stocks closed lower on Dec 29 on big-tech weakness, with the 10-year yield around 5.1%, offset by a three-session US spot bitcoin 
+2026-12-29 23:26:18,560 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 23:26:18,560 INFO equity=1144.38 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

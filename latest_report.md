@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 22:26 UTC
+# Bot report 2026-12-29 23:26 UTC
 
-- News: bias 0, event risk normal: Mixed, no new shock found. US 10-year yield above 5% is weighing on risk appetite, offset by three straight sessions of US spot bitcoin ETF inflows (147.9M USD on Dec 28). BTC is about 48,200 (Bitget, 22:25 UTC), up slightly from 47,710 lows around 19:00 UTC. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Mixed, no new shock found. US stocks closed lower on Dec 29 on big-tech weakness, with the 10-year yield around 5.1%, offset by a three-session US spot bitcoin ETF inflow streak. BTC is flat near 48,070 (Bitget, 23:25 UTC). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.01 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 22:26 UTC
+- Status: equity=1144.38 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 23:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.03 USDT cash=674.29 long=11 short=15
-- Last run: 2026-12-29 22:26 UTC
+- Status: equity=1129.90 USDT cash=674.29 long=11 short=15
+- Last run: 2026-12-29 23:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 
