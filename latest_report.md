@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 11:26 UTC
+# Bot report 2026-12-29 12:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is about 48,270 (Bitget, 11:26 UTC), flat over 24h and down 1.5% since midnight UTC, still under 50K after the US strike on Cuba and a 34,358 BTC Mt. Gox transfer. Offsetting that, ETF inflows were reported as returning and the Cuba shock looks largely absorbed. No high-impact release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Mixed. BTC is about 48,330 (Bitget, 12:25 UTC), up 0.4% over 24h but down 1.3% since midnight UTC. US stock futures are little changed, the 10-year yield is above 5%, and Cuba had not retaliated militarily after the US strikes; ETF inflows are reported returning. No major US data is expected today; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.84 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 11:26 UTC
+- Status: equity=1143.82 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 12:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.33 USDT cash=674.06 long=11 short=15
-- Last run: 2026-12-29 11:26 UTC
+- Status: equity=1130.66 USDT cash=674.10 long=11 short=15
+- Last run: 2026-12-29 12:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 
