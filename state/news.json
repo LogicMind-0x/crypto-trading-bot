@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T15:26:10.590418+00:00",
+  "generated_at": "2026-12-29T16:26:09.786848+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Leans negative but with no clear new shock in the last few hours. BTC is about 47,930 (Bitget, 15:26 UTC), down 1.4% over 24h and 2.1% since midnight UTC, as US strikes on Cuba, the Coinbase corporate-funds theft and heavy 2026 ETF outflows still weigh; these are days old. No FOMC, CPI or jobs release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Mixed. The US 10-year yield hit about 5.10% in a global bond selloff and US strikes on Cuba keep risk appetite weak, but US spot bitcoin ETFs had a third straight day of inflows. BTC is about 48,100 (Bitget, 16:25 UTC), down about 1% over 24h. No FOMC, CPI or jobs release within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Bitcoin falls below 48,000 after US strikes Cuba, then rebounds to 48,500 Monday (Grafa, NewsBreak)",
-    "US stocks open lower as China chip bill and Cuba strikes weigh (PiQ Markets)",
-    "Coinbase says bug let attackers take corporate cash, about 80M USD traced (Cryptonews)",
-    "US spot bitcoin ETFs head for first year of net outflows after 7.45B USD exit (Cryptonews)"
+    "Global bonds sell off ahead of FOMC minutes, 10-year at 5.10%; bitcoin steadies near 48,232 (Yahoo Finance)",
+    "US spot bitcoin ETFs take in 147.8M USD on Dec 28, third day of inflows (Crypto Times, Farside)",
+    "US stock futures slip as AI trade and Cuba jitters persist; yields jump (Reuters)",
+    "About 286M USD of crypto positions liquidated in 24h to early Tuesday (Crypto Times, CoinGlass)"
   ]
 }
