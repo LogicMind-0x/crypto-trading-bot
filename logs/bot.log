@@ -660,3 +660,7 @@
 2026-12-29 17:26:06,439 INFO news: bias=0 event_risk=normal | Mixed. A bond selloff took the US 10-year yield to 5.10% before it eased to about 5.06%, and US strikes on Cuba keep risk appetite weak, but US spot bitcoin ETF
 2026-12-29 17:26:07,059 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 17:26:07,060 INFO equity=1143.71 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 18:26:21,922 INFO Starting bot in PAPER mode
+2026-12-29 18:26:28,532 INFO news: bias=0 event_risk=normal | Mixed. A global bond selloff took the US 10-year yield to 5.10% earlier today and US strikes on Cuba keep risk appetite weak, but US spot bitcoin ETFs took in a
+2026-12-29 18:26:29,245 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 18:26:29,246 INFO equity=1145.05 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
