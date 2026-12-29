@@ -628,3 +628,7 @@
 2026-12-29 09:26:33,555 INFO news: bias=0 event_risk=normal | Mixed. BTC is about 48,760 (Bitget, 09:26 UTC), up 0.8% over 24h but slipping from about 49,190 earlier today. US spot BTC ETFs took in 147.8M USD on Dec 28 and
 2026-12-29 09:26:34,179 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 09:26:34,180 INFO equity=1142.86 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 10:26:19,052 INFO Starting bot in PAPER mode
+2026-12-29 10:26:25,541 INFO news: bias=0 event_risk=normal | Mixed. BTC is about 48,570 (Bitget, 10:25 UTC), up 0.6% over 24h but down 0.9% since midnight UTC. US spot BTC ETFs took in 147.8M USD on Dec 28, a third straig
+2026-12-29 10:26:26,224 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 10:26:26,224 INFO equity=1143.19 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
