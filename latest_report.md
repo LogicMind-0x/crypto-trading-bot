@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 04:26 UTC
+# Bot report 2026-12-29 05:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is about 49,220 (Bitget, 04:25 UTC), up 1.9% over 24h, and Asian stocks are higher as worries about the US strike on Cuba ease. This hour's searches showed no new strike or retaliation (headlines only, articles not opened), but Mt. Gox's 34,358 BTC transfer still hangs over the market. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.
+- News: bias 0, event risk normal: Mixed. BTC is about 49,130 (Bitget, 05:25 UTC), up 1.6% over 24h, as risk aversion over the US strikes on Cuba eased after Trump said objectives were met. Mt. Gox's 34,358 BTC transfer and weak ETF demand still weigh, and sentiment is in extreme fear (12). No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.84 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 04:25 UTC
+- Status: equity=1141.78 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 05:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.02 USDT cash=673.78 long=11 short=15
-- Last run: 2026-12-29 04:26 UTC
+- Status: equity=1128.29 USDT cash=673.80 long=11 short=15
+- Last run: 2026-12-29 05:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 
