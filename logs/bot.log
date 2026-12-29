@@ -648,3 +648,7 @@
 2026-12-29 14:26:09,311 INFO news: bias=0 event_risk=normal | Backdrop leans negative but with no clear new shock in the last few hours. BTC is about 48,270 (Bitget, 14:25 UTC), roughly 0.5% lower over 24h, with weak spot 
 2026-12-29 14:26:09,973 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 14:26:09,973 INFO equity=1143.74 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 15:26:13,985 INFO Starting bot in PAPER mode
+2026-12-29 15:26:21,492 INFO news: bias=0 event_risk=normal | Leans negative but with no clear new shock in the last few hours. BTC is about 47,930 (Bitget, 15:26 UTC), down 1.4% over 24h and 2.1% since midnight UTC, as US
+2026-12-29 15:26:22,235 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 15:26:22,235 INFO equity=1144.65 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

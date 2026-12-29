@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:25:58.932417+00:00",
+  "generated_at": "2026-12-29T15:26:10.590418+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Backdrop leans negative but with no clear new shock in the last few hours. BTC is about 48,270 (Bitget, 14:25 UTC), roughly 0.5% lower over 24h, with weak spot demand and ETF outflows, US strikes on Cuba, a 10-year yield near 5.04% and 82% odds of a January Fed hike; US stock futures were only slightly lower. No FOMC, CPI or jobs release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Leans negative but with no clear new shock in the last few hours. BTC is about 47,930 (Bitget, 15:26 UTC), down 1.4% over 24h and 2.1% since midnight UTC, as US strikes on Cuba, the Coinbase corporate-funds theft and heavy 2026 ETF outflows still weigh; these are days old. No FOMC, CPI or jobs release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Bitcoin slips below 49,000 as weak spot demand, ETF outflows weigh (Investing.com)",
-    "US stock futures slip as AI trade and Cuba jitters persist; yields jump (WHTC)",
-    "Futures little changed as investors weigh Trump's next move with Cuba (Yahoo Finance)",
-    "Bitcoin slips toward 48,700, Fear and Greed stays at 12 (NewsBreak)"
+    "Bitcoin falls below 48,000 after US strikes Cuba, then rebounds to 48,500 Monday (Grafa, NewsBreak)",
+    "US stocks open lower as China chip bill and Cuba strikes weigh (PiQ Markets)",
+    "Coinbase says bug let attackers take corporate cash, about 80M USD traced (Cryptonews)",
+    "US spot bitcoin ETFs head for first year of net outflows after 7.45B USD exit (Cryptonews)"
   ]
 }
