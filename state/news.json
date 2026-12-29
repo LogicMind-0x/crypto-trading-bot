@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T05:26:06.666707+00:00",
+  "generated_at": "2026-12-29T06:25:54.218599+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC is about 49,130 (Bitget, 05:25 UTC), up 1.6% over 24h, as risk aversion over the US strikes on Cuba eased after Trump said objectives were met. Mt. Gox's 34,358 BTC transfer and weak ETF demand still weigh, and sentiment is in extreme fear (12). No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.",
+  "summary": "Mixed. BTC is about 49,000 (Bitget, 06:25 UTC), up 1.1% over 24h and flat over the last 6 hours, as worries about the US strikes on Cuba eased and Asian shares rose. Mt. Gox's 34,358 BTC transfer and recent ETF outflows still weigh. This hour's searches showed no new shock (headlines only, articles not opened) and no high-impact release within 2 hours; Fed minutes are due Wednesday 19:00 UTC per the earlier calendar check.",
   "headlines": [
-    "Crypto Daily Market Report: risk aversion eases after Cuba strikes, Mt. Gox moves 34,358 BTC (KuCoin)",
-    "Bitcoin Price Stabilizes as US Stocks Contain Cuba Strike Volatility (Cointelegraph)",
+    "Asia shares gain on hopes Cuba tensions will be brief (Reuters)",
+    "US Strike on Cuba Clouds Bitcoin's $50K Outlook (Cointelegraph)",
     "Bitcoin shakes off Mt. Gox transfers and Cuba strike news to climb near $49,000 (Crypto Briefing)",
-    "Weekly economic calendar: FOMC minutes Wednesday 30 December (Newsquawk)"
+    "Bitcoin and Ether ETFs log heavy outflows in 2026 (Crypto Briefing)"
   ]
 }
