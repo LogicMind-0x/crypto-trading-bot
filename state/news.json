@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T21:26:26.802550+00:00",
+  "generated_at": "2026-12-29T22:25:58.794128+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed with a slightly weak tone and no new shock found. US 10-year yield is around 5.07% with US stocks modestly lower in afternoon trade and markets pricing a likely January Fed hike, while US strikes on Cuba look contained so far and US spot bitcoin ETFs took in about 148M USD on Dec 28. BTC is about 47,990 (Bitget, 21:26 UTC), flat over the last few hours. No high-impact release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Mixed, no new shock found. US 10-year yield above 5% is weighing on risk appetite, offset by three straight sessions of US spot bitcoin ETF inflows (147.9M USD on Dec 28). BTC is about 48,200 (Bitget, 22:25 UTC), up slightly from 47,710 lows around 19:00 UTC. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Dow, S&P 500, Nasdaq decline as chip stocks fall, Treasury yields rise (Yahoo Finance)",
-    "Stocks churn, bonds fall in run-up to Fed minutes (Bloomberg via Swissinfo)",
-    "Mt. Gox-linked wallets moved about 34,358 BTC on Dec 28, purpose unclear (QUE.com)",
-    "Crypto market December 29: Cuba shock absorbed, EU ban (CryptoTicker)"
+    "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite (Economies.com)",
+    "US spot Bitcoin ETFs took in 147.9M USD Monday, 449.4M over three sessions (The Crypto Basic)",
+    "Brasil Bitcoin suspends access after wallet incident, est. 6.7M USD drained (The Crypto Basic)",
+    "Initia to shut its Layer 1 after three exploits, INIT to migrate to Ethereum (The Crypto Basic)"
   ]
 }
