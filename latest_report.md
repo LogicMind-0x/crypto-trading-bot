@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 00:26 UTC
+# Bot report 2026-12-29 01:26 UTC
 
-- News: bias 0, event risk normal: Mixed. Monday's US strike on Cuba briefly pushed BTC below 48,000, but it has recovered to about 48,940 (Bitget, 00:25 UTC). Trump says the objective was accomplished but also that the US is not finished; searches surfaced no new strike or Cuban retaliation, though live pages could not be opened this hour. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.
+- News: bias 0, event risk normal: Mixed. BTC is about 48,980 (Bitget, 01:25 UTC), flat over 24h and recovered from Monday's 47,657 low after the US strike on Cuba. Cuba has cut diplomatic ties, but no new strike or military retaliation was found in coverage available up to about 20:30 UTC Monday; Trump still threatens more. No high-impact release found within 2 hours; Fed minutes are due Wednesday.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.49 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 00:26 UTC
+- Status: equity=1142.26 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 01:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.79 USDT cash=673.72 long=11 short=15
-- Last run: 2026-12-29 00:26 UTC
+- Status: equity=1134.02 USDT cash=673.73 long=11 short=15
+- Last run: 2026-12-29 01:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 

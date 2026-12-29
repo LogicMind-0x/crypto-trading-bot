@@ -592,3 +592,7 @@
 2026-12-29 00:26:23,869 INFO news: bias=0 event_risk=normal | Mixed. Monday's US strike on Cuba briefly pushed BTC below 48,000, but it has recovered to about 48,940 (Bitget, 00:25 UTC). Trump says the objective was accomp
 2026-12-29 00:26:24,505 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 00:26:24,506 INFO equity=1142.49 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 01:26:13,396 INFO Starting bot in PAPER mode
+2026-12-29 01:26:21,227 INFO news: bias=0 event_risk=normal | Mixed. BTC is about 48,980 (Bitget, 01:25 UTC), flat over 24h and recovered from Monday's 47,657 low after the US strike on Cuba. Cuba has cut diplomatic ties, 
+2026-12-29 01:26:22,004 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 01:26:22,004 INFO equity=1142.26 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
