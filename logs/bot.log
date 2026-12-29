@@ -616,3 +616,7 @@
 2026-12-29 06:26:03,446 INFO news: bias=0 event_risk=normal | Mixed. BTC is about 49,000 (Bitget, 06:25 UTC), up 1.1% over 24h and flat over the last 6 hours, as worries about the US strikes on Cuba eased and Asian shares 
 2026-12-29 06:26:04,114 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 06:26:04,115 INFO equity=1142.18 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 07:26:17,407 INFO Starting bot in PAPER mode
+2026-12-29 07:26:23,458 INFO news: bias=0 event_risk=normal | Mixed and quiet. BTC is about 48,900 (Bitget, 07:26 UTC), up 1.9% over 24h and flat over the last 6 hours; Asian shares rose despite the US strikes on Cuba, whi
+2026-12-29 07:26:24,122 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 07:26:24,123 INFO equity=1142.40 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

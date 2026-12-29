@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T06:25:54.218599+00:00",
+  "generated_at": "2026-12-29T07:26:14.660369+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC is about 49,000 (Bitget, 06:25 UTC), up 1.1% over 24h and flat over the last 6 hours, as worries about the US strikes on Cuba eased and Asian shares rose. Mt. Gox's 34,358 BTC transfer and recent ETF outflows still weigh. This hour's searches showed no new shock (headlines only, articles not opened) and no high-impact release within 2 hours; Fed minutes are due Wednesday 19:00 UTC per the earlier calendar check.",
+  "summary": "Mixed and quiet. BTC is about 48,900 (Bitget, 07:26 UTC), up 1.9% over 24h and flat over the last 6 hours; Asian shares rose despite the US strikes on Cuba, while US stocks fell and 2026 ETF outflows still weigh. This hour's searches showed no new shock (headlines only, articles not opened) and no high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier run's calendar check.",
   "headlines": [
-    "Asia shares gain on hopes Cuba tensions will be brief (Reuters)",
-    "US Strike on Cuba Clouds Bitcoin's $50K Outlook (Cointelegraph)",
-    "Bitcoin shakes off Mt. Gox transfers and Cuba strike news to climb near $49,000 (Crypto Briefing)",
-    "Bitcoin and Ether ETFs log heavy outflows in 2026 (Crypto Briefing)"
+    "Asia stocks shrug off Cuba strikes (investingLive)",
+    "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba (WSB-TV)",
+    "US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower (Yahoo Finance)",
+    "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit (cryptonews.com)"
   ]
 }
