@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 16:26 UTC
+# Bot report 2026-12-29 17:26 UTC
 
-- News: bias 0, event risk normal: Mixed. The US 10-year yield hit about 5.10% in a global bond selloff and US strikes on Cuba keep risk appetite weak, but US spot bitcoin ETFs had a third straight day of inflows. BTC is about 48,100 (Bitget, 16:25 UTC), down about 1% over 24h. No FOMC, CPI or jobs release within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Mixed. A bond selloff took the US 10-year yield to 5.10% before it eased to about 5.06%, and US strikes on Cuba keep risk appetite weak, but US spot bitcoin ETFs took in about 148M USD on Dec 28. BTC is about 48,270 (Bitget, 17:25 UTC), down 0.7% over 24h. No FOMC, CPI or jobs release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.01 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 16:26 UTC
+- Status: equity=1143.71 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 17:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.74 USDT cash=674.21 long=11 short=15
-- Last run: 2026-12-29 16:26 UTC
+- Status: equity=1129.40 USDT cash=674.22 long=11 short=15
+- Last run: 2026-12-29 17:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 
