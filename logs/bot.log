@@ -668,3 +668,7 @@
 2026-12-29 19:26:28,756 INFO news: bias=0 event_risk=normal | Mixed with a slightly weak tone. US stocks slipped as the 10-year Treasury yield rose above 5%, and US strikes on Cuba plus unexplained Mt. Gox-linked wallet mo
 2026-12-29 19:26:29,406 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 19:26:29,407 INFO equity=1145.21 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-29 20:26:04,160 INFO Starting bot in PAPER mode
+2026-12-29 20:26:10,695 INFO news: bias=0 event_risk=normal | Mixed with a slightly weak tone and no new shock found. The US 10-year yield is above 5% and US stocks were flat to slightly lower ahead of the Fed minutes, whi
+2026-12-29 20:26:11,433 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
+2026-12-29 20:26:11,433 INFO equity=1144.91 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

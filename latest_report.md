@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 19:26 UTC
+# Bot report 2026-12-29 20:26 UTC
 
-- News: bias 0, event risk normal: Mixed with a slightly weak tone. US stocks slipped as the 10-year Treasury yield rose above 5%, and US strikes on Cuba plus unexplained Mt. Gox-linked wallet moves weigh on sentiment, but US spot bitcoin ETFs had a third straight day of inflows on Dec 28 (about 148M USD). BTC is about 47,810 (Bitget, 19:25 UTC), a slow drift lower rather than a shock. No high-impact release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Mixed with a slightly weak tone and no new shock found. The US 10-year yield is above 5% and US stocks were flat to slightly lower ahead of the Fed minutes, while the Dec 28 US strikes on Cuba look largely absorbed and US spot bitcoin ETFs took in about 148M USD. BTC is about 47,910 (Bitget, 20:25 UTC), steady over the last hour after a slow drift lower. No high-impact release found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1145.21 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 19:26 UTC
+- Status: equity=1144.91 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 20:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1132.12 USDT cash=674.22 long=11 short=15
-- Last run: 2026-12-29 19:26 UTC
+- Status: equity=1131.63 USDT cash=674.29 long=11 short=15
+- Last run: 2026-12-29 20:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 
