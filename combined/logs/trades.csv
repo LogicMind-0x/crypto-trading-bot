@@ -64,3 +64,5 @@ time,symbol,side,action,qty,price,reason,pnl_usdt,mode
 2026-12-28T00:26:14.245787+00:00,ADA/USDT,short,open,63.469947688278125,0.12363815000000002,combined target; news bias 0,0,paper
 2026-12-28T00:26:14.245787+00:00,UNI/USDT,short,open,2.1180347947463116,4.556720500000001,combined target; news bias 0,0,paper
 2026-12-28T00:26:14.245787+00:00,TRUMP/USDT,long,open,22.207364101402533,0.7336666499999999,combined target; news bias 0,0,paper
+2026-12-29T00:26:26.308338+00:00,UNI/USDT,short,close,3.0250346030458872,4.590294,trend changed,-0.4435,paper
+2026-12-29T00:26:26.308338+00:00,FRAX/USDT,long,open,18.12990944139506,0.49730852999999997,combined target; news bias 0,0,paper

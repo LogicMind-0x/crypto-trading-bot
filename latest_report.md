@@ -1,10 +1,10 @@
-# Bot report 2026-12-28 23:26 UTC
+# Bot report 2026-12-29 00:26 UTC
 
-- News: bias 0, event risk normal: Mixed. The US strike on Cuba this morning knocked BTC below 48,000 and hurt US stocks, but BTC has recovered to about 48,860 (Bitget, 23:25 UTC). CBS live updates to about 23:00 UTC reported no new strikes or Cuban retaliation, though both sides warn of more. No high-impact release found due within 2 hours; Fed minutes are due Wednesday.
+- News: bias 0, event risk normal: Mixed. Monday's US strike on Cuba briefly pushed BTC below 48,000, but it has recovered to about 48,940 (Bitget, 00:25 UTC). Trump says the objective was accomplished but also that the US is not finished; searches surfaced no new strike or Cuban retaliation, though live pages could not be opened this hour. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.74 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-28 23:26 UTC
+- Status: equity=1142.49 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 00:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,10 +17,10 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.58 USDT cash=669.69 long=10 short=16
-- Last run: 2026-12-28 23:26 UTC
+- Status: equity=1133.79 USDT cash=673.72 long=11 short=15
+- Last run: 2026-12-29 00:26 UTC
 - Halted: False 
-- Closed trades: 21, wins 7, total P&L -10.58 USDT
+- Closed trades: 22, wins 7, total P&L -11.02 USDT
 
 ### Open positions
 - short BTC/USDT qty 0.000383512 entry 47059.3 (combined)
@@ -40,7 +40,6 @@
 - long ALGO/USDT qty 267.342 entry 0.107594 (combined)
 - short LINK/USDT qty 2.16108 entry 7.81601 (combined)
 - short BNB/USDT qty 0.0640726 entry 448.486 (combined)
-- short UNI/USDT qty 3.02503 entry 4.45273 (combined)
 - short PIEVERSE/USDT qty 2.16226 entry 3.89636 (combined)
 - short ONDO/USDT qty 52.7577 entry 0.161619 (combined)
 - long HOME/USDT qty 987.733 entry 0.00816608 (combined)
@@ -49,13 +48,8 @@
 - long SKYAI/USDT qty 58.8421 entry 0.110255 (combined)
 - long HYPE/USDT qty 0.0964749 entry 69.5728 (combined)
 - long TRUMP/USDT qty 22.2074 entry 0.733667 (combined)
+- long FRAX/USDT qty 18.1299 entry 0.497309 (combined)
 
 ### Trades in the last 24h
-- 2026-12-28T00:26 close long MMT/USDT @ 0.138731 trend changed pnl -0.5486
-- 2026-12-28T00:26 close short HYPE/USDT @ 69.5728 trend changed pnl -0.0411
-- 2026-12-28T00:26 open long HYPE/USDT @ 69.5728 combined target; news bias 0 pnl 0
-- 2026-12-28T00:26 close short DOGE/USDT @ 0.0481341 smaller target pnl 0.1671
-- 2026-12-28T00:26 open short SUI/USDT @ 0.563518 combined target; news bias 0 pnl 0
-- 2026-12-28T00:26 open short ADA/USDT @ 0.123638 combined target; news bias 0 pnl 0
-- 2026-12-28T00:26 open short UNI/USDT @ 4.55672 combined target; news bias 0 pnl 0
-- 2026-12-28T00:26 open long TRUMP/USDT @ 0.733667 combined target; news bias 0 pnl 0
+- 2026-12-29T00:26 close short UNI/USDT @ 4.59029 trend changed pnl -0.4435
+- 2026-12-29T00:26 open long FRAX/USDT @ 0.497309 combined target; news bias 0 pnl 0
