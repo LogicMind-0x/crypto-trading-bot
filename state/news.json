@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T08:26:16.153835+00:00",
+  "generated_at": "2026-12-29T09:26:25.589061+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC is about 48,620 (Bitget, 08:26 UTC), up 0.8% over 24h and down 0.6% over 6 hours. US spot BTC ETFs took in 147.8M USD on Dec 28, a third straight day of inflows, and Asian shares rose, but Mt. Gox's 34,358 BTC transfer, the US strikes on Cuba and extreme fear still weigh. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier calendar check.",
+  "summary": "Mixed. BTC is about 48,760 (Bitget, 09:26 UTC), up 0.8% over 24h but slipping from about 49,190 earlier today. US spot BTC ETFs took in 147.8M USD on Dec 28 and Asian shares rose, while the US strikes on Cuba, Mt. Gox transfers and record 2026 ETF outflows still weigh. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC.",
   "headlines": [
-    "BTC reclaims 49K, ETF inflows return (Crypto Times)",
-    "Asia's stock markets climb, shrugging off US strikes on Cuba (Al Jazeera)",
-    "Oil steadies as US-Iran talks remain deadlocked (Squawk News)",
-    "Bitcoin ETFs head for their first year of net outflows (TechBullion)"
+    "Why is Bitcoin price recovering today after falling below 48K? ETF inflows of 147.8M USD (FinWire)",
+    "Havana Shockwaves: Can Bitcoin Reclaim 50K After the Cuba Strike? (FX Leaders)",
+    "Bitcoin shakes off Mt. Gox transfers and Cuba strike news to climb near 49,000 (Crypto Briefing)",
+    "Daily report: 122M USD liquidated in 24h, mostly longs; Ultron bridge loses about 333K USD (Gate)"
   ]
 }
