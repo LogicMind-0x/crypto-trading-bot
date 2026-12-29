@@ -1,10 +1,10 @@
-# Bot report 2026-12-29 07:26 UTC
+# Bot report 2026-12-29 08:26 UTC
 
-- News: bias 0, event risk normal: Mixed and quiet. BTC is about 48,900 (Bitget, 07:26 UTC), up 1.9% over 24h and flat over the last 6 hours; Asian shares rose despite the US strikes on Cuba, while US stocks fell and 2026 ETF outflows still weigh. This hour's searches showed no new shock (headlines only, articles not opened) and no high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier run's calendar check.
+- News: bias 0, event risk normal: Mixed. BTC is about 48,620 (Bitget, 08:26 UTC), up 0.8% over 24h and down 0.6% over 6 hours. US spot BTC ETFs took in 147.8M USD on Dec 28, a third straight day of inflows, and Asian shares rose, but Mt. Gox's 34,358 BTC transfer, the US strikes on Cuba and extreme fear still weigh. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier calendar check.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.40 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-29 07:26 UTC
+- Status: equity=1143.17 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-29 08:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.46 USDT cash=673.84 long=11 short=15
-- Last run: 2026-12-29 07:26 UTC
+- Status: equity=1128.86 USDT cash=673.90 long=11 short=15
+- Last run: 2026-12-29 08:26 UTC
 - Halted: False 
 - Closed trades: 22, wins 7, total P&L -11.02 USDT
 

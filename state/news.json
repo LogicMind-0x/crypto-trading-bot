@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T07:26:14.660369+00:00",
+  "generated_at": "2026-12-29T08:26:16.153835+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed and quiet. BTC is about 48,900 (Bitget, 07:26 UTC), up 1.9% over 24h and flat over the last 6 hours; Asian shares rose despite the US strikes on Cuba, while US stocks fell and 2026 ETF outflows still weigh. This hour's searches showed no new shock (headlines only, articles not opened) and no high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier run's calendar check.",
+  "summary": "Mixed. BTC is about 48,620 (Bitget, 08:26 UTC), up 0.8% over 24h and down 0.6% over 6 hours. US spot BTC ETFs took in 147.8M USD on Dec 28, a third straight day of inflows, and Asian shares rose, but Mt. Gox's 34,358 BTC transfer, the US strikes on Cuba and extreme fear still weigh. No high-impact release found within 2 hours; Fed minutes are due Wednesday 19:00 UTC per an earlier calendar check.",
   "headlines": [
-    "Asia stocks shrug off Cuba strikes (investingLive)",
-    "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba (WSB-TV)",
-    "US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower (Yahoo Finance)",
-    "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit (cryptonews.com)"
+    "BTC reclaims 49K, ETF inflows return (Crypto Times)",
+    "Asia's stock markets climb, shrugging off US strikes on Cuba (Al Jazeera)",
+    "Oil steadies as US-Iran talks remain deadlocked (Squawk News)",
+    "Bitcoin ETFs head for their first year of net outflows (TechBullion)"
   ]
 }
