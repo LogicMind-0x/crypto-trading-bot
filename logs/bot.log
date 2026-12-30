@@ -772,3 +772,7 @@
 2026-12-30 21:26:22,201 INFO news: bias=-1 event_risk=normal | Fed minutes (19:00 UTC) were hawkish: nearly all officials saw further rate hikes as possible in 2027. US stocks closed about 0.8-1% lower and BTC slipped from 
 2026-12-30 21:26:22,887 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 21:26:22,887 INFO equity=1143.59 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 22:26:00,934 INFO Starting bot in PAPER mode
+2026-12-30 22:26:06,955 INFO news: bias=-1 event_risk=normal | Fed minutes (19:00 UTC) were hawkish: officials floated further and possibly larger rate hikes into 2027 as inflation stalls near 3.8%. The reaction in crypto i
+2026-12-30 22:26:07,583 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 22:26:07,583 INFO equity=1141.43 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
