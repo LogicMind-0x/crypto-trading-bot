@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 04:26 UTC
+# Bot report 2026-12-30 05:26 UTC
 
-- News: bias 0, event risk normal: Mixed, no new shock found in the last few hours. Bitcoin is flat near 48,000 USD; the US strike on Cuba was largely shrugged off by markets and Asian stocks are up about 1%, while US 10-year yields near 5.06% and 83-85% odds of a January Fed hike weigh against 449M USD of recent spot bitcoin ETF inflows. Fed minutes are due Dec 30, 19:00 UTC, well outside the 2-hour window.
+- News: bias 0, event risk normal: Mixed: BTC down about 1% on the day near 48k with sentiment in extreme fear, but US spot ETFs took in about 449M USD over three sessions since Dec 23. No fresh shock found in the last few hours. Fed minutes are due 19:00 UTC today, more than 2 hours away.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.38 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 04:26 UTC
+- Status: equity=1142.41 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 05:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1134.63 USDT cash=665.80 long=12 short=15
-- Last run: 2026-12-30 04:26 UTC
+- Status: equity=1129.01 USDT cash=665.80 long=12 short=15
+- Last run: 2026-12-30 05:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 

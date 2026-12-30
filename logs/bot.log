@@ -704,3 +704,7 @@
 2026-12-30 04:26:35,947 INFO news: bias=0 event_risk=normal | Mixed, no new shock found in the last few hours. Bitcoin is flat near 48,000 USD; the US strike on Cuba was largely shrugged off by markets and Asian stocks are
 2026-12-30 04:26:36,652 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 04:26:36,652 INFO equity=1144.38 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 05:26:17,474 INFO Starting bot in PAPER mode
+2026-12-30 05:26:24,163 INFO news: bias=0 event_risk=normal | Mixed: BTC down about 1% on the day near 48k with sentiment in extreme fear, but US spot ETFs took in about 449M USD over three sessions since Dec 23. No fresh 
+2026-12-30 05:26:24,826 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 05:26:24,826 INFO equity=1142.41 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T04:26:27.740235+00:00",
+  "generated_at": "2026-12-30T05:26:14.809598+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no new shock found in the last few hours. Bitcoin is flat near 48,000 USD; the US strike on Cuba was largely shrugged off by markets and Asian stocks are up about 1%, while US 10-year yields near 5.06% and 83-85% odds of a January Fed hike weigh against 449M USD of recent spot bitcoin ETF inflows. Fed minutes are due Dec 30, 19:00 UTC, well outside the 2-hour window.",
+  "summary": "Mixed: BTC down about 1% on the day near 48k with sentiment in extreme fear, but US spot ETFs took in about 449M USD over three sessions since Dec 23. No fresh shock found in the last few hours. Fed minutes are due 19:00 UTC today, more than 2 hours away.",
   "headlines": [
-    "Fed minutes due Dec 30, 19:00 GMT (Newsquawk)",
-    "Markets shrug off U.S. strike on Cuba (CNBC)",
-    "Bitcoin ETF inflows hit 449M USD in three days, but BTC price stalls (Coinpaper)",
-    "US 10-year yield settles at 5.06%; MSCI Asia Pacific up about 1%; Trump reportedly weighing renewed Iran operations (Saxo)"
+    "BTC ~48,138, down 1.25% in 24h; Fear & Greed at 12 (elixirevo crypto briefing)",
+    "US spot BTC ETFs +147.9M on Dec 28, ~449M since Dec 23 (Analytics Insight / TradingView via briefing)",
+    "Minutes of Dec 8-9 FOMC, which hiked to 4.00-4.25%, due Dec 30 2pm ET (American Policy Wire via briefing)",
+    "S&P 500 slipped ~0.5% Dec 28 on geopolitics and chip stocks (Boerse Express)"
   ]
 }
