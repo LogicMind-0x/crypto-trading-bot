@@ -712,3 +712,7 @@
 2026-12-30 06:26:06,495 INFO news: bias=0 event_risk=normal | Mixed, no new shock found in the last few hours. Bitcoin remains near 48,000 USD after the Dec 28 US strike on Cuba and rising Treasury yields, offset by three 
 2026-12-30 06:26:07,120 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 06:26:07,120 INFO equity=1142.12 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 07:26:20,174 INFO Starting bot in PAPER mode
+2026-12-30 07:26:26,604 INFO news: bias=0 event_risk=normal | Leaning cautious but no clear fresh shock. Bitcoin is about 0.4% lower near 48,700 USD as the US 10-year yield reached about 5.10% and spot bitcoin ETFs had a s
+2026-12-30 07:26:27,296 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 07:26:27,296 INFO equity=1142.80 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
