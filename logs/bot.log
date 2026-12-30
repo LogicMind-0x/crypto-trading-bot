@@ -748,3 +748,7 @@
 2026-12-30 15:26:22,458 INFO news: bias=0 event_risk=normal | Mixed, no fresh crypto-specific shock found. Bitcoin is steady near 48,900 USD and US tech stocks opened higher, but yields are high (10Y 5.08%) and geopolitica
 2026-12-30 15:26:23,238 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 15:26:23,239 INFO equity=1142.08 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 16:26:07,692 INFO Starting bot in PAPER mode
+2026-12-30 16:26:19,784 INFO news: bias=0 event_risk=normal | Mixed, no fresh crypto-specific shock found. Bitcoin is edging up toward 50,000 USD ahead of the Fed minutes, while 10Y Treasury yields above 5% and January hik
+2026-12-30 16:26:20,514 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 16:26:20,514 INFO equity=1142.74 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
