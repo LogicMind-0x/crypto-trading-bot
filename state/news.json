@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T10:26:18.640822+00:00",
+  "generated_at": "2026-12-30T11:26:01.566427+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mildly soft but no market-wide shock found. Bitcoin was quiet in the 48,000s, US stocks closed slightly lower on Dec 29, and CEX.IO suspended operations after abnormal activity. Fed minutes are due 19:00 UTC, well outside the 2-hour window.",
+  "summary": "Mildly cautious, no fresh market-wide shock found. CEX.IO, a smaller exchange, has paused withdrawals after unusual activity; the Cuba strike and Mt. Gox transfers (Dec 28) and Coinbase theft (Dec 25) are older news. Fed minutes are due 19:00 UTC, well outside the 2-hour window.",
   "headlines": [
-    "Bitcoin about 48,190 USD, 61M USD liquidated in 24h, mostly longs (Gate daily report, Dec 30)",
-    "CEX.IO suspends all operations including withdrawals after abnormal system activity (Gate daily report, Dec 30)",
-    "CFTC plans appeal over court pause on single-stock perpetual futures (Gate daily report, Dec 30)",
-    "Bitcoin holds in the 48,000s ahead of Fed minutes as ETFs face first year of net outflows (crypto briefing, Dec 30)"
+    "CEX.IO pauses fiat, crypto transactions after unusual activity (Crypto Times, Dec 30)",
+    "Bitcoin at $48,542 ahead of Fed minutes release (TokenPost)",
+    "US spot bitcoin ETFs head for first year of net outflows (cryptonews.com)",
+    "FOMC minutes due Dec 30 19:00 UTC (Newsquawk, from earlier run)"
   ]
 }

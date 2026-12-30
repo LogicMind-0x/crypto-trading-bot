@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 10:26 UTC
+# Bot report 2026-12-30 11:26 UTC
 
-- News: bias 0, event risk normal: Mildly soft but no market-wide shock found. Bitcoin was quiet in the 48,000s, US stocks closed slightly lower on Dec 29, and CEX.IO suspended operations after abnormal activity. Fed minutes are due 19:00 UTC, well outside the 2-hour window.
+- News: bias 0, event risk normal: Mildly cautious, no fresh market-wide shock found. CEX.IO, a smaller exchange, has paused withdrawals after unusual activity; the Cuba strike and Mt. Gox transfers (Dec 28) and Coinbase theft (Dec 25) are older news. Fed minutes are due 19:00 UTC, well outside the 2-hour window.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.34 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 10:26 UTC
+- Status: equity=1141.66 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 11:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1133.02 USDT cash=665.83 long=12 short=15
-- Last run: 2026-12-30 10:26 UTC
+- Status: equity=1130.42 USDT cash=665.83 long=12 short=15
+- Last run: 2026-12-30 11:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 
