@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-30T11:26:01.566427+00:00",
+  "generated_at": "2026-12-30T12:26:00.534994+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mildly cautious, no fresh market-wide shock found. CEX.IO, a smaller exchange, has paused withdrawals after unusual activity; the Cuba strike and Mt. Gox transfers (Dec 28) and Coinbase theft (Dec 25) are older news. Fed minutes are due 19:00 UTC, well outside the 2-hour window.",
+  "summary": "No fresh market-wide shock found in the last few hours. CEX.IO, a smaller exchange, still has withdrawals paused after unusual activity. Fed minutes are due 19:00 UTC, more than 6 hours away, so outside the 2-hour window.",
   "headlines": [
+    "CEX.IO withdrawals suspended over unusual activity (crypto.news)",
     "CEX.IO pauses fiat, crypto transactions after unusual activity (Crypto Times, Dec 30)",
-    "Bitcoin at $48,542 ahead of Fed minutes release (TokenPost)",
-    "US spot bitcoin ETFs head for first year of net outflows (cryptonews.com)",
-    "FOMC minutes due Dec 30 19:00 UTC (Newsquawk, from earlier run)"
+    "Federal Reserve minutes dominate a holiday-shortened week (AP/ABC News)"
   ]
 }

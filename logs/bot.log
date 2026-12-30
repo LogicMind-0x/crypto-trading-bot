@@ -732,3 +732,7 @@
 2026-12-30 11:26:10,554 INFO news: bias=0 event_risk=normal | Mildly cautious, no fresh market-wide shock found. CEX.IO, a smaller exchange, has paused withdrawals after unusual activity; the Cuba strike and Mt. Gox transf
 2026-12-30 11:26:11,200 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 11:26:11,201 INFO equity=1141.66 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 12:26:02,439 INFO Starting bot in PAPER mode
+2026-12-30 12:26:08,351 INFO news: bias=0 event_risk=normal | No fresh market-wide shock found in the last few hours. CEX.IO, a smaller exchange, still has withdrawals paused after unusual activity. Fed minutes are due 19:
+2026-12-30 12:26:09,037 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 12:26:09,038 INFO equity=1142.13 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
