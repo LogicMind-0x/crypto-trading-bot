@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 08:26 UTC
+# Bot report 2026-12-30 09:26 UTC
 
-- News: bias 0, event risk normal: Mixed, slightly cautious, with no clear fresh shock. Bitcoin is holding near 48,500 USD, below 49-50K resistance, as US Treasury yields stay above 5% while European shares edge up. Fed minutes are due Dec 30, 19:00 UTC, well outside the 2-hour window.
+- News: bias 0, event risk normal: Mixed, no fresh shock found in the last few hours. Bitcoin is flat over 24h near 48,670 USD, and markets have largely shrugged off the Dec 28 US strike on Cuba. Fed minutes are due Dec 30, 19:00 UTC, well outside the 2-hour window.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.31 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 08:26 UTC
+- Status: equity=1142.26 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 09:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1131.67 USDT cash=665.83 long=12 short=15
-- Last run: 2026-12-30 08:26 UTC
+- Status: equity=1133.28 USDT cash=665.83 long=12 short=15
+- Last run: 2026-12-30 09:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 
