@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 20:26 UTC
+# Bot report 2026-12-30 21:26 UTC
 
-- News: bias 0, event risk normal: Hawkish Fed December minutes (19:00 UTC) have been absorbed: Bitcoin is holding near 48,400 USD, slightly above its level at the release but below the day's high near 49,230. No fresh hack, depeg, regulatory or geopolitical shock was found in this hour's searches, and no high-impact event was found due in the next 2 hours. Bias stays neutral.
+- News: bias -1, event risk normal: Fed minutes (19:00 UTC) were hawkish: nearly all officials saw further rate hikes as possible in 2027. US stocks closed about 0.8-1% lower and BTC slipped from above 49,000 to about 48,200, a mild reaction. No high-impact event found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.61 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 20:26 UTC
+- Status: equity=1143.59 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 21:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1134.52 USDT cash=665.85 long=12 short=15
-- Last run: 2026-12-30 20:26 UTC
+- Status: equity=1133.56 USDT cash=665.85 long=12 short=15
+- Last run: 2026-12-30 21:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 

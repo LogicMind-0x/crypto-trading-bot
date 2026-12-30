@@ -768,3 +768,7 @@
 2026-12-30 20:26:08,258 INFO news: bias=0 event_risk=normal | Hawkish Fed December minutes (19:00 UTC) have been absorbed: Bitcoin is holding near 48,400 USD, slightly above its level at the release but below the day's hig
 2026-12-30 20:26:08,903 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 20:26:08,904 INFO equity=1143.61 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 21:26:16,286 INFO Starting bot in PAPER mode
+2026-12-30 21:26:22,201 INFO news: bias=-1 event_risk=normal | Fed minutes (19:00 UTC) were hawkish: nearly all officials saw further rate hikes as possible in 2027. US stocks closed about 0.8-1% lower and BTC slipped from 
+2026-12-30 21:26:22,887 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 21:26:22,887 INFO equity=1143.59 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
