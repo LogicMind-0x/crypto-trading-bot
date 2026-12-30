@@ -688,3 +688,7 @@
 2026-12-30 00:26:12,656 INFO news: bias=0 event_risk=normal | Mixed, no new shock found in the last few hours. BTC is flat near 48,070 (Bitget, 00:25 UTC), holding in the 48,000s ahead of Fed minutes due Dec 30, 19:00 UTC,
 2026-12-30 00:26:13,345 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 00:26:13,345 INFO equity=1144.27 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 01:26:02,474 INFO Starting bot in PAPER mode
+2026-12-30 01:26:08,421 INFO news: bias=0 event_risk=normal | Mixed, no new shock found. US stocks fell on Dec 29 as bond yields rose above 5% and Fed hike bets built, offset by 147.8M USD of US spot bitcoin ETF inflows on
+2026-12-30 01:26:09,104 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 01:26:09,104 INFO equity=1144.08 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

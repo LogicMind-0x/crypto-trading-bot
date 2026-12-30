@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T00:26:04.492344+00:00",
+  "generated_at": "2026-12-30T01:25:59.767560+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no new shock found in the last few hours. BTC is flat near 48,070 (Bitget, 00:25 UTC), holding in the 48,000s ahead of Fed minutes due Dec 30, 19:00 UTC, with Treasury yields around 5.1% and US spot bitcoin ETFs heading for their first year of net outflows. No high-impact event found within 2 hours.",
+  "summary": "Mixed, no new shock found. US stocks fell on Dec 29 as bond yields rose above 5% and Fed hike bets built, offset by 147.8M USD of US spot bitcoin ETF inflows on Dec 29. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Bitcoin holds in the 48,000s ahead of Fed minutes as ETFs face first year of net outflows (crypto briefing, Dec 30)",
-    "Bitcoin Near 48,000 as Treasury Yields Hit 5.103% (World Today Journal)",
-    "US spot bitcoin ETFs head for first year of net outflows after 7.45 billion USD exit (cryptonews.com)",
-    "Federal Reserve minutes dominate a holiday-shortened week (AP/ABC News)"
+    "US stocks retreat as bond yields rise ahead of Fed minutes (France 24)",
+    "Stocks slide for a second day as 10-year yield pushes above 5% and Fed hike bets build (QUE.com)",
+    "US Bitcoin ETFs see 147.8M USD net inflow, Ethereum ETFs 9.7M USD net outflow on Dec 29 (KuCoin)",
+    "Bitcoin ETFs head for their first year of net outflows (TechBullion)"
   ]
 }
