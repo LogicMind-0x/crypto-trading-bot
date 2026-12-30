@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T09:26:08.758069+00:00",
+  "generated_at": "2026-12-30T10:26:18.640822+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no fresh shock found in the last few hours. Bitcoin is flat over 24h near 48,670 USD, and markets have largely shrugged off the Dec 28 US strike on Cuba. Fed minutes are due Dec 30, 19:00 UTC, well outside the 2-hour window.",
+  "summary": "Mildly soft but no market-wide shock found. Bitcoin was quiet in the 48,000s, US stocks closed slightly lower on Dec 29, and CEX.IO suspended operations after abnormal activity. Fed minutes are due 19:00 UTC, well outside the 2-hour window.",
   "headlines": [
-    "Markets shrug off U.S. strike on Cuba (CNBC, Dec 29)",
-    "Asia's stock markets climb, shrugging off US strikes on Cuba (Al Jazeera, Dec 29)",
-    "Bitcoin nears its worst quarter since 2022 crypto collapse (Bloomberg)",
-    "Fed December meeting minutes due 2 p.m. ET Dec 30 (Investing.com, from earlier run)"
+    "Bitcoin about 48,190 USD, 61M USD liquidated in 24h, mostly longs (Gate daily report, Dec 30)",
+    "CEX.IO suspends all operations including withdrawals after abnormal system activity (Gate daily report, Dec 30)",
+    "CFTC plans appeal over court pause on single-stock perpetual futures (Gate daily report, Dec 30)",
+    "Bitcoin holds in the 48,000s ahead of Fed minutes as ETFs face first year of net outflows (crypto briefing, Dec 30)"
   ]
 }

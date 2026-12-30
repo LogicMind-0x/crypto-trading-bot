@@ -724,3 +724,7 @@
 2026-12-30 09:26:18,902 INFO news: bias=0 event_risk=normal | Mixed, no fresh shock found in the last few hours. Bitcoin is flat over 24h near 48,670 USD, and markets have largely shrugged off the Dec 28 US strike on Cuba.
 2026-12-30 09:26:19,538 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 09:26:19,538 INFO equity=1142.26 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 10:26:21,327 INFO Starting bot in PAPER mode
+2026-12-30 10:26:27,445 INFO news: bias=0 event_risk=normal | Mildly soft but no market-wide shock found. Bitcoin was quiet in the 48,000s, US stocks closed slightly lower on Dec 29, and CEX.IO suspended operations after a
+2026-12-30 10:26:28,076 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 10:26:28,077 INFO equity=1142.34 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
