@@ -736,3 +736,7 @@
 2026-12-30 12:26:08,351 INFO news: bias=0 event_risk=normal | No fresh market-wide shock found in the last few hours. CEX.IO, a smaller exchange, still has withdrawals paused after unusual activity. Fed minutes are due 19:
 2026-12-30 12:26:09,037 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 12:26:09,038 INFO equity=1142.13 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 13:26:18,200 INFO Starting bot in PAPER mode
+2026-12-30 13:26:23,892 INFO news: bias=0 event_risk=normal | Mixed, no fresh market-wide shock found. Bitcoin is steady around 48,600 USD below 50,000 resistance, with small ETF outflows on Dec 29 and Treasury yields abov
+2026-12-30 13:26:24,524 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 13:26:24,524 INFO equity=1142.50 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
