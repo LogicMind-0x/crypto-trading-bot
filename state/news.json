@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-30T18:25:52.975442+00:00",
+  "generated_at": "2026-12-30T19:26:15.944390+00:00",
   "bias": 0,
-  "event_risk": "high",
-  "summary": "Fed December minutes are due at 19:00 UTC, about 35 minutes away, so event risk is high. Headlines have Bitcoin around 48,500-49,000 USD going into the release, with ETF flows mixed and no fresh crypto-specific shock found. Direction depends on the minutes, so bias stays neutral.",
+  "event_risk": "normal",
+  "summary": "Fed December minutes came out at 19:00 UTC and read hawkish: nearly all participants saw more rate hikes as possibly appropriate. A January hike was already largely priced in and Bitcoin barely moved in the first 25 minutes (about 48,300 to 48,230 USD), so bias stays neutral with a slight bearish lean. The scheduled event has passed, so event risk is back to normal.",
   "headlines": [
-    "Primer: FOMC Minutes due Wednesday December 30th at 19:00GMT (Newsquawk)",
-    "Bitcoin climbs above $49,000 ahead of Fed minutes (World Today Journal)",
-    "Bitcoin at $48,542 ahead of Fed minutes release (TokenPost)",
-    "Bitcoin holds in the $48,000s as ETFs face first year of net outflows (agentic-blog crypto briefing)"
+    "Fed Minutes Show Nearly All Participants Saw More Rate Hikes as Possible (Bloomingbit)",
+    "Fed Minutes Land Wednesday With January Hike Odds at 85% (Longbridge)",
+    "Bitcoin Pushes Toward 50,000 Ahead of FOMC Minutes (Cointelegraph)"
   ]
 }
