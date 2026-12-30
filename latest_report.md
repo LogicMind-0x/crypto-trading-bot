@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 22:26 UTC
+# Bot report 2026-12-30 23:26 UTC
 
-- News: bias -1, event risk normal: Fed minutes (19:00 UTC) were hawkish: officials floated further and possibly larger rate hikes into 2027 as inflation stalls near 3.8%. The reaction in crypto is mild, with BTC holding above 48,000. No new shock found since, and no high-impact event found due in the next 2 hours.
+- News: bias -1, event risk normal: Fed minutes (19:00 UTC) were hawkish, with officials floating further and possibly larger rate hikes into 2027 as inflation stalls near 3.8%. Crypto's reaction is mild, with BTC around 48,000. US strikes on Cuba and Houthi attacks on Saudi energy sites have not shaken markets (oil fell over 1%), and no high-impact event was found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.43 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 22:26 UTC
+- Status: equity=1141.51 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 23:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.46 USDT cash=665.86 long=12 short=15
-- Last run: 2026-12-30 22:26 UTC
+- Status: equity=1130.98 USDT cash=665.87 long=12 short=15
+- Last run: 2026-12-30 23:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 
