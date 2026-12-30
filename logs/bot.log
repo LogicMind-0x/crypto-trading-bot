@@ -684,3 +684,7 @@
 2026-12-29 23:26:17,900 INFO news: bias=0 event_risk=normal | Mixed, no new shock found. US stocks closed lower on Dec 29 on big-tech weakness, with the 10-year yield around 5.1%, offset by a three-session US spot bitcoin 
 2026-12-29 23:26:18,560 INFO targets for 2026-12-28: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.7%'}
 2026-12-29 23:26:18,560 INFO equity=1144.38 USDT cash=1030.39 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 00:26:06,774 INFO Starting bot in PAPER mode
+2026-12-30 00:26:12,656 INFO news: bias=0 event_risk=normal | Mixed, no new shock found in the last few hours. BTC is flat near 48,070 (Bitget, 00:25 UTC), holding in the 48,000s ahead of Fed minutes due Dec 30, 19:00 UTC,
+2026-12-30 00:26:13,345 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 00:26:13,345 INFO equity=1144.27 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
