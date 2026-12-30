@@ -716,3 +716,7 @@
 2026-12-30 07:26:26,604 INFO news: bias=0 event_risk=normal | Leaning cautious but no clear fresh shock. Bitcoin is about 0.4% lower near 48,700 USD as the US 10-year yield reached about 5.10% and spot bitcoin ETFs had a s
 2026-12-30 07:26:27,296 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 07:26:27,296 INFO equity=1142.80 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 08:25:55,938 INFO Starting bot in PAPER mode
+2026-12-30 08:26:01,603 INFO news: bias=0 event_risk=normal | Mixed, slightly cautious, with no clear fresh shock. Bitcoin is holding near 48,500 USD, below 49-50K resistance, as US Treasury yields stay above 5% while Euro
+2026-12-30 08:26:02,295 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 08:26:02,295 INFO equity=1142.31 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
