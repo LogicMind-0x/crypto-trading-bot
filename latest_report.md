@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 14:26 UTC
+# Bot report 2026-12-30 15:26 UTC
 
-- News: bias 0, event risk normal: Mixed, no fresh market-wide shock found. Bitcoin is steady near 48,900 USD ahead of Fed minutes, with a hawkish Fed backdrop. A US judge suspended CFTC approvals for single-stock perps on Dec 29, which does not directly affect BTC/ETH/SOL. Fed minutes are due 19:00 UTC, about 4.5 hours away, outside the 2-hour window.
+- News: bias 0, event risk normal: Mixed, no fresh crypto-specific shock found. Bitcoin is steady near 48,900 USD and US tech stocks opened higher, but yields are high (10Y 5.08%) and geopolitical tension (US strikes on Cuba, Iran threat) continues. Fed minutes are due 19:00 UTC, about 3.5 hours away, outside the 2-hour window.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.42 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 14:26 UTC
+- Status: equity=1142.08 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1130.37 USDT cash=665.83 long=12 short=15
-- Last run: 2026-12-30 14:26 UTC
+- Status: equity=1132.79 USDT cash=665.83 long=12 short=15
+- Last run: 2026-12-30 15:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 

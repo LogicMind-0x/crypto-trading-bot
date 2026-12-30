@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T14:26:18.850452+00:00",
+  "generated_at": "2026-12-30T15:26:08.416931+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no fresh market-wide shock found. Bitcoin is steady near 48,900 USD ahead of Fed minutes, with a hawkish Fed backdrop. A US judge suspended CFTC approvals for single-stock perps on Dec 29, which does not directly affect BTC/ETH/SOL. Fed minutes are due 19:00 UTC, about 4.5 hours away, outside the 2-hour window.",
+  "summary": "Mixed, no fresh crypto-specific shock found. Bitcoin is steady near 48,900 USD and US tech stocks opened higher, but yields are high (10Y 5.08%) and geopolitical tension (US strikes on Cuba, Iran threat) continues. Fed minutes are due 19:00 UTC, about 3.5 hours away, outside the 2-hour window.",
   "headlines": [
-    "FOMC minutes due Dec 30 2:00 pm ET; about 85% odds of a January hike (CoinGabbar)",
-    "US court suspends CFTC approvals for single-stock perps at Kalshi, Bitnomial, Coinbase (CryptoTicker)",
-    "Bitcoin price near $48,600, heads for worst year since 2022 (Bitcoin Magazine)"
+    "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes (MarketScreener)",
+    "Futures flat ahead of Fed minutes, oil slides over 2% (ZeroHedge)",
+    "Fed minutes land Wednesday with January hike odds at 85% (Longbridge)"
   ]
 }
