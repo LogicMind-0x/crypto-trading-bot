@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T01:25:59.767560+00:00",
+  "generated_at": "2026-12-30T02:26:14.147024+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no new shock found. US stocks fell on Dec 29 as bond yields rose above 5% and Fed hike bets built, offset by 147.8M USD of US spot bitcoin ETF inflows on Dec 29. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Mixed, no new shock found in the last few hours. US stocks fell on Dec 29 and the 10-year yield rose to about 5.1%, with Fed hike bets high, offset by three straight days of US spot bitcoin ETF inflows (147.8M USD on Dec 28). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "US stocks retreat as bond yields rise ahead of Fed minutes (France 24)",
-    "Stocks slide for a second day as 10-year yield pushes above 5% and Fed hike bets build (QUE.com)",
-    "US Bitcoin ETFs see 147.8M USD net inflow, Ethereum ETFs 9.7M USD net outflow on Dec 29 (KuCoin)",
-    "Bitcoin ETFs head for their first year of net outflows (TechBullion)"
+    "Stocks slip for a second day as chip shares slide and Treasury yields climb (QUE.com)",
+    "Bitcoin slips to 48,500 as bond yields jump despite 148M USD of ETF inflows (BBN Times)",
+    "FOMC minutes due Wednesday December 30 at 19:00 GMT (Newsquawk)",
+    "Brazil Bitcoin exchange sees 5.2M USD suspicious outflows, hack not confirmed (elixirevo crypto briefing)"
   ]
 }

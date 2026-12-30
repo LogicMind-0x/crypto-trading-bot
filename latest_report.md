@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 01:26 UTC
+# Bot report 2026-12-30 02:26 UTC
 
-- News: bias 0, event risk normal: Mixed, no new shock found. US stocks fell on Dec 29 as bond yields rose above 5% and Fed hike bets built, offset by 147.8M USD of US spot bitcoin ETF inflows on Dec 29. No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
+- News: bias 0, event risk normal: Mixed, no new shock found in the last few hours. US stocks fell on Dec 29 and the 10-year yield rose to about 5.1%, with Fed hike bets high, offset by three straight days of US spot bitcoin ETF inflows (147.8M USD on Dec 28). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1144.08 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 01:26 UTC
+- Status: equity=1143.85 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 02:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1129.85 USDT cash=665.74 long=12 short=15
-- Last run: 2026-12-30 01:26 UTC
+- Status: equity=1131.26 USDT cash=665.76 long=12 short=15
+- Last run: 2026-12-30 02:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 

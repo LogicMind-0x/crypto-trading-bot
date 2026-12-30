@@ -692,3 +692,7 @@
 2026-12-30 01:26:08,421 INFO news: bias=0 event_risk=normal | Mixed, no new shock found. US stocks fell on Dec 29 as bond yields rose above 5% and Fed hike bets built, offset by 147.8M USD of US spot bitcoin ETF inflows on
 2026-12-30 01:26:09,104 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
 2026-12-30 01:26:09,104 INFO equity=1144.08 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-30 02:26:16,013 INFO Starting bot in PAPER mode
+2026-12-30 02:26:22,085 INFO news: bias=0 event_risk=normal | Mixed, no new shock found in the last few hours. US stocks fell on Dec 29 and the 10-year yield rose to about 5.1%, with Fed hike bets high, offset by three str
+2026-12-30 02:26:22,778 INFO targets for 2026-12-29: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.7%'}
+2026-12-30 02:26:22,778 INFO equity=1143.85 USDT cash=1030.40 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
