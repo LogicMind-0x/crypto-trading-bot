@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T02:26:14.147024+00:00",
+  "generated_at": "2026-12-30T03:26:00.530981+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed, no new shock found in the last few hours. US stocks fell on Dec 29 and the 10-year yield rose to about 5.1%, with Fed hike bets high, offset by three straight days of US spot bitcoin ETF inflows (147.8M USD on Dec 28). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
+  "summary": "Mixed, no new shock found. Bitcoin is near 48,000 USD in extreme fear, with rising bond yields and 83-85% odds of a January Fed hike, offset by three straight sessions of US spot bitcoin ETF inflows (449.4M USD, latest 147.9M on Dec 28). No high-impact event found within 2 hours; Fed minutes are due Dec 30, 19:00 UTC.",
   "headlines": [
-    "Stocks slip for a second day as chip shares slide and Treasury yields climb (QUE.com)",
+    "BTC could break 51K resistance if demand stays firm; ETFs took in 449.4M USD over three sessions (FXStreet)",
+    "Fed minutes due Dec 30, 2 p.m. ET; markets price 83-85% odds of a January hike (elixirevo crypto briefing)",
     "Bitcoin slips to 48,500 as bond yields jump despite 148M USD of ETF inflows (BBN Times)",
-    "FOMC minutes due Wednesday December 30 at 19:00 GMT (Newsquawk)",
     "Brazil Bitcoin exchange sees 5.2M USD suspicious outflows, hack not confirmed (elixirevo crypto briefing)"
   ]
 }
