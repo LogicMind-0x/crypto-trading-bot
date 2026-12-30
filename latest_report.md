@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 16:26 UTC
+# Bot report 2026-12-30 17:26 UTC
 
-- News: bias 0, event risk normal: Mixed, no fresh crypto-specific shock found. Bitcoin is edging up toward 50,000 USD ahead of the Fed minutes, while 10Y Treasury yields above 5% and January hike odds weigh. Fed minutes are due 19:00 UTC, about 2.5 hours away, just outside the 2-hour window.
+- News: bias 0, event risk high: Fed December minutes are due at 19:00 UTC, about 1.5 hours away, with markets pricing roughly an 85% chance of a January hike, so event risk is high. No fresh crypto-specific shock was found; BTC trades near 48,600 USD, up about 1% since 00:00 UTC. Direction is unclear, so bias stays neutral.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.74 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 16:26 UTC
+- Status: equity=1143.15 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-30 17:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1134.64 USDT cash=665.84 long=12 short=15
-- Last run: 2026-12-30 16:26 UTC
+- Status: equity=1135.75 USDT cash=665.84 long=12 short=15
+- Last run: 2026-12-30 17:26 UTC
 - Halted: False 
 - Closed trades: 27, wins 10, total P&L -13.50 USDT
 
