@@ -820,3 +820,7 @@
 2026-12-31 09:26:05,855 INFO news: bias=0 event_risk=normal | Mixed. BTC broke above 51,000 on a short squeeze and a Bitcoin quantum-upgrade compromise, but Fed minutes on Dec 30 signalled more rate hikes, US stocks fell f
 2026-12-31 09:26:06,502 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 09:26:06,502 INFO equity=1139.13 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 10:26:12,603 INFO Starting bot in PAPER mode
+2026-12-31 10:26:18,120 INFO news: bias=0 event_risk=normal | Mixed. BTC moved above 51,000 on a short squeeze and a quantum-upgrade compromise, but hawkish Fed minutes, a third day of US stock losses and a dollar near a 2
+2026-12-31 10:26:18,754 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 10:26:18,754 INFO equity=1138.88 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
