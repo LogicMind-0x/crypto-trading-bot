@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 16:26 UTC
+# Bot report 2026-12-31 17:26 UTC
 
-- News: bias -1, event risk normal: Risk-off. Oil is up 5-6% on a report that Trump is weighing major new strikes on Iran, and new metal tariffs were announced. BTC fell about 3% in roughly two hours on heavy volume, from near 50,900 to 49,400, losing 50,000. No strike confirmed, and no FOMC, CPI or NFP found within 2 hours; same-day ETF flows were not found.
+- News: bias -1, event risk normal: Still risk-off. Oil is up about 5-6% on a report that Trump is weighing major new strikes on Iran; no strike confirmed. BTC extended its fall from about 51,000 to a low near 48,830 last hour and is now around 49,200. No FOMC, CPI or NFP found within 2 hours; same-day ETF flows were not found.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.92 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 16:26 UTC
+- Status: equity=1142.21 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 17:25 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1122.32 USDT cash=711.59 long=12 short=14
-- Last run: 2026-12-31 16:26 UTC
+- Status: equity=1123.20 USDT cash=711.59 long=12 short=14
+- Last run: 2026-12-31 17:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 

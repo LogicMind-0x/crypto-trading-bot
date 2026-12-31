@@ -848,3 +848,7 @@
 2026-12-31 16:26:09,298 INFO news: bias=-1 event_risk=normal | Risk-off. Oil is up 5-6% on a report that Trump is weighing major new strikes on Iran, and new metal tariffs were announced. BTC fell about 3% in roughly two ho
 2026-12-31 16:26:09,948 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 16:26:09,949 INFO equity=1141.92 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 17:25:51,853 INFO Starting bot in PAPER mode
+2026-12-31 17:25:57,585 INFO news: bias=-1 event_risk=normal | Still risk-off. Oil is up about 5-6% on a report that Trump is weighing major new strikes on Iran; no strike confirmed. BTC extended its fall from about 51,000 
+2026-12-31 17:25:58,219 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 17:25:58,219 INFO equity=1142.21 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
