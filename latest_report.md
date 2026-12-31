@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 02:26 UTC
+# Bot report 2026-12-31 03:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is up about 7% in 24h to about 51,400, driven mainly by a short squeeze (about 350M USD of shorts liquidated) in thin year-end trading, with no confirmed cause. Against that, Fed minutes point to further hikes, ETF flows were slightly negative on Dec 29, and US strikes on Cuba are a background risk that markets have largely shrugged off. No high-impact event is due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed. BTC is holding near 50,900 after a jump to about 51,700, driven by roughly 350M USD of short liquidations and a developer compromise on Bitcoin's quantum-security upgrade, but the move has stalled for the last few hours. Against that, Fed minutes showed nearly all policymakers expect further rate hikes. No high-impact event found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1137.92 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 02:26 UTC
+- Status: equity=1138.30 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 03:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1125.86 USDT cash=711.48 long=12 short=14
-- Last run: 2026-12-31 02:26 UTC
+- Status: equity=1125.88 USDT cash=711.49 long=12 short=14
+- Last run: 2026-12-31 03:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 
