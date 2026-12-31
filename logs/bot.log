@@ -864,3 +864,7 @@
 2026-12-31 20:25:59,021 INFO news: bias=-1 event_risk=normal | Still risk-off. Oil is up about 6% on reports that Trump is weighing major new strikes on Iran, and Tehran says its forces are 'locked and loaded'. No new strik
 2026-12-31 20:25:59,664 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 20:25:59,664 INFO equity=1142.08 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 21:26:08,617 INFO Starting bot in PAPER mode
+2026-12-31 21:26:14,126 INFO news: bias=-1 event_risk=normal | Still risk-off. Oil closed the year up sharply (about 6% today) on reports that Trump is weighing renewed strikes on Iran; Trump says no decision has been made,
+2026-12-31 21:26:14,752 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 21:26:14,753 INFO equity=1141.38 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

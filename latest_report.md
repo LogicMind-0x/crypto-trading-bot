@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 20:26 UTC
+# Bot report 2026-12-31 21:26 UTC
 
-- News: bias -1, event risk normal: Still risk-off. Oil is up about 6% on reports that Trump is weighing major new strikes on Iran, and Tehran says its forces are 'locked and loaded'. No new strike found confirmed. BTC has been steady near 49,300 for several hours. No scheduled FOMC, CPI or NFP expected within 2 hours (New Year's Eve); same-day ETF flows were not found.
+- News: bias -1, event risk normal: Still risk-off. Oil closed the year up sharply (about 6% today) on reports that Trump is weighing renewed strikes on Iran; Trump says no decision has been made, and no new strike was found confirmed. BTC fell from about 50,900 to a 48,800 low earlier today and has since steadied near 49,400. No FOMC, CPI or NFP expected within 2 hours (New Year's Eve); same-day ETF flows were not found.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1142.08 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 20:25 UTC
+- Status: equity=1141.38 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 21:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1123.57 USDT cash=711.59 long=12 short=14
-- Last run: 2026-12-31 20:26 UTC
+- Status: equity=1122.34 USDT cash=711.59 long=12 short=14
+- Last run: 2026-12-31 21:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 
