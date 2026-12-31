@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-31T07:26:06.409655+00:00",
+  "generated_at": "2026-12-31T08:26:17.488523+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. A short squeeze took BTC above 51,000 in thin New Year's Eve trading, against hawkish Fed minutes and heavy 2026 ETF outflows. The US strike on Cuba (Dec 28) is no longer fresh news. No high-impact event found due in the next 2 hours.",
+  "summary": "Mixed. BTC rose about 7% in 24h to around 51,000 on a short squeeze, a Bitcoin developer agreement on the quantum upgrade and 53M USD of ETF inflows on Dec 30, but sell orders are reported at 50,000-52,000 and markets expect a January Fed hike. No fresh shock and no high-impact event found due in the next 2 hours.",
   "headlines": [
-    "Bitcoin jumps above 51,000, ZEC and DASH lead (CoinDesk)",
-    "Bitcoin briefly tops 51K as 350M USD in BTC shorts liquidated (Cointelegraph)",
-    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)",
-    "Bitcoin and Ether ETFs log heavy outflows in 2026 (Crypto Briefing)"
+    "Bitcoin rallies on quantum upgrade talks and 343M USD of short liquidations (crypto.news)",
+    "US spot Bitcoin ETFs took in 53.2M USD on Dec 30 (crypto.news)",
+    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)"
   ]
 }
