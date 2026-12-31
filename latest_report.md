@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 10:26 UTC
+# Bot report 2026-12-31 11:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC moved above 51,000 on a short squeeze and a quantum-upgrade compromise, but hawkish Fed minutes, a third day of US stock losses and a dollar near a 22-month high weigh against it. US jobless claims are due 13:30 UTC, outside the 2-hour window; holiday liquidity is thin.
+- News: bias 0, event risk normal: Mixed. BTC pushed above 51,000 on a roughly 600M USD short squeeze, but hawkish Fed minutes, a third day of US stock losses and a dip in Asian stocks in thin trading weigh against it. US jobless claims are due 13:30 UTC, a second-tier release just over 2 hours away.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1138.88 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 10:26 UTC
+- Status: equity=1138.23 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 11:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1121.97 USDT cash=711.57 long=12 short=14
-- Last run: 2026-12-31 10:26 UTC
+- Status: equity=1120.41 USDT cash=711.57 long=12 short=14
+- Last run: 2026-12-31 11:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 

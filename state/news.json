@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-31T10:26:10.173849+00:00",
+  "generated_at": "2026-12-31T11:25:54.200814+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC moved above 51,000 on a short squeeze and a quantum-upgrade compromise, but hawkish Fed minutes, a third day of US stock losses and a dollar near a 22-month high weigh against it. US jobless claims are due 13:30 UTC, outside the 2-hour window; holiday liquidity is thin.",
+  "summary": "Mixed. BTC pushed above 51,000 on a roughly 600M USD short squeeze, but hawkish Fed minutes, a third day of US stock losses and a dip in Asian stocks in thin trading weigh against it. US jobless claims are due 13:30 UTC, a second-tier release just over 2 hours away.",
   "headlines": [
-    "Short Squeeze Pushes Bitcoin Above 51,000 on New Year's Eve (FX Leaders)",
-    "U.S. Stocks Drop for Third Consecutive Day as Fed Minutes Signal Further Rate Hikes (KuCoin)",
+    "Bitcoin crosses 51,000 as crypto short sellers lose 600 million (NewsBytes)",
+    "Wall Street Falls as Fed Minutes Signal More Rate Hikes (Eurasia Business News)",
+    "Asian Stocks Dip in Thin Trading, Dollar Steadies (Swissinfo/Bloomberg)",
     "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)",
-    "China PMI & US Jobless Claims Daily Market Update Dec 31 2026 (NDFX)"
+    "Preview: US Jobless Claims 31 Dec 2026 (1Trader)"
   ]
 }
