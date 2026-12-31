@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 06:26 UTC
+# Bot report 2026-12-31 07:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC hit about 51,700 overnight on a short squeeze and then eased to around 50,900 in thin New Year's Eve trading. Hawkish Fed minutes keep a January hike in play and a Bittensor (TAO) hack is reported. No high-impact event found due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed. A short squeeze took BTC above 51,000 in thin New Year's Eve trading, against hawkish Fed minutes and heavy 2026 ETF outflows. The US strike on Cuba (Dec 28) is no longer fresh news. No high-impact event found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1137.69 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 06:26 UTC
+- Status: equity=1138.26 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 07:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1122.89 USDT cash=711.53 long=12 short=14
-- Last run: 2026-12-31 06:26 UTC
+- Status: equity=1122.44 USDT cash=711.54 long=12 short=14
+- Last run: 2026-12-31 07:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 

@@ -808,3 +808,7 @@
 2026-12-31 06:26:10,088 INFO news: bias=0 event_risk=normal | Mixed. BTC hit about 51,700 overnight on a short squeeze and then eased to around 50,900 in thin New Year's Eve trading. Hawkish Fed minutes keep a January hike
 2026-12-31 06:26:10,776 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 06:26:10,777 INFO equity=1137.69 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 07:26:08,922 INFO Starting bot in PAPER mode
+2026-12-31 07:26:14,645 INFO news: bias=0 event_risk=normal | Mixed. A short squeeze took BTC above 51,000 in thin New Year's Eve trading, against hawkish Fed minutes and heavy 2026 ETF outflows. The US strike on Cuba (Dec
+2026-12-31 07:26:15,626 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 07:26:15,626 INFO equity=1138.26 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

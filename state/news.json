@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-31T06:26:02.367296+00:00",
+  "generated_at": "2026-12-31T07:26:06.409655+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC hit about 51,700 overnight on a short squeeze and then eased to around 50,900 in thin New Year's Eve trading. Hawkish Fed minutes keep a January hike in play and a Bittensor (TAO) hack is reported. No high-impact event found due in the next 2 hours.",
+  "summary": "Mixed. A short squeeze took BTC above 51,000 in thin New Year's Eve trading, against hawkish Fed minutes and heavy 2026 ETF outflows. The US strike on Cuba (Dec 28) is no longer fresh news. No high-impact event found due in the next 2 hours.",
   "headlines": [
-    "Short squeeze pushes Bitcoin above 51,000 on New Year's Eve (FX Leaders)",
+    "Bitcoin jumps above 51,000, ZEC and DASH lead (CoinDesk)",
     "Bitcoin briefly tops 51K as 350M USD in BTC shorts liquidated (Cointelegraph)",
-    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)"
+    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)",
+    "Bitcoin and Ether ETFs log heavy outflows in 2026 (Crypto Briefing)"
   ]
 }
