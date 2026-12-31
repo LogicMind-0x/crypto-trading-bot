@@ -872,3 +872,7 @@
 2026-12-31 22:26:02,912 INFO news: bias=-1 event_risk=normal | Still risk-off into year end. Trump says no decision has been made on renewed large-scale strikes on Iran; Brent surged about 6% to around 89, futures slid, and
 2026-12-31 22:26:03,570 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 22:26:03,571 INFO equity=1140.61 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 23:26:00,784 INFO Starting bot in PAPER mode
+2026-12-31 23:26:06,513 INFO news: bias=-1 event_risk=normal | Risk-off into year end. Oil jumped about 5-6% (Brent near 89) on reports that Trump is weighing new Iran strikes; Trump says no decision has been made, and no n
+2026-12-31 23:26:07,165 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 23:26:07,166 INFO equity=1141.71 USDT cash=1030.44 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

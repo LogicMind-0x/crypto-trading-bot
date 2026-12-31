@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T22:25:54.873752+00:00",
+  "generated_at": "2026-12-31T23:25:58.643334+00:00",
   "bias": -1,
   "event_risk": "normal",
-  "summary": "Still risk-off into year end. Trump says no decision has been made on renewed large-scale strikes on Iran; Brent surged about 6% to around 89, futures slid, and no new strike was found confirmed. BTC fell from about 50,800 to 48,900 earlier today and has recovered part of it to near 49,700. No FOMC, CPI or NFP found due within 2 hours; same-day ETF flows were not found.",
+  "summary": "Risk-off into year end. Oil jumped about 5-6% (Brent near 89) on reports that Trump is weighing new Iran strikes; Trump says no decision has been made, and no new strike was found confirmed. BTC dropped below 49,000 around 16:00 UTC, triggering about 145M of long liquidations, and is near 49,300 now. No FOMC, CPI or NFP found due within 2 hours (US holiday on Jan 1).",
   "headlines": [
-    "Trump: 'We haven't made a decision' on new Iran strikes (Axios)",
-    "Brent surges 6% to 89.42 as Trump says no decision yet on Iran strikes (Tilt)",
-    "Futures slide, oil and copper soar on Iran strike threat, metal tariffs (ZeroHedge)",
+    "Oil Prices Jump As Trump Says He Hasn't Made Decision On Further Strikes In Iran (Forbes)",
+    "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (CNBC)",
+    "Bitcoin Drops Below $49,000, Triggering $145M in Long Liquidations (Tilt)",
     "Bitcoin and Ether ETFs log heavy outflows in 2026 (Crypto Briefing)"
   ]
 }
