@@ -796,3 +796,7 @@
 2026-12-31 03:26:31,457 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 50,900 after a jump to about 51,700, driven by roughly 350M USD of short liquidations and a developer compromise on Bitcoin's quantum
 2026-12-31 03:26:32,205 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 03:26:32,206 INFO equity=1138.30 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 04:26:06,588 INFO Starting bot in PAPER mode
+2026-12-31 04:26:14,510 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding around 51,200 after a short squeeze lifted it from about 48,300 to a 51,700 high overnight. No confirmed fundamental trigger has emerged, 
+2026-12-31 04:26:15,202 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 04:26:15,202 INFO equity=1137.89 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
