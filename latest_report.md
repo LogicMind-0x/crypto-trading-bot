@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 14:26 UTC
+# Bot report 2026-12-31 15:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is holding near 50,800, flat over the last few hours after a short squeeze above 50,000, while oil is up 5-6% on reports that Trump is weighing new Iran strikes and US stock futures slipped before the open. US jobless claims were due at 13:30 UTC; the result was not found, but BTC barely moved after it. No FOMC, CPI or NFP found within 2 hours.
+- News: bias 0, event risk normal: Mixed to slightly soft. Oil is up 5-6% on reports that Trump is weighing new Iran strikes, new metal tariffs were announced, and US stock futures slid. BTC slipped about 1% after the US open to near 50,400, an orderly move rather than a shock. No FOMC, CPI or NFP found within 2 hours; same-day ETF flow data was not found.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1137.36 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 14:26 UTC
+- Status: equity=1139.21 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1116.15 USDT cash=711.58 long=12 short=14
-- Last run: 2026-12-31 14:26 UTC
+- Status: equity=1117.71 USDT cash=711.58 long=12 short=14
+- Last run: 2026-12-31 15:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 

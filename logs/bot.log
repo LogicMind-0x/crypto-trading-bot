@@ -840,3 +840,7 @@
 2026-12-31 14:26:15,382 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 50,800, flat over the last few hours after a short squeeze above 50,000, while oil is up 5-6% on reports that Trump is weighing new I
 2026-12-31 14:26:16,083 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 14:26:16,084 INFO equity=1137.36 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 15:26:01,064 INFO Starting bot in PAPER mode
+2026-12-31 15:26:07,729 INFO news: bias=0 event_risk=normal | Mixed to slightly soft. Oil is up 5-6% on reports that Trump is weighing new Iran strikes, new metal tariffs were announced, and US stock futures slid. BTC slip
+2026-12-31 15:26:08,398 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 15:26:08,398 INFO equity=1139.21 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
