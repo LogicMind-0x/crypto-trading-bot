@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 04:26 UTC
+# Bot report 2026-12-31 05:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC is holding around 51,200 after a short squeeze lifted it from about 48,300 to a 51,700 high overnight. No confirmed fundamental trigger has emerged, sell orders are reported stacked at 50,000-52,000, and hawkish Fed minutes keep a January hike in play. No high-impact event found due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed. BTC jumped overnight to about 51,700 on a short squeeze (about 350M USD of shorts liquidated) and a developer compromise on the Waystone quantum upgrade, then pulled back toward 50,900 in thin New Year's Eve trading. Hawkish Fed minutes keep a January hike in play. No high-impact event found due in the next 2 hours; US jobless claims come later today.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1137.89 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 04:26 UTC
+- Status: equity=1137.93 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 05:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1125.51 USDT cash=711.50 long=12 short=14
-- Last run: 2026-12-31 04:26 UTC
+- Status: equity=1124.14 USDT cash=711.51 long=12 short=14
+- Last run: 2026-12-31 05:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 
