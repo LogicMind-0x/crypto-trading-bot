@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-31T12:26:27.167245+00:00",
+  "generated_at": "2026-12-31T13:26:10.108885+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC is holding near 50,900 after a short squeeze and 53M USD of ETF inflows on Dec 30, but oil jumped over 5% on reports that Trump is weighing new Iran strikes (no decision made), US stock futures are down about 0.4% and Fed minutes were hawkish. US jobless claims are due 13:30 UTC, a second-tier release; no FOMC, CPI or NFP within 2 hours.",
+  "summary": "Mixed. BTC is flat over the last few hours near 50,900 and up about 5% in 24h, but oil is up 4-6% on a report that Trump is weighing new Iran strikes (no final decision), US stock futures are down 0.3-0.5% and the US 10-year yield is around 5.13%. US jobless claims are due 13:30 UTC, a second-tier release; no FOMC, CPI or NFP found within 2 hours.",
   "headlines": [
-    "Dow futures fall over 290 points as oil surges on Iran report (Invezz)",
-    "BTC reclaims 51K even as Trump weighs fresh strikes on Iran (CoinGape)",
-    "Bitcoin rallies on quantum upgrade talks and 343M USD of short liquidations (crypto.news)",
-    "Almost all Fed officials see more rate hikes ahead (Benzinga)"
+    "Oil jumps on Iran report, copper surges on tariffs; Bitcoin up 4.4% (Bloomberg via swissinfo)",
+    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran (CNBC)",
+    "S&P 500 futures fall 0.46% as oil jumps on Iran (Swingfolio)"
   ]
 }
