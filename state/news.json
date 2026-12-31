@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T01:26:08.170174+00:00",
+  "generated_at": "2026-12-31T02:25:59.686888+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC extended its jump to about 51,500 (from about 48,200 late on Dec 30), helped by short covering and a post-quantum upgrade proposal (Waystone), in thin year-end trading. Against that, Fed minutes were hawkish (further hikes likely), the S&P 500 fell 0.8% and spot BTC ETFs had a 12.6M outflow on Dec 29. China PMI is due 01:30 UTC but is not a high-impact crypto event.",
+  "summary": "Mixed. BTC is up about 7% in 24h to about 51,400, driven mainly by a short squeeze (about 350M USD of shorts liquidated) in thin year-end trading, with no confirmed cause. Against that, Fed minutes point to further hikes, ETF flows were slightly negative on Dec 29, and US strikes on Cuba are a background risk that markets have largely shrugged off. No high-impact event is due in the next 2 hours.",
   "headlines": [
-    "Bitcoin climbs 5.6% back above 50,000 despite hawkish Fed minutes (The Circuitry)",
-    "BTC surges in late session: Waystone news, 32.3M shorts liquidated (Longbridge)",
-    "S&P 500 down 0.84%; spot BTC ETFs lose 12.62M on Dec 29 (The Circuitry)",
-    "China PMIs due after impactful FOMC minutes (investingLive)"
+    "Bitcoin briefly exceeds 51,000 as short liquidations near 350M (TokenPost)",
+    "Bitcoin tops 51,000 in short squeeze; spot ETFs lost 12.7M on Dec 29 (CryptoTicker)",
+    "Fed minutes point to further rate increases being likely (CryptoTicker)",
+    "Markets shrug off U.S. strike on Cuba (CNBC)"
   ]
 }

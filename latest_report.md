@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 01:26 UTC
+# Bot report 2026-12-31 02:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC extended its jump to about 51,500 (from about 48,200 late on Dec 30), helped by short covering and a post-quantum upgrade proposal (Waystone), in thin year-end trading. Against that, Fed minutes were hawkish (further hikes likely), the S&P 500 fell 0.8% and spot BTC ETFs had a 12.6M outflow on Dec 29. China PMI is due 01:30 UTC but is not a high-impact crypto event.
+- News: bias 0, event risk normal: Mixed. BTC is up about 7% in 24h to about 51,400, driven mainly by a short squeeze (about 350M USD of shorts liquidated) in thin year-end trading, with no confirmed cause. Against that, Fed minutes point to further hikes, ETF flows were slightly negative on Dec 29, and US strikes on Cuba are a background risk that markets have largely shrugged off. No high-impact event is due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1136.89 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 01:26 UTC
+- Status: equity=1137.92 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 02:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1123.08 USDT cash=711.47 long=12 short=14
-- Last run: 2026-12-31 01:26 UTC
+- Status: equity=1125.86 USDT cash=711.48 long=12 short=14
+- Last run: 2026-12-31 02:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 
