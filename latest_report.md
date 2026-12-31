@@ -1,10 +1,10 @@
-# Bot report 2026-12-30 23:26 UTC
+# Bot report 2026-12-31 00:27 UTC
 
-- News: bias -1, event risk normal: Fed minutes (19:00 UTC) were hawkish, with officials floating further and possibly larger rate hikes into 2027 as inflation stalls near 3.8%. Crypto's reaction is mild, with BTC around 48,000. US strikes on Cuba and Houthi attacks on Saudi energy sites have not shaken markets (oil fell over 1%), and no high-impact event was found due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed. BTC jumped from about 48,200 to 50,600 in the last few hours despite hawkish Fed minutes, with no clear news driver and thin year-end trading. Against that, US stocks fell 0.8%, the dollar is firm, spot BTC ETFs had a small 12.6M outflow on Dec 29, and Bittensor (TAO) halted after an attack. China PMI is due 01:30 UTC, but it is not a high-impact crypto event.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.51 USDT cash=1030.41 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-30 23:26 UTC
+- Status: equity=1139.28 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 00:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,47 +17,46 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1130.98 USDT cash=665.87 long=12 short=15
-- Last run: 2026-12-30 23:26 UTC
+- Status: equity=1128.09 USDT cash=711.46 long=12 short=14
+- Last run: 2026-12-31 00:27 UTC
 - Halted: False 
-- Closed trades: 27, wins 10, total P&L -13.50 USDT
+- Closed trades: 35, wins 13, total P&L -13.99 USDT
 
 ### Open positions
-- short BTC/USDT qty 0.000575767 entry 47388.6 (combined)
+- short BTC/USDT qty 0.000385439 entry 47388.6 (combined)
 - short ETH/USDT qty 0.00763222 entry 1516.48 (combined)
 - short ZEC/USDT qty 0.0159689 entry 704.218 (combined)
 - short SOL/USDT qty 0.517804 entry 58.7505 (combined)
 - short XRP/USDT qty 36.6663 entry 0.765152 (combined)
-- long INIT/USDT qty 78.191 entry 0.163902 (combined)
-- short NEAR/USDT qty 13.4667 entry 2.13383 (combined)
-- short ENA/USDT qty 24.4897 entry 0.11969 (combined)
+- long INIT/USDT qty 44.4839 entry 0.163902 (combined)
+- short NEAR/USDT qty 10.9202 entry 2.13383 (combined)
 - long PEPE/USDT qty 7.5398e+06 entry 3.81501e-06 (combined)
 - long BTW/USDT qty 10.6249 entry 1.15347 (combined)
 - long WLD/USDT qty 103.728 entry 0.242221 (combined)
 - short DOGE/USDT qty 420.164 entry 0.0476052 (combined)
 - long STRK/USDT qty 246.643 entry 0.0534907 (combined)
 - short TAO/USDT qty 0.0602799 entry 180.934 (combined)
-- long ALGO/USDT qty 267.342 entry 0.107594 (combined)
+- long ALGO/USDT qty 182.031 entry 0.107594 (combined)
 - short LINK/USDT qty 2.16108 entry 7.81601 (combined)
 - short BNB/USDT qty 0.0640726 entry 448.486 (combined)
-- short PIEVERSE/USDT qty 0.786167 entry 3.89636 (combined)
 - short ONDO/USDT qty 134.891 entry 0.152612 (combined)
 - long HOME/USDT qty 987.733 entry 0.00816608 (combined)
 - short SUI/USDT qty 50.11 entry 0.573465 (combined)
-- short ADA/USDT qty 176.482 entry 0.127606 (combined)
+- short ADA/USDT qty 92.4955 entry 0.127606 (combined)
 - long SKYAI/USDT qty 58.8421 entry 0.110255 (combined)
 - long HYPE/USDT qty 0.0964749 entry 69.5728 (combined)
 - long TRUMP/USDT qty 22.2074 entry 0.733667 (combined)
 - long FRAX/USDT qty 18.1299 entry 0.497309 (combined)
-- long MMT/USDT qty 94.5709 entry 0.149775 (combined)
+- long MMT/USDT qty 52.5593 entry 0.149775 (combined)
+- short EVAA/USDT qty 14.4569 entry 0.423688 (combined)
 
 ### Trades in the last 24h
-- 2026-12-30T00:26 open short BTC/USDT @ 48045.7 combined target; news bias 0 pnl 0
-- 2026-12-30T00:26 close short ZEC/USDT @ 864.482 smaller target pnl -1.6331
-- 2026-12-30T00:26 open short DOGE/USDT @ 0.0462669 combined target; news bias 0 pnl 0
-- 2026-12-30T00:26 close short ENA/USDT @ 0.117499 smaller target pnl 0.1334
-- 2026-12-30T00:26 close short TAO/USDT @ 178.859 smaller target pnl 0.1244
-- 2026-12-30T00:26 close long INIT/USDT @ 0.168766 smaller target pnl 0.1711
-- 2026-12-30T00:26 open short ONDO/USDT @ 0.146827 combined target; news bias 0 pnl 0
-- 2026-12-30T00:26 close short PIEVERSE/USDT @ 4.81282 smaller target pnl -1.2731
-- 2026-12-30T00:26 open long MMT/USDT @ 0.149775 combined target; news bias 0 pnl 0
+- 2026-12-31T00:26 close short PIEVERSE/USDT @ 4.2946 trend changed pnl -0.3195
+- 2026-12-31T00:26 close short BTC/USDT @ 50795.6 smaller target pnl -0.6671
+- 2026-12-31T00:26 close short NEAR/USDT @ 2.58409 smaller target pnl -1.1586
+- 2026-12-31T00:26 close short ENA/USDT @ 0.129865 trend changed pnl -0.2553
+- 2026-12-31T00:26 close short ADA/USDT @ 0.128164 smaller target pnl -0.0683
+- 2026-12-31T00:26 close long ALGO/USDT @ 0.118371 smaller target pnl 0.9001
+- 2026-12-31T00:26 close long INIT/USDT @ 0.192014 smaller target pnl 0.9356
+- 2026-12-31T00:26 close long MMT/USDT @ 0.153423 smaller target pnl 0.1405
+- 2026-12-31T00:26 open short EVAA/USDT @ 0.423688 combined target; news bias 0 pnl 0
