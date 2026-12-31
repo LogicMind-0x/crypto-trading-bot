@@ -804,3 +804,7 @@
 2026-12-31 05:26:16,426 INFO news: bias=0 event_risk=normal | Mixed. BTC jumped overnight to about 51,700 on a short squeeze (about 350M USD of shorts liquidated) and a developer compromise on the Waystone quantum upgrade,
 2026-12-31 05:26:17,056 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 05:26:17,056 INFO equity=1137.93 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 06:26:04,305 INFO Starting bot in PAPER mode
+2026-12-31 06:26:10,088 INFO news: bias=0 event_risk=normal | Mixed. BTC hit about 51,700 overnight on a short squeeze and then eased to around 50,900 in thin New Year's Eve trading. Hawkish Fed minutes keep a January hike
+2026-12-31 06:26:10,776 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 06:26:10,777 INFO equity=1137.69 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
