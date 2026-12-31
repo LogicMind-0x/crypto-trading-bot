@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-31T08:26:17.488523+00:00",
+  "generated_at": "2026-12-31T09:25:57.789801+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC rose about 7% in 24h to around 51,000 on a short squeeze, a Bitcoin developer agreement on the quantum upgrade and 53M USD of ETF inflows on Dec 30, but sell orders are reported at 50,000-52,000 and markets expect a January Fed hike. No fresh shock and no high-impact event found due in the next 2 hours.",
+  "summary": "Mixed. BTC broke above 51,000 on a short squeeze and a Bitcoin quantum-upgrade compromise, but Fed minutes on Dec 30 signalled more rate hikes, US stocks fell for a third day and the dollar is strong. No new shock and no high-impact event found due in the next 2 hours.",
   "headlines": [
-    "Bitcoin rallies on quantum upgrade talks and 343M USD of short liquidations (crypto.news)",
-    "US spot Bitcoin ETFs took in 53.2M USD on Dec 30 (crypto.news)",
-    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)"
+    "Short Squeeze Pushes Bitcoin Above 51,000 on New Year's Eve (FX Leaders)",
+    "Wall Street Falls as Fed Minutes Signal More Rate Hikes (Eurasia Business News)",
+    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)",
+    "Gold Nears US$3,500, US Dollar Hits 107 and Oil Falls for a Fifth Day (Mitrade)"
   ]
 }

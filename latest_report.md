@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 08:26 UTC
+# Bot report 2026-12-31 09:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC rose about 7% in 24h to around 51,000 on a short squeeze, a Bitcoin developer agreement on the quantum upgrade and 53M USD of ETF inflows on Dec 30, but sell orders are reported at 50,000-52,000 and markets expect a January Fed hike. No fresh shock and no high-impact event found due in the next 2 hours.
+- News: bias 0, event risk normal: Mixed. BTC broke above 51,000 on a short squeeze and a Bitcoin quantum-upgrade compromise, but Fed minutes on Dec 30 signalled more rate hikes, US stocks fell for a third day and the dollar is strong. No new shock and no high-impact event found due in the next 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1138.21 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 08:26 UTC
+- Status: equity=1139.13 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 09:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1121.10 USDT cash=711.56 long=12 short=14
-- Last run: 2026-12-31 08:26 UTC
+- Status: equity=1122.20 USDT cash=711.57 long=12 short=14
+- Last run: 2026-12-31 09:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 

@@ -816,3 +816,7 @@
 2026-12-31 08:26:25,184 INFO news: bias=0 event_risk=normal | Mixed. BTC rose about 7% in 24h to around 51,000 on a short squeeze, a Bitcoin developer agreement on the quantum upgrade and 53M USD of ETF inflows on Dec 30, 
 2026-12-31 08:26:25,803 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 08:26:25,804 INFO equity=1138.21 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 09:26:00,200 INFO Starting bot in PAPER mode
+2026-12-31 09:26:05,855 INFO news: bias=0 event_risk=normal | Mixed. BTC broke above 51,000 on a short squeeze and a Bitcoin quantum-upgrade compromise, but Fed minutes on Dec 30 signalled more rate hikes, US stocks fell f
+2026-12-31 09:26:06,502 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 09:26:06,502 INFO equity=1139.13 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
