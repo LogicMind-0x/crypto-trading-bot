@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-31T00:26:14.206222+00:00",
+  "generated_at": "2026-12-31T01:26:08.170174+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC jumped from about 48,200 to 50,600 in the last few hours despite hawkish Fed minutes, with no clear news driver and thin year-end trading. Against that, US stocks fell 0.8%, the dollar is firm, spot BTC ETFs had a small 12.6M outflow on Dec 29, and Bittensor (TAO) halted after an attack. China PMI is due 01:30 UTC, but it is not a high-impact crypto event.",
+  "summary": "Mixed. BTC extended its jump to about 51,500 (from about 48,200 late on Dec 30), helped by short covering and a post-quantum upgrade proposal (Waystone), in thin year-end trading. Against that, Fed minutes were hawkish (further hikes likely), the S&P 500 fell 0.8% and spot BTC ETFs had a 12.6M outflow on Dec 29. China PMI is due 01:30 UTC but is not a high-impact crypto event.",
   "headlines": [
-    "Bitcoin nears 50,000 despite hawkish Fed minutes (FX Leaders)",
-    "Fed minutes signal potential for larger rate hikes (Cointelegraph)",
-    "S&P 500 falls 0.8%, dollar index near 107 (Babypips)",
-    "Bittensor halts block production after attack; Coinbase pauses TAO (agentic-blog crypto briefing)",
-    "China official PMIs due 01:30 GMT (investingLive)"
+    "Bitcoin climbs 5.6% back above 50,000 despite hawkish Fed minutes (The Circuitry)",
+    "BTC surges in late session: Waystone news, 32.3M shorts liquidated (Longbridge)",
+    "S&P 500 down 0.84%; spot BTC ETFs lose 12.62M on Dec 29 (The Circuitry)",
+    "China PMIs due after impactful FOMC minutes (investingLive)"
   ]
 }

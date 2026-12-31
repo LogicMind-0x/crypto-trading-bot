@@ -784,3 +784,7 @@
 2026-12-31 00:26:24,478 INFO news: bias=0 event_risk=normal | Mixed. BTC jumped from about 48,200 to 50,600 in the last few hours despite hawkish Fed minutes, with no clear news driver and thin year-end trading. Against th
 2026-12-31 00:26:25,203 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 00:26:25,203 INFO equity=1139.28 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 01:26:10,825 INFO Starting bot in PAPER mode
+2026-12-31 01:26:19,908 INFO news: bias=0 event_risk=normal | Mixed. BTC extended its jump to about 51,500 (from about 48,200 late on Dec 30), helped by short covering and a post-quantum upgrade proposal (Waystone), in thi
+2026-12-31 01:26:20,619 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 01:26:20,620 INFO equity=1136.89 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}

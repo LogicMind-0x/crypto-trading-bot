@@ -1,10 +1,10 @@
-# Bot report 2026-12-31 00:27 UTC
+# Bot report 2026-12-31 01:26 UTC
 
-- News: bias 0, event risk normal: Mixed. BTC jumped from about 48,200 to 50,600 in the last few hours despite hawkish Fed minutes, with no clear news driver and thin year-end trading. Against that, US stocks fell 0.8%, the dollar is firm, spot BTC ETFs had a small 12.6M outflow on Dec 29, and Bittensor (TAO) halted after an attack. China PMI is due 01:30 UTC, but it is not a high-impact crypto event.
+- News: bias 0, event risk normal: Mixed. BTC extended its jump to about 51,500 (from about 48,200 late on Dec 30), helped by short covering and a post-quantum upgrade proposal (Waystone), in thin year-end trading. Against that, Fed minutes were hawkish (further hikes likely), the S&P 500 fell 0.8% and spot BTC ETFs had a 12.6M outflow on Dec 29. China PMI is due 01:30 UTC but is not a high-impact crypto event.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1139.28 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2026-12-31 00:26 UTC
+- Status: equity=1136.89 USDT cash=1030.42 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2026-12-31 01:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1128.09 USDT cash=711.46 long=12 short=14
-- Last run: 2026-12-31 00:27 UTC
+- Status: equity=1123.08 USDT cash=711.47 long=12 short=14
+- Last run: 2026-12-31 01:26 UTC
 - Halted: False 
 - Closed trades: 35, wins 13, total P&L -13.99 USDT
 
