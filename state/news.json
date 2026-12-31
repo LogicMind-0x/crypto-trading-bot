@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-31T11:25:54.200814+00:00",
+  "generated_at": "2026-12-31T12:26:27.167245+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Mixed. BTC pushed above 51,000 on a roughly 600M USD short squeeze, but hawkish Fed minutes, a third day of US stock losses and a dip in Asian stocks in thin trading weigh against it. US jobless claims are due 13:30 UTC, a second-tier release just over 2 hours away.",
+  "summary": "Mixed. BTC is holding near 50,900 after a short squeeze and 53M USD of ETF inflows on Dec 30, but oil jumped over 5% on reports that Trump is weighing new Iran strikes (no decision made), US stock futures are down about 0.4% and Fed minutes were hawkish. US jobless claims are due 13:30 UTC, a second-tier release; no FOMC, CPI or NFP within 2 hours.",
   "headlines": [
-    "Bitcoin crosses 51,000 as crypto short sellers lose 600 million (NewsBytes)",
-    "Wall Street Falls as Fed Minutes Signal More Rate Hikes (Eurasia Business News)",
-    "Asian Stocks Dip in Thin Trading, Dollar Steadies (Swissinfo/Bloomberg)",
-    "Crypto market December 31: short squeeze, Bittensor hack (CryptoTicker)",
-    "Preview: US Jobless Claims 31 Dec 2026 (1Trader)"
+    "Dow futures fall over 290 points as oil surges on Iran report (Invezz)",
+    "BTC reclaims 51K even as Trump weighs fresh strikes on Iran (CoinGape)",
+    "Bitcoin rallies on quantum upgrade talks and 343M USD of short liquidations (crypto.news)",
+    "Almost all Fed officials see more rate hikes ahead (Benzinga)"
   ]
 }

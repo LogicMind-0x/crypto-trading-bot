@@ -828,3 +828,7 @@
 2026-12-31 11:26:03,206 INFO news: bias=0 event_risk=normal | Mixed. BTC pushed above 51,000 on a roughly 600M USD short squeeze, but hawkish Fed minutes, a third day of US stock losses and a dip in Asian stocks in thin tr
 2026-12-31 11:26:03,840 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
 2026-12-31 11:26:03,841 INFO equity=1138.23 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2026-12-31 12:26:29,631 INFO Starting bot in PAPER mode
+2026-12-31 12:26:38,092 INFO news: bias=0 event_risk=normal | Mixed. BTC is holding near 50,900 after a short squeeze and 53M USD of ETF inflows on Dec 30, but oil jumped over 5% on reports that Trump is weighing new Iran 
+2026-12-31 12:26:38,756 INFO targets for 2026-12-30: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.8%', 'SOL/USDT': '-3.8%'}
+2026-12-31 12:26:38,757 INFO equity=1138.26 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
