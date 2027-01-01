@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 14:26 UTC
+# Bot report 2027-01-01 15:26 UTC
 
-- News: bias 0, event risk normal: Bitcoin is near 49,500, down about 2.5% in 24h, after a small 32M USD spot ETF outflow on Dec 31, though flows over the last four sessions of 2026 were net positive. Oil jumped about 7% on worries of renewed US strikes on Iran, but Trump says nothing is imminent and no strikes were found underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours, so signals are mixed.
+- News: bias 0, event risk normal: Bitcoin is near 49,000, down about 2.8% in 24h, after a quick dip to 48,562 in the 14:00 UTC hour that partly recovered and has no confirmed cause. Worries over Fed rate hikes and possible renewed US strikes on Iran weigh on sentiment, but Trump says nothing is imminent and no strikes are reported underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.40 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 14:26 UTC
+- Status: equity=1140.84 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 15:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1117.99 USDT cash=689.85 long=11 short=15
-- Last run: 2027-01-01 14:26 UTC
+- Status: equity=1119.06 USDT cash=689.85 long=11 short=15
+- Last run: 2027-01-01 15:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 

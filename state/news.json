@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T14:26:20.022820+00:00",
+  "generated_at": "2027-01-01T15:26:13.010959+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Bitcoin is near 49,500, down about 2.5% in 24h, after a small 32M USD spot ETF outflow on Dec 31, though flows over the last four sessions of 2026 were net positive. Oil jumped about 7% on worries of renewed US strikes on Iran, but Trump says nothing is imminent and no strikes were found underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours, so signals are mixed.",
+  "summary": "Bitcoin is near 49,000, down about 2.8% in 24h, after a quick dip to 48,562 in the 14:00 UTC hour that partly recovered and has no confirmed cause. Worries over Fed rate hikes and possible renewed US strikes on Iran weigh on sentiment, but Trump says nothing is imminent and no strikes are reported underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours.",
   "headlines": [
-    "Bitcoin price struggles below 50,000 after ETF outflows (crypto.news)",
-    "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes (Bloomberg)",
+    "Bitcoin pinned below 50k as 2027 heralds more rate pain (Investing.com via Yahoo Finance)",
+    "'Nothing imminent': Trump coy about renewed strikes on Iran (The National)",
     "Oil surges 7% as Trump weighs resuming Iran strikes (bdnews24)",
-    "Bitcoin Ends 2026 Down 44% as ETF Outflows Signal Risk-Off (coinalertnews)"
+    "Crypto liquidations of 145.6M USD in 24h, mostly longs (TokenPost)"
   ]
 }
