@@ -892,3 +892,7 @@
 2027-01-01 03:26:19,143 INFO news: bias=0 event_risk=normal | Trump now says nothing is imminent on Iran but keeps the option of new strikes open, which softens the Dec 31 risk-off shock. BTC slipped below 50,000 on Dec 31
 2027-01-01 03:26:19,801 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 03:26:19,801 INFO equity=1141.42 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 04:26:14,564 INFO Starting bot in PAPER mode
+2027-01-01 04:26:20,587 INFO news: bias=0 event_risk=normal | Iran tension stays elevated: Trump is weighing new strikes but says nothing is imminent, Iran says it is ready for war, and Brent jumped about 7% to 90. BTC sli
+2027-01-01 04:26:21,235 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 04:26:21,235 INFO equity=1141.65 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
