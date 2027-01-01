@@ -920,3 +920,7 @@
 2027-01-01 10:26:08,805 INFO news: bias=0 event_risk=normal | Trump says nothing is imminent on new Iran strikes, which eases but does not remove the risk after oil jumped about 7% to 90 dollars. Bitcoin starts 2027 near 4
 2027-01-01 10:26:09,453 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 10:26:09,453 INFO equity=1140.45 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 11:26:00,317 INFO Starting bot in PAPER mode
+2027-01-01 11:26:07,774 INFO news: bias=0 event_risk=normal | Trump says nothing is imminent on new Iran strikes, while Tehran threatens a decisive response to any attack; oil is up but there is no new escalation. Bitcoin 
+2027-01-01 11:26:08,439 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 11:26:08,440 INFO equity=1140.16 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
