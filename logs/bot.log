@@ -940,3 +940,7 @@
 2027-01-01 15:26:20,993 INFO news: bias=0 event_risk=normal | Bitcoin is near 49,000, down about 2.8% in 24h, after a quick dip to 48,562 in the 14:00 UTC hour that partly recovered and has no confirmed cause. Worries over
 2027-01-01 15:26:21,662 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 15:26:21,663 INFO equity=1140.84 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 16:26:05,822 INFO Starting bot in PAPER mode
+2027-01-01 16:26:11,709 INFO news: bias=0 event_risk=normal | Bitcoin is steady near 49,180, inside a 48,600 to 49,730 range over 24h, while ETH and SOL are slightly firmer. Fear of renewed US strikes on Iran and higher oi
+2027-01-01 16:26:12,357 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 16:26:12,358 INFO equity=1140.35 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
