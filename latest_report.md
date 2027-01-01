@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 02:26 UTC
+# Bot report 2027-01-01 03:26 UTC
 
-- News: bias -1, event risk normal: Still risk-off over possible new US strikes on Iran: Brent topped 90 on Dec 31, Trump says no decision has been made, and Iran warns of an unlimited response. No new strike found confirmed. BTC fell from about 51,000 to a 48,870 low on Dec 31 and has been flat near 49,300 since. No FOMC, CPI or NFP found due within 2 hours (US holiday).
+- News: bias 0, event risk normal: Trump now says nothing is imminent on Iran but keeps the option of new strikes open, which softens the Dec 31 risk-off shock. BTC slipped below 50,000 on Dec 31, and spot bitcoin ETFs ended 2026 with net outflows. Mixed picture, and no FOMC, CPI or NFP found due within 2 hours (US holiday).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.70 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 02:26 UTC
+- Status: equity=1141.42 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 03:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1123.56 USDT cash=689.82 long=11 short=15
-- Last run: 2027-01-01 02:26 UTC
+- Status: equity=1123.48 USDT cash=689.82 long=11 short=15
+- Last run: 2027-01-01 03:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
