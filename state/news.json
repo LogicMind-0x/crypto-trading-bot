@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T21:26:19.198947+00:00",
+  "generated_at": "2027-01-01T22:26:18.206589+00:00",
   "bias": -1,
   "event_risk": "normal",
-  "summary": "Bitcoin fell about 2% in the last hour to around 47,800 (Bitget), breaking the day's earlier 48,600 low on the heaviest hourly volume of the day; no fresh cause was found. The backdrop is bearish: Trump is weighing new Iran strikes, tankers were hit near Hormuz and oil and yields are high, though the US denied any strikes. US markets are shut for New Year and no high-impact data was found due within two hours.",
+  "summary": "Bitcoin dropped below 48,000 in the 21:00 UTC hour on unconfirmed Iran strike reports, with about 56M USD liquidated in an hour, nearly all longs; it has since steadied near 47,900 (Bitget). Trump says no strike is imminent and the US denied strikes, but tanker attacks near Hormuz continue and Brent is about 90 USD. No high-impact data was found due within two hours (New Year holiday).",
   "headlines": [
-    "Why is Bitcoin price down today, January 1? (crypto.news)",
-    "Bitcoin slides about 4% as Iran strike reports send oil higher (PrimeXBT)",
-    "CENTCOM denies US strikes in Iran after blasts reported (Inshorts)",
-    "Iran prepares for regional talks as Trump weighs fresh military strikes (Gulf News)"
+    "Bitcoin slides below $48,000 as Iran strike reports trigger liquidations (GlobalEye24)",
+    "Bitcoin Falls to 47,683 on Binance as Long Liquidations Mount (EconoTimes)",
+    "Trump says no strike on Iran is imminent, as five foreign ministers plan to visit Tehran (3News)",
+    "UK withdraws embassy staff from Iran as Trump weighs major military strikes (CNBC)"
   ]
 }

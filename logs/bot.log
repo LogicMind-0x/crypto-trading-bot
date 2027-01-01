@@ -964,3 +964,7 @@
 2027-01-01 21:26:30,835 INFO news: bias=-1 event_risk=normal | Bitcoin fell about 2% in the last hour to around 47,800 (Bitget), breaking the day's earlier 48,600 low on the heaviest hourly volume of the day; no fresh cause
 2027-01-01 21:26:31,570 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 21:26:31,570 INFO equity=1143.85 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 22:26:20,487 INFO Starting bot in PAPER mode
+2027-01-01 22:26:29,161 INFO news: bias=-1 event_risk=normal | Bitcoin dropped below 48,000 in the 21:00 UTC hour on unconfirmed Iran strike reports, with about 56M USD liquidated in an hour, nearly all longs; it has since 
+2027-01-01 22:26:29,803 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 22:26:29,804 INFO equity=1143.56 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
