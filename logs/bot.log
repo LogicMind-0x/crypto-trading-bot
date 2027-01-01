@@ -928,3 +928,7 @@
 2027-01-01 12:26:13,982 INFO news: bias=0 event_risk=normal | Bitcoin slipped below 50,000 around year end as reports of possible US strikes on Iran lifted oil about 7% and yields rose, but Trump has since said nothing is 
 2027-01-01 12:26:14,609 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 12:26:14,609 INFO equity=1140.34 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 13:25:59,043 INFO Starting bot in PAPER mode
+2027-01-01 13:26:04,586 INFO news: bias=0 event_risk=normal | Bitcoin is stuck below 50,000 on rate worries, and oil jumped about 7% on reports of possible US strikes on Iran, but Trump says nothing is imminent. No new sho
+2027-01-01 13:26:05,219 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 13:26:05,219 INFO equity=1139.94 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
