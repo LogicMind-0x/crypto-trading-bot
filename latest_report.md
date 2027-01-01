@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 20:26 UTC
+# Bot report 2027-01-01 21:26 UTC
 
-- News: bias 0, event risk normal: Bitcoin is near 48,940 and has drifted slightly lower in a narrow range over the last few hours, still above its 48,560 low. Iran says four tankers hit mines near Hormuz and unexplained explosions were reported overnight, but US Central Command and Iran both denied any strikes, and regional talks are set for Sunday in Tehran. US markets are shut for New Year and no high-impact data was found due within two hours, so the picture is mixed.
+- News: bias -1, event risk normal: Bitcoin fell about 2% in the last hour to around 47,800 (Bitget), breaking the day's earlier 48,600 low on the heaviest hourly volume of the day; no fresh cause was found. The backdrop is bearish: Trump is weighing new Iran strikes, tankers were hit near Hormuz and oil and yields are high, though the US denied any strikes. US markets are shut for New Year and no high-impact data was found due within two hours.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.06 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 20:26 UTC
+- Status: equity=1143.85 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 21:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1119.75 USDT cash=689.86 long=11 short=15
-- Last run: 2027-01-01 20:26 UTC
+- Status: equity=1122.53 USDT cash=689.86 long=11 short=15
+- Last run: 2027-01-01 21:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 

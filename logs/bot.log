@@ -960,3 +960,7 @@
 2027-01-01 20:26:20,063 INFO news: bias=0 event_risk=normal | Bitcoin is near 48,940 and has drifted slightly lower in a narrow range over the last few hours, still above its 48,560 low. Iran says four tankers hit mines ne
 2027-01-01 20:26:20,708 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 20:26:20,708 INFO equity=1141.06 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 21:26:21,579 INFO Starting bot in PAPER mode
+2027-01-01 21:26:30,835 INFO news: bias=-1 event_risk=normal | Bitcoin fell about 2% in the last hour to around 47,800 (Bitget), breaking the day's earlier 48,600 low on the heaviest hourly volume of the day; no fresh cause
+2027-01-01 21:26:31,570 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 21:26:31,570 INFO equity=1143.85 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
