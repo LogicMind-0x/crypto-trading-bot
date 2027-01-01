@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T13:25:56.441928+00:00",
+  "generated_at": "2027-01-01T14:26:20.022820+00:00",
   "bias": 0,
   "event_risk": "normal",
-  "summary": "Bitcoin is stuck below 50,000 on rate worries, and oil jumped about 7% on reports of possible US strikes on Iran, but Trump says nothing is imminent. No new shock was found in the last few hours and most traditional markets are shut for New Year, so signals are mixed. No FOMC, CPI or NFP found due within 2 hours.",
+  "summary": "Bitcoin is near 49,500, down about 2.5% in 24h, after a small 32M USD spot ETF outflow on Dec 31, though flows over the last four sessions of 2026 were net positive. Oil jumped about 7% on worries of renewed US strikes on Iran, but Trump says nothing is imminent and no strikes were found underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours, so signals are mixed.",
   "headlines": [
+    "Bitcoin price struggles below 50,000 after ETF outflows (crypto.news)",
     "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes (Bloomberg)",
-    "Bitcoin pinned below $50k as 2027 heralds more rate pain (Yahoo Finance)",
     "Oil surges 7% as Trump weighs resuming Iran strikes (bdnews24)",
-    "Why is Bitcoin price down today, January 1? (crypto.news)"
+    "Bitcoin Ends 2026 Down 44% as ETF Outflows Signal Risk-Off (coinalertnews)"
   ]
 }
