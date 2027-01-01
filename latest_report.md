@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 11:26 UTC
+# Bot report 2027-01-01 12:26 UTC
 
-- News: bias 0, event risk normal: Trump says nothing is imminent on new Iran strikes, while Tehran threatens a decisive response to any attack; oil is up but there is no new escalation. Bitcoin is pinned just below 50,000 on interest rate worries after its year-end pullback, with no clear fresh driver. No FOMC, CPI or NFP is due within 2 hours (New Year holiday).
+- News: bias 0, event risk normal: Bitcoin slipped below 50,000 around year end as reports of possible US strikes on Iran lifted oil about 7% and yields rose, but Trump has since said nothing is imminent. No new shock was found in the last few hours, so signals are mixed. No FOMC, CPI or NFP found due within 2 hours (New Year holiday; next Fed meeting Jan 26-27).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.16 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 11:26 UTC
+- Status: equity=1140.34 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 12:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1119.80 USDT cash=689.85 long=11 short=15
-- Last run: 2027-01-01 11:26 UTC
+- Status: equity=1118.81 USDT cash=689.85 long=11 short=15
+- Last run: 2027-01-01 12:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
