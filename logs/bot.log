@@ -912,3 +912,7 @@
 2027-01-01 08:26:34,855 INFO news: bias=0 event_risk=normal | Trump says nothing is imminent on new Iran strikes, easing but not removing the risk after oil surged about 7%. Bitcoin is steady near 49,400 after slipping bel
 2027-01-01 08:26:35,538 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 08:26:35,539 INFO equity=1141.07 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 09:26:25,728 INFO Starting bot in PAPER mode
+2027-01-01 09:26:31,625 INFO news: bias=0 event_risk=normal | Bitcoin fell about 4% to below 50,000 on Thursday as reports of possible new US strikes on Iran lifted oil about 7% and yields rose, but Trump then said nothing
+2027-01-01 09:26:32,269 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 09:26:32,269 INFO equity=1140.81 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
