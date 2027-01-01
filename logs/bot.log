@@ -956,3 +956,7 @@
 2027-01-01 19:26:16,099 INFO news: bias=0 event_risk=normal | Bitcoin is near 49,060 and has held above its 48,560 low of the last eight hours, with ETH and SOL also steady. Iran claims more tankers hit mines around Hormuz
 2027-01-01 19:26:16,796 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 19:26:16,796 INFO equity=1140.75 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 20:26:14,089 INFO Starting bot in PAPER mode
+2027-01-01 20:26:20,063 INFO news: bias=0 event_risk=normal | Bitcoin is near 48,940 and has drifted slightly lower in a narrow range over the last few hours, still above its 48,560 low. Iran says four tankers hit mines ne
+2027-01-01 20:26:20,708 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 20:26:20,708 INFO equity=1141.06 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
