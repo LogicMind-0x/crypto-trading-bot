@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 05:26 UTC
+# Bot report 2027-01-01 06:26 UTC
 
-- News: bias 0, event risk normal: Iran risk persists: Trump is weighing new strikes but says nothing is imminent, Brent rose about 7% to around 90 and US stocks ended the year lower. BTC briefly topped 51,000 on quantum-security hopes, then slipped back below 50,000. Evidence is mixed, and no FOMC, CPI or NFP was found due within 2 hours (US holiday).
+- News: bias 0, event risk normal: Risk-off year end: US 10-year yield jumped to 5.20%, stocks fell about 1% and oil rose about 7% as Trump weighed new Iran strikes and approved copper tariffs. BTC slipped from above 51,000 to about 49,500. These moves are over 6 hours old and no clear new shock was found, so bias stays neutral; no FOMC, CPI or NFP was found due within 2 hours (US holiday).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1141.78 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 05:26 UTC
+- Status: equity=1141.23 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 06:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1124.23 USDT cash=689.83 long=11 short=15
-- Last run: 2027-01-01 05:26 UTC
+- Status: equity=1123.91 USDT cash=689.83 long=11 short=15
+- Last run: 2027-01-01 06:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
