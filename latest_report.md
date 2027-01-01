@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 22:26 UTC
+# Bot report 2027-01-01 23:26 UTC
 
-- News: bias -1, event risk normal: Bitcoin dropped below 48,000 in the 21:00 UTC hour on unconfirmed Iran strike reports, with about 56M USD liquidated in an hour, nearly all longs; it has since steadied near 47,900 (Bitget). Trump says no strike is imminent and the US denied strikes, but tanker attacks near Hormuz continue and Brent is about 90 USD. No high-impact data was found due within two hours (New Year holiday).
+- News: bias -2, event risk high: Explosions hit Tehran, Mashhad, Bandar Abbas and other Iranian cities around 23:00 UTC; an unnamed senior US official told Reuters the US and Israel have resumed strikes on Iran, though neither government had publicly confirmed it in the coverage seen. Bitcoin fell from about 49,000 to about 47,300 in the three hours to 23:30 UTC and ETH to about 1,550 (Bitget), on heavy volume. No scheduled high-impact data was found due within two hours (New Year holiday).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1143.56 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 22:26 UTC
+- Status: equity=1145.05 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 23:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1122.25 USDT cash=689.86 long=11 short=15
-- Last run: 2027-01-01 22:26 UTC
+- Status: equity=1122.96 USDT cash=689.86 long=11 short=15
+- Last run: 2027-01-01 23:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 

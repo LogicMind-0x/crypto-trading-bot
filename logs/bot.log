@@ -968,3 +968,7 @@
 2027-01-01 22:26:29,161 INFO news: bias=-1 event_risk=normal | Bitcoin dropped below 48,000 in the 21:00 UTC hour on unconfirmed Iran strike reports, with about 56M USD liquidated in an hour, nearly all longs; it has since 
 2027-01-01 22:26:29,803 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 22:26:29,804 INFO equity=1143.56 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-01 23:26:10,598 INFO Starting bot in PAPER mode
+2027-01-01 23:26:16,591 INFO news: bias=-2 event_risk=high | Explosions hit Tehran, Mashhad, Bandar Abbas and other Iranian cities around 23:00 UTC; an unnamed senior US official told Reuters the US and Israel have resume
+2027-01-01 23:26:17,252 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
+2027-01-01 23:26:17,252 INFO equity=1145.05 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
