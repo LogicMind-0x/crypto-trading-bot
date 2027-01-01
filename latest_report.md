@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 18:26 UTC
+# Bot report 2027-01-01 19:26 UTC
 
-- News: bias 0, event risk normal: Bitcoin is holding near 49,060, above today's 48,600 low, with ETH and SOL flat over the last few hours. Iran says four tankers hit mines near the Strait of Hormuz and US strike fears have lifted oil, but no new strikes are confirmed, Trump has said nothing is imminent, and regional talks are set for Sunday. US markets are shut for New Year and the next FOMC is January 26-27, so the near-term picture is mixed.
+- News: bias 0, event risk normal: Bitcoin is near 49,060 and has held above its 48,560 low of the last eight hours, with ETH and SOL also steady. Iran claims more tankers hit mines around Hormuz and oil rose over 5% on Thursday, but no new US strikes were confirmed in the coverage found and Trump has said they are not imminent. US markets are shut for New Year and no high-impact data is due within two hours, so the picture is mixed.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.70 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 18:26 UTC
+- Status: equity=1140.75 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 19:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1118.47 USDT cash=689.86 long=11 short=15
-- Last run: 2027-01-01 18:26 UTC
+- Status: equity=1119.35 USDT cash=689.86 long=11 short=15
+- Last run: 2027-01-01 19:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
