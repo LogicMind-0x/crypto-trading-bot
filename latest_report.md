@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 16:26 UTC
+# Bot report 2027-01-01 17:26 UTC
 
-- News: bias 0, event risk normal: Bitcoin is steady near 49,180, inside a 48,600 to 49,730 range over 24h, while ETH and SOL are slightly firmer. Fear of renewed US strikes on Iran and higher oil still weigh on sentiment, but Trump says nothing is imminent and no strikes were found underway. US markets are shut for New Year and no FOMC, CPI or NFP is due within 2 hours, so signals are mixed.
+- News: bias 0, event risk normal: Bitcoin is near 49,270, recovering slightly from a dip to about 48,930 earlier today, with ETH and SOL also a little firmer. Iran says four tankers hit mines near the Strait of Hormuz and Tehran says it is ready for war, but Trump says no strikes are imminent and planned regional talks on Sunday offset some of the fear. US markets are shut for New Year and no FOMC, CPI or NFP is known to be due within 2 hours, so signals are mixed.
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.35 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 16:26 UTC
+- Status: equity=1140.04 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 17:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1117.74 USDT cash=689.86 long=11 short=15
-- Last run: 2027-01-01 16:26 UTC
+- Status: equity=1117.14 USDT cash=689.86 long=11 short=15
+- Last run: 2027-01-01 17:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
