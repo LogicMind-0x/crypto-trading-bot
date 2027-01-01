@@ -1,10 +1,10 @@
-# Bot report 2027-01-01 09:26 UTC
+# Bot report 2027-01-01 10:26 UTC
 
-- News: bias 0, event risk normal: Bitcoin fell about 4% to below 50,000 on Thursday as reports of possible new US strikes on Iran lifted oil about 7% and yields rose, but Trump then said nothing is imminent. Bitcoin has since steadied and edged up to about 49,500, so signals are mixed. No new shock found in the last few hours and no FOMC, CPI or NFP due within 2 hours (New Year holiday).
+- News: bias 0, event risk normal: Trump says nothing is imminent on new Iran strikes, which eases but does not remove the risk after oil jumped about 7% to 90 dollars. Bitcoin starts 2027 near 49,200 after its year-end drop below 50,000, with no clear new driver. No new shock found and no FOMC, CPI or NFP due within 2 hours (New Year holiday).
 
 ## Account 1: main bot (3 coins)
-- Status: equity=1140.81 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
-- Last run: 2027-01-01 09:26 UTC
+- Status: equity=1140.45 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+- Last run: 2027-01-01 10:26 UTC
 - Halted: False 
 - Closed trades: 2, wins 0, total P&L -3.82 USDT
 
@@ -17,8 +17,8 @@
 - none
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1121.75 USDT cash=689.85 long=11 short=15
-- Last run: 2027-01-01 09:26 UTC
+- Status: equity=1120.43 USDT cash=689.85 long=11 short=15
+- Last run: 2027-01-01 10:26 UTC
 - Halted: False 
 - Closed trades: 37, wins 13, total P&L -16.93 USDT
 
