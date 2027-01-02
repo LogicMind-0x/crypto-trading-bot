@@ -972,3 +972,10 @@
 2027-01-01 23:26:16,591 INFO news: bias=-2 event_risk=high | Explosions hit Tehran, Mashhad, Bandar Abbas and other Iranian cities around 23:00 UTC; an unnamed senior US official told Reuters the US and Israel have resume
 2027-01-01 23:26:17,252 INFO targets for 2026-12-31: {'BTC/USDT': '-3.7%', 'ETH/USDT': '-3.9%', 'SOL/USDT': '-3.8%'}
 2027-01-01 23:26:17,252 INFO equity=1145.05 USDT cash=1030.43 open={'BTC/USDT': 'short', 'ETH/USDT': 'short', 'SOL/USDT': 'short'}
+2027-01-02 00:25:56,900 INFO Starting bot in PAPER mode
+2027-01-02 00:26:08,025 INFO news: bias=-2 event_risk=high | Trump and the Israeli military have confirmed new joint US-Israeli strikes on Iran, and Iran is firing ballistic missiles at Israel. Bitcoin has fallen from abo
+2027-01-02 00:26:08,722 INFO REDUCE short BTC/USDT trend changed qty=0.000799 @ 46414.1955 pnl=0.45
+2027-01-02 00:26:08,722 INFO REDUCE short ETH/USDT trend changed qty=0.026579 @ 1526.1327 pnl=-0.33
+2027-01-02 00:26:08,725 INFO REDUCE short SOL/USDT trend changed qty=0.643501 @ 57.2216 pnl=0.91
+2027-01-02 00:26:08,725 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 00:26:08,725 INFO equity=1147.28 USDT cash=1147.28 open={}
