@@ -991,3 +991,7 @@
 2027-01-02 03:26:16,958 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran, launched late on 1 January, are still unfolding and Iran is firing missiles back. Crypto lost roughly 4% of its value; Bitcoin f
 2027-01-02 03:26:16,962 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 03:26:16,962 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 06:22:58,193 INFO Starting bot in PAPER mode
+2027-01-02 06:23:04,873 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran that began late on 1 January are still unfolding; Trump said they are not finished, and Iran has fired missiles at Israel and Gul
+2027-01-02 06:23:04,877 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 06:23:04,877 INFO equity=1147.28 USDT cash=1147.28 open={}
