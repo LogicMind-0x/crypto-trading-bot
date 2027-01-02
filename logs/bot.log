@@ -1027,3 +1027,7 @@
 2027-01-02 13:26:30,206 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran are still unfolding: officials say the strikes targeted Supreme Leader Mojtaba Khamenei, whose status is unclear, Iran is retalia
 2027-01-02 13:26:30,210 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 13:26:30,211 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 14:26:23,579 INFO Starting bot in PAPER mode
+2027-01-02 14:26:32,210 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran and Iran's regional retaliation are still unfolding, with deaths reported in Saudi Arabia and Kuwait, Khamenei's status unclear, 
+2027-01-02 14:26:32,215 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 14:26:32,215 INFO equity=1147.28 USDT cash=1147.28 open={}
