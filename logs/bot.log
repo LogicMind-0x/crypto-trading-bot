@@ -983,3 +983,7 @@
 2027-01-02 01:26:00,042 INFO news: bias=-2 event_risk=high | US and Israel are carrying out fresh large strikes on Iran, Iran is firing missiles at Israel, and the operation is reported as possibly prolonged. Bitcoin fell
 2027-01-02 01:26:00,046 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 01:26:00,046 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 02:25:55,684 INFO Starting bot in PAPER mode
+2027-01-02 02:26:02,659 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran are still unfolding, with Iran's top leaders reported among the targets and Iran firing missiles back. Bitcoin dropped from about
+2027-01-02 02:26:02,663 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 02:26:02,663 INFO equity=1147.28 USDT cash=1147.28 open={}
