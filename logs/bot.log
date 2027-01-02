@@ -1035,3 +1035,7 @@
 2027-01-02 15:26:16,207 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran and Iranian retaliation are still unfolding; at his 14:00 UTC briefing Trump vowed to keep going until 'total victory', and searc
 2027-01-02 15:26:16,210 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 15:26:16,210 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 16:26:30,404 INFO Starting bot in PAPER mode
+2027-01-02 16:26:37,131 INFO news: bias=-2 event_risk=high | The US and Israeli war on Iran is still unfolding, with fresh strikes, Iranian retaliation and Trump saying attacks will continue; searches show no ceasefire. B
+2027-01-02 16:26:37,136 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 16:26:37,137 INFO equity=1147.28 USDT cash=1147.28 open={}

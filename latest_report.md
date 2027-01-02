@@ -1,10 +1,10 @@
-# Bot report 2027-01-02 15:26 UTC
+# Bot report 2027-01-02 16:26 UTC
 
-- News: bias -2, event risk high: US and Israeli strikes on Iran and Iranian retaliation are still unfolding; at his 14:00 UTC briefing Trump vowed to keep going until 'total victory', and search results show no ceasefire. Bitcoin fell to a new low for the day near 46,170 and ETH to about 1,483 between 15:15 and 15:27 UTC (Bitget). No high-impact economic data was found due within two hours (weekend).
+- News: bias -2, event risk high: The US and Israeli war on Iran is still unfolding, with fresh strikes, Iranian retaliation and Trump saying attacks will continue; searches show no ceasefire. Bitcoin set a new low for the day near 46,079 between 15:30 and 15:45 UTC, then bounced to about 46,830 by 16:26 UTC (Bitget), with no clear news cause found for the bounce. No high-impact economic data was found due within two hours (weekend).
 
 ## Account 1: main bot (3 coins)
 - Status: equity=1147.28 USDT cash=1147.28 open={}
-- Last run: 2027-01-02 15:26 UTC
+- Last run: 2027-01-02 16:26 UTC
 - Halted: False 
 - Closed trades: 5, wins 2, total P&L -2.79 USDT
 
@@ -17,8 +17,8 @@
 - 2027-01-02T00:26 close short SOL/USDT @ 57.2216 trend changed pnl 0.9113
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1128.81 USDT cash=790.59 long=10 short=10
-- Last run: 2027-01-02 15:26 UTC
+- Status: equity=1129.06 USDT cash=790.59 long=10 short=10
+- Last run: 2027-01-02 16:26 UTC
 - Halted: False 
 - Closed trades: 44, wins 18, total P&L -14.11 USDT
 
