@@ -1,10 +1,10 @@
-# Bot report 2027-01-02 00:26 UTC
+# Bot report 2027-01-02 01:26 UTC
 
-- News: bias -2, event risk high: Trump and the Israeli military have confirmed new joint US-Israeli strikes on Iran, and Iran is firing ballistic missiles at Israel. Bitcoin has fallen from about 48,900 at 20:30 UTC to about 46,450 at 00:25 UTC and ETH to about 1,527 (Bitget), still making new lows. US markets were shut for New Year; no scheduled high-impact data was found due within two hours.
+- News: bias -2, event risk high: US and Israel are carrying out fresh large strikes on Iran, Iran is firing missiles at Israel, and the operation is reported as possibly prolonged. Bitcoin fell from about 49,000 to a 46,370 low in the 00:00 UTC hour and has bounced to about 47,000 (Bitget), with ETH near 1,544. No scheduled high-impact data was found due within two hours.
 
 ## Account 1: main bot (3 coins)
 - Status: equity=1147.28 USDT cash=1147.28 open={}
-- Last run: 2027-01-02 00:26 UTC
+- Last run: 2027-01-02 01:26 UTC
 - Halted: False 
 - Closed trades: 5, wins 2, total P&L -2.79 USDT
 
@@ -17,8 +17,8 @@
 - 2027-01-02T00:26 close short SOL/USDT @ 57.2216 trend changed pnl 0.9113
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1124.72 USDT cash=790.56 long=10 short=10
-- Last run: 2027-01-02 00:26 UTC
+- Status: equity=1123.67 USDT cash=790.56 long=10 short=10
+- Last run: 2027-01-02 01:26 UTC
 - Halted: False 
 - Closed trades: 44, wins 18, total P&L -14.11 USDT
 

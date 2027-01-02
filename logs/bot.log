@@ -979,3 +979,7 @@
 2027-01-02 00:26:08,725 INFO REDUCE short SOL/USDT trend changed qty=0.643501 @ 57.2216 pnl=0.91
 2027-01-02 00:26:08,725 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 00:26:08,725 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 01:25:53,967 INFO Starting bot in PAPER mode
+2027-01-02 01:26:00,042 INFO news: bias=-2 event_risk=high | US and Israel are carrying out fresh large strikes on Iran, Iran is firing missiles at Israel, and the operation is reported as possibly prolonged. Bitcoin fell
+2027-01-02 01:26:00,046 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 01:26:00,046 INFO equity=1147.28 USDT cash=1147.28 open={}
