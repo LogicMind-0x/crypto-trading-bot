@@ -1,10 +1,10 @@
-# Bot report 2027-01-02 06:26 UTC
+# Bot report 2027-01-02 07:26 UTC
 
-- News: bias -2, event risk high: The renewed US and Israeli strikes on Iran and Iran's missile response are still unfolding, with Trump due to brief reporters on Saturday. Bitcoin fell as low as about 46,370 and has since moved sideways near 46,950, without recovering (Bitget). It is Saturday and no scheduled high-impact US data was found due within two hours.
+- News: bias -2, event risk high: The US and Israeli strikes on Iran that began overnight are still the dominant shock, with oil reported up about 7% and a Trump briefing expected Saturday. Bitcoin fell from about 49,000 to a low near 46,370 and has moved sideways around 47,000 since, without recovering (Bitget). It is Saturday and no scheduled high-impact US data was found due within two hours.
 
 ## Account 1: main bot (3 coins)
 - Status: equity=1147.28 USDT cash=1147.28 open={}
-- Last run: 2027-01-02 06:26 UTC
+- Last run: 2027-01-02 07:26 UTC
 - Halted: False 
 - Closed trades: 5, wins 2, total P&L -2.79 USDT
 
@@ -17,8 +17,8 @@
 - 2027-01-02T00:26 close short SOL/USDT @ 57.2216 trend changed pnl 0.9113
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1126.72 USDT cash=790.57 long=10 short=10
-- Last run: 2027-01-02 06:26 UTC
+- Status: equity=1127.20 USDT cash=790.57 long=10 short=10
+- Last run: 2027-01-02 07:26 UTC
 - Halted: False 
 - Closed trades: 44, wins 18, total P&L -14.11 USDT
 
