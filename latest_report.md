@@ -1,10 +1,10 @@
-# Bot report 2027-01-02 08:26 UTC
+# Bot report 2027-01-02 09:26 UTC
 
-- News: bias -2, event risk high: The US and Israeli strikes on Iran are still unfolding: Iran has retaliated with missiles and drones, and the IRGC has warned oil tankers away from Persian Gulf and Gulf of Oman terminals (CoinGape, citing Reuters). Bitcoin fell from about 49,000 to a low near 46,370 and is flat near 46,850, without recovering (Bitget). It is Saturday and no scheduled high-impact US data was found due within two hours.
+- News: bias -2, event risk high: US and Israeli strikes on Iran are still unfolding, with Iranian missile retaliation across the region; Trump said he is not looking for negotiations and no ceasefire talks are reported. Bitcoin fell from about 49,000 to a low near 46,400 and has been flat around 46,950 for several hours (Bitget). It is Saturday and no scheduled high-impact US data was found due within two hours.
 
 ## Account 1: main bot (3 coins)
 - Status: equity=1147.28 USDT cash=1147.28 open={}
-- Last run: 2027-01-02 08:26 UTC
+- Last run: 2027-01-02 09:26 UTC
 - Halted: False 
 - Closed trades: 5, wins 2, total P&L -2.79 USDT
 
@@ -17,8 +17,8 @@
 - 2027-01-02T00:26 close short SOL/USDT @ 57.2216 trend changed pnl 0.9113
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1127.36 USDT cash=790.58 long=10 short=10
-- Last run: 2027-01-02 08:26 UTC
+- Status: equity=1126.90 USDT cash=790.58 long=10 short=10
+- Last run: 2027-01-02 09:26 UTC
 - Halted: False 
 - Closed trades: 44, wins 18, total P&L -14.11 USDT
 

@@ -1007,3 +1007,7 @@
 2027-01-02 08:26:17,890 INFO news: bias=-2 event_risk=high | The US and Israeli strikes on Iran are still unfolding: Iran has retaliated with missiles and drones, and the IRGC has warned oil tankers away from Persian Gulf
 2027-01-02 08:26:17,893 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 08:26:17,894 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 09:26:14,359 INFO Starting bot in PAPER mode
+2027-01-02 09:26:20,227 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran are still unfolding, with Iranian missile retaliation across the region; Trump said he is not looking for negotiations and no cea
+2027-01-02 09:26:20,230 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 09:26:20,230 INFO equity=1147.28 USDT cash=1147.28 open={}
