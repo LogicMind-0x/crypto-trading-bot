@@ -1023,3 +1023,7 @@
 2027-01-02 12:26:14,179 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran are still unfolding: latest confirmed updates (about 11:20 UTC) have the IDF striking Natanz, Iran threatening Gulf ports, oil te
 2027-01-02 12:26:14,183 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
 2027-01-02 12:26:14,184 INFO equity=1147.28 USDT cash=1147.28 open={}
+2027-01-02 13:26:24,329 INFO Starting bot in PAPER mode
+2027-01-02 13:26:30,206 INFO news: bias=-2 event_risk=high | US and Israeli strikes on Iran are still unfolding: officials say the strikes targeted Supreme Leader Mojtaba Khamenei, whose status is unclear, Iran is retalia
+2027-01-02 13:26:30,210 INFO targets for 2027-01-01: {'BTC/USDT': '+0.0%', 'ETH/USDT': '+0.0%', 'SOL/USDT': '+0.0%'}
+2027-01-02 13:26:30,211 INFO equity=1147.28 USDT cash=1147.28 open={}

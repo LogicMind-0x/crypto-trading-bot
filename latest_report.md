@@ -1,10 +1,10 @@
-# Bot report 2027-01-02 12:26 UTC
+# Bot report 2027-01-02 13:26 UTC
 
-- News: bias -2, event risk high: US and Israeli strikes on Iran are still unfolding: latest confirmed updates (about 11:20 UTC) have the IDF striking Natanz, Iran threatening Gulf ports, oil terminals and undersea cables, and no ceasefire or talks. Bitcoin fell from about 48,800 to a low near 46,350 and is steady around 47,150 (Bitget). Trump is due to hold a press conference at 14:00 UTC, within two hours; no economic data is due this weekend.
+- News: bias -2, event risk high: US and Israeli strikes on Iran are still unfolding: officials say the strikes targeted Supreme Leader Mojtaba Khamenei, whose status is unclear, Iran is retaliating across the region, and no ceasefire or talks are reported. Bitcoin fell from about 49,500 to a low near 46,370 and is steady around 47,050 (Bitget). Trump is due to brief reporters at 14:00 UTC, within the hour; no high-impact economic data was found due within two hours.
 
 ## Account 1: main bot (3 coins)
 - Status: equity=1147.28 USDT cash=1147.28 open={}
-- Last run: 2027-01-02 12:26 UTC
+- Last run: 2027-01-02 13:26 UTC
 - Halted: False 
 - Closed trades: 5, wins 2, total P&L -2.79 USDT
 
@@ -17,8 +17,8 @@
 - 2027-01-02T00:26 close short SOL/USDT @ 57.2216 trend changed pnl 0.9113
 
 ## Account 2: combined strategy (paper, 3 coins + 30-coin ranking)
-- Status: equity=1128.10 USDT cash=790.58 long=10 short=10
-- Last run: 2027-01-02 12:26 UTC
+- Status: equity=1128.00 USDT cash=790.58 long=10 short=10
+- Last run: 2027-01-02 13:26 UTC
 - Halted: False 
 - Closed trades: 44, wins 18, total P&L -14.11 USDT
 
